@@ -1,0 +1,114 @@
+{
+  "slug": "coach",
+  "keyword": "COACH",
+  "name": "First 100 customers skills guide",
+  "checked": "2 Dec 2026",
+  "description": "The skills from the reel: ten free Claude skills built from the Gumroad founder's book. Three of them find where your buyers hang out, set your price and walk you to your first hundred customers.",
+  "page": {
+    "title": "Let Claude coach you to your first 100 customers",
+    "mark": "The customer coach",
+    "sub": "Ten free skills built from The Minimalist Entrepreneur, the book by the founder of Gumroad. Upload three of them to Claude and it finds the communities where your buyers already are, sets your price, and writes the exact message for each group, all the way to a hundred customers. It even does the math on when you can live off it.",
+    "prompt_how": "First get the skill files. All ten are in one free GitHub repository, github.com/slavingia/skills, based on The Minimalist Entrepreneur by Sahil Lavingia, the founder of Gumroad:\n1. find-community: finding a business idea and your community\n2. validate-idea: testing whether an idea is worth pursuing\n3. mvp: scoping and building your first product\n4. processize: delivering value manually before writing code\n5. first-customers: landing your first 100 customers\n6. pricing: setting prices and deciding on changes\n7. marketing-plan: scaling through content after reaching product-market fit\n8. grow-sustainably: guiding spending, hiring and scaling decisions\n9. company-values: defining culture and preparing to hire\n10. minimalist-review: checking any business decision against minimalist principles\nUpload find-community, pricing and first-customers to a Claude chat with web search on, then paste this, with your business in the square brackets.",
+    "prompt_note": "Use Claude Code? The repository's one-line install is: /plugin marketplace add slavingia/skills, then /plugin install minimalist-entrepreneur. We did not try that route.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a dog groomer with no customers",
+    "results": [
+      {
+        "name": "It found a Meetup group of about 4,600 dog owners (4,683 members)",
+        "ok": true
+      },
+      {
+        "name": "Starting prices of $85, $105 and $125, against local groomers",
+        "ok": true
+      },
+      {
+        "name": "\"Charge everyone, even your mom\" (our wording of its advice)",
+        "ok": true
+      },
+      {
+        "name": "The math: about 110 regulars, about five months away",
+        "ok": true
+      },
+      {
+        "name": "The Miami places, member counts and prices it quoted",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We uploaded three of the skill files, unchanged (find-community, pricing, first-customers), to a normal Claude chat with web search on, for an invented mobile dog grooming van in Miami, Florida with **zero customers**: one groomer, 90 minutes a groom, five grooms a day. **find-community** found **Miami Dog Friendly Events**, a Meetup group with **4,683 members** and a 4.8 rating from 249 reviews, plus a free monthly pack walk in Coral Gables and the bark parks of Miami Beach. (It found no Facebook community with a member count.) **pricing** compared local salons (about **$40 to $70**) and mobile groomers (**$70 to $110**) and set starting prices of **$85, $105 and $125** for small, medium and large dogs. Its advice for friends and family was to charge them the price too; \"charge everyone, even your mom\" is our wording of that. Then the math: $5,000 a month to live on plus $3,000 of costs (its own assumption) means 80 grooms a month, which means **about 110 regular dogs**, about **22 weeks (about five months)** away at one new dog per business day. **first-customers** wrote the exact message for each circle: friends and family, the community, then strangers. **Not checked:** the Meetup count, the prices and the places it quoted, and the Claude Code plugin.",
+    "tip": "**The tip:** tell it what it costs you to run and what you need to live on. In our run it assumed the costs and said so, and that is what turned the plan into a number of customers and a date.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "These three files are Claude skills (find-community, pricing, first-customers). Follow each one exactly as its file says, one after another, on this business: [what you sell, where you are, how long one job takes, how many you can do a day, how many customers you have so far]. Search the web for real places. Tell me: 1) where my customers already gather (real local groups and places, with the member counts the pages show), 2) what to charge, in dollars, against what local businesses like mine charge, 3) the math to a full-time living, and 4) how to get my first 100 customers, one circle at a time, with the exact message for each.",
+  "followups": [
+    {
+      "label": "The other seven skills",
+      "prompt": "Now use the [skill name] skill on my business: [what you need help with].",
+      "note": "validate-idea is a good one to run before you spend any money."
+    },
+    {
+      "label": "Week two",
+      "prompt": "Here is what happened this week: [who you contacted, who booked, what they said]. Using first-customers, tell me what to change next week.",
+      "note": "Bring real replies back to it."
+    },
+    {
+      "label": "Check a decision",
+      "prompt": "Use minimalist-review on this decision: [the decision, such as buying a second van or hiring someone].",
+      "note": "It checks a decision against the book's principles."
+    }
+  ],
+  "checklist_title": "Set it up in five steps",
+  "checklist": [
+    {
+      "title": "Download the three files",
+      "detail": "From github.com/slavingia/skills: find-community, pricing and first-customers. Each is one SKILL.md file in a folder with that name."
+    },
+    {
+      "title": "Turn on web search",
+      "detail": "In your Claude chat, so it can find real groups and prices near you."
+    },
+    {
+      "title": "Upload the files",
+      "detail": "Attach all three to the chat, as we did. Or add them as skills: Customize, Skills, \"Upload a skill\" (code execution on)."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "Fill in your business, your costs and what you need to live on."
+    },
+    {
+      "title": "Check every group",
+      "detail": "Open each link and check it is still running before you join or post."
+    }
+  ],
+  "safety": [
+    "**Check what it finds.** Groups close and prices change. Claude told us some of its sources were a few years old, so open every link first.",
+    "**Join before you sell.** The skill itself warns against pitching to a group you haven't joined, and most groups ban ads. Ask the admins first.",
+    "**Follow the rules on cold messages.** Rules on unsolicited texts and emails to private people differ by country and state. Check the rules where you are."
+  ],
+  "email": {
+    "tested": "We ran three free skills on a dog groomer in Miami with no customers. Claude found a Meetup group of about 4,600 dog owners, set the price at $85 and worked out the 110 regulars needed. All ten skills are on your guide page: plan.signalservice.ai/coach",
+    "safety": "Check every group it finds is still running before you post.",
+    "question": "what are you selling?"
+  },
+  "dm": {
+    "keyword": "COACH",
+    "replies": [
+      "Sent! Check your DMs for the skills.",
+      "Done, the skills are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere are the free skills: upload them to Claude and it finds your buyers, sets your price and plans your first 100 customers.\nTap below 👇",
+    "button": "Get the skills",
+    "link": "https://plan.signalservice.ai/coach?utm_source=instagram&utm_medium=autodm&utm_campaign=coach"
+  },
+  "hub": {
+    "date": "2026-12-06 19:30",
+    "title": "Let Claude coach you to your first 100 customers",
+    "line": "Ten free skills from the Gumroad founder's book: Claude finds your buyers, sets your price and plans your first 100 customers.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/0b409a426f43fa4331d4bd515bf9269b87dedda8/reels/2026-12-06/coach-cover.jpg",
+    "tags": "first customers small business side hustle pricing community marketing claude skills gumroad startup sales"
+  }
+}
