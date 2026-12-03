@@ -1,5 +1,21 @@
 [
   {
+    "slug": "december",
+    "date": "2026-12-04 19:30",
+    "title": "Everyone waits until January to apply for jobs. Apply in December",
+    "line": "One free prompt: Claude finds jobs posted in the last seven days and plans a piece of work to send with each.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6808cf7997125872cc76be8bb95765dec721f9c7/reels/2026-12-04/december-cover.jpg",
+    "tags": "jobs job search december apply career cv hiring new job claude remote work application"
+  },
+  {
+    "slug": "house",
+    "date": "2026-12-03 19:30",
+    "title": "Turn a floor plan into a house you can walk through",
+    "line": "One free prompt: Claude turns a photo of a floor plan into a furnished 3D house you can walk through.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/42621203248ed18da86c37653e2313050320e4e6/reels/2026-12-03/house-cover.jpg",
+    "tags": "house home floor plan 3d model property renovation interior design architecture walkthrough claude"
+  },
+  {
     "slug": "brand",
     "date": "2026-12-02 19:30",
     "title": "One photo of your product, a whole brand",
