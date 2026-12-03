@@ -1,5 +1,13 @@
 [
   {
+    "slug": "sign",
+    "date": "2026-12-16 19:30",
+    "title": "Send contracts to sign without paying per seat",
+    "line": "A free, open source e-signature app on your own account: send a contract, they sign on their phone.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/478e05b9218adc5abf7ce710308c674e41ea8171/reels/2026-12-16/sign-cover.jpg",
+    "tags": "esignature e-signature docusign contract sign pdf open source vercel github small business freelance"
+  },
+  {
     "slug": "claim",
     "date": "2026-12-15 19:30",
     "title": "Claim your business inside ChatGPT",
