@@ -1,5 +1,13 @@
 [
   {
+    "slug": "advisor",
+    "date": "2026-12-14 19:30",
+    "title": "Make your Claude usage limit last longer",
+    "line": "One line in Claude Code: a cheaper model does the work and the smartest one steps in only when needed.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/34780e83ac4484252371cae99730920c397c2b3e/reels/2026-12-14/advisor-cover.jpg",
+    "tags": "claude code advisor usage limit opus sonnet haiku cost developer coding tokens anthropic"
+  },
+  {
     "slug": "ultra",
     "date": "2026-12-13 19:30",
     "title": "Get Claude's top plan free for six months",
