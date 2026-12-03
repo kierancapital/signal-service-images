@@ -1,0 +1,114 @@
+{
+  "slug": "gift",
+  "keyword": "GIFT",
+  "name": "Gift finder prompt guide",
+  "checked": "2 Dec 2026",
+  "description": "The gift finder prompt from the reel: tell ChatGPT a few things about the person and your budget, and it searches real stores for five presents they'd never buy themselves, then writes the card.",
+  "page": {
+    "title": "Find the perfect gift for anyone",
+    "mark": "The gift finder",
+    "sub": "One free prompt for ChatGPT from the reel. Describe the person in a few lines and set a budget. ChatGPT searches real US stores and comes back with five gifts on sale now, each with the price, the store and why it fits them, the most unexpected one first. Then it writes the line for the card.",
+    "prompt_how": "Paste this into ChatGPT with web search on, and replace the parts in square brackets with your person and your budget.",
+    "prompt_note": "The more specific the details (a hobby, a habit, a thing they always say), the better the gifts.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a dad who fixes old radios",
+    "results": [
+      {
+        "name": "Five real gifts with the price and the store, all under $50",
+        "ok": true
+      },
+      {
+        "name": "A $21.64 tester for mystery radio parts",
+        "ok": true
+      },
+      {
+        "name": "A reason for each one, from what we told it",
+        "ok": true
+      },
+      {
+        "name": "It wrote the card",
+        "ok": true
+      },
+      {
+        "name": "Whether the prices were still right on the store pages",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We described an invented dad: 61, a retired electrician who drinks far too much tea, fixes old radios in the shed and **always says he doesn't need anything**. We asked for US stores, prices in dollars and a budget **under $50**. ChatGPT came back with five gifts, each with the store and price: an Elikliv digital microscope for $49.99 (Walmart), an iFixit Mako precision driver set for $33.96 (iFixit), an **LCR-T7 transistor tester for $21.64** (Walmart Business) that tests components such as resistors, capacitors, inductors and transistors, a Harney & Sons tea chest for $29.95 and a Tiesta Tea sampler for $25.95 (Target). It noted the tester is \"an inexpensive hobby tester rather than a professional-grade measuring instrument\". Then the card: \"For all the things you've spent a lifetime fixing, here's a little something to help with the next mystery in the shed.\" **Not checked:** we didn't buy anything or re-check the prices on the store pages.",
+    "tip": "**The tip:** add the thing they always say (\"I don't need anything\"). It shaped both the gifts and the card.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "You are my gift finder. I'm in the United States, so use US shops and show prices in US dollars. The person: [who they are and their age, their job or what they used to do, two or three real habits or hobbies, and anything they always say]. Budget: under $[amount]. Search the web right now and find five gifts they would love but would never buy themselves. Rules: only real products you actually found on sale today, each with the shop, the price as the page shows it, and the link. No gift cards, no mugs, no socks. For each one, one line on why it fits THEM, using what I told you. Rank them, put the one they would never guess first, and end with the one line I should write in the card.",
+  "followups": [
+    {
+      "label": "Five more",
+      "prompt": "None of those. Five different gifts, same rules, and nothing from the same stores.",
+      "note": "Say what you didn't like and it adjusts."
+    },
+    {
+      "label": "Check delivery",
+      "prompt": "For the top two, check the store page again and tell me the current price and whether it says it will arrive by [date].",
+      "note": "Prices and stock change fast near the holidays."
+    },
+    {
+      "label": "A longer card",
+      "prompt": "Write a short message for the card, four lines, warm and a bit funny, using [one memory or in-joke].",
+      "note": "Change the words so it sounds like you."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Describe the person",
+      "detail": "Three or four real details, plus anything they always say."
+    },
+    {
+      "title": "Set a budget",
+      "detail": "In US dollars."
+    },
+    {
+      "title": "Paste it into ChatGPT",
+      "detail": "With web search on."
+    },
+    {
+      "title": "Open every link",
+      "detail": "Check the price, the seller and the delivery date yourself."
+    },
+    {
+      "title": "Buy it yourself",
+      "detail": "ChatGPT only finds the gifts. You choose and pay."
+    }
+  ],
+  "safety": [
+    "**Check the price and the seller.** Prices change, and some links go to marketplace sellers. Open the page before you buy.",
+    "**Read the reviews.** ChatGPT shows ratings, but some products have only a few reviews.",
+    "**Check delivery dates.** Near the holidays, order early."
+  ],
+  "email": {
+    "tested": "We ran the gift finder for a dad who fixes old radios. ChatGPT found five real gifts from US stores, all under $50, including a $21.64 tester for mystery radio parts, and wrote the card. The prompt is on your guide page: plan.signalservice.ai/gift",
+    "safety": "Open every link and check the price and seller before you buy.",
+    "question": "who are you buying for?"
+  },
+  "dm": {
+    "keyword": "GIFT",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the free gift finder prompt: paste it into ChatGPT, describe the person, and it finds five real gifts and writes the card.\nTap below 👇",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/gift?utm_source=instagram&utm_medium=autodm&utm_campaign=gift"
+  },
+  "hub": {
+    "date": "2026-12-05 19:30",
+    "title": "Find the perfect gift for anyone",
+    "line": "One free prompt for ChatGPT: five real gifts for anyone, with prices and stores, and the line for the card.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/890346a683a026c8a2f9e0938c03aba13efee129/reels/2026-12-05/gift-cover.jpg",
+    "tags": "gift gifts christmas present ideas chatgpt shopping dad mom birthday secret santa budget"
+  }
+}
