@@ -1,0 +1,114 @@
+{
+  "slug": "cert",
+  "keyword": "CERT",
+  "name": "Four free AI certificates guide",
+  "checked": "2 Dec 2026",
+  "description": "All four links from the reel: AI courses from Anthropic, OpenAI, Google and IBM that end in a badge or certificate you can add to your CV, with how long each takes and what you need to pass.",
+  "page": {
+    "title": "Four free AI certificates for your CV",
+    "mark": "The 4 AI certificates",
+    "sub": "Four AI courses from the companies that make the tools: Anthropic, OpenAI, Google and IBM. Each ends with a badge or certificate you can put on your CV, and the shortest takes 45 minutes. Here are all four links, how long each takes, and what you need to pass.",
+    "prompt_how": "All four links are below, with the exact course names. Start with the shortest (Google, 45 minutes) and work up. The official pages:\nacademy.claude.com/courses/ai-fluency-framework-foundations\nacademy.openai.com/public/courses/ai-foundations-juzjs\nskills.google/course_templates/536\ncredly.com/org/ibm-skillsbuild/badge/artificial-intelligence-fundamentals",
+    "prompt_note": "Each one needs a free account on its own site, and OpenAI's needs a ChatGPT account.",
+    "tested_label": "what we checked",
+    "tested_title": "We read each course's official page. We did not take the courses",
+    "results": [
+      {
+        "name": "Anthropic: about 4 hours, a final assessment, then a completion badge",
+        "ok": true
+      },
+      {
+        "name": "OpenAI: 60 to 75 minutes, 80% or more to pass, a shareable badge",
+        "ok": true
+      },
+      {
+        "name": "Google: 45 minutes, 'Earn a badge today!'",
+        "ok": true
+      },
+      {
+        "name": "IBM: 'Cost Free' on its Credly page, about 10 hours",
+        "ok": true
+      },
+      {
+        "name": "Taking the courses and the tests ourselves",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We read the official page for each course. **Anthropic's AI Fluency: Framework and foundations** lists **14 lessons and about 4 hours**, then a final assessment and a completion badge (an older Anthropic listing calls it 12 lessons, 3 to 4 hours, and a certificate). **OpenAI's AI Foundations** takes **60 to 75 minutes**; pass the test with **80% or more** for a shareable badge. **Google's Introduction to Generative AI** is **45 minutes** and ends in a badge. **IBM's Artificial Intelligence Fundamentals** says **Cost Free** on its Credly badge page and takes **about 10 hours**. IBM's badge comes through Credly and OpenAI's through Accredible, so each has its own link an employer can open. **Not checked:** we have not taken the courses or the tests. **Prices:** OpenAI says its courses are free and IBM's page says Cost Free; Anthropic's free status comes from its older listing, and Google's course page doesn't state a price.",
+    "tip": "**The tip:** add each one to LinkedIn with its badge link, not just the name. The link is what lets someone check it.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "1. AI Fluency: Framework and foundations, from Anthropic (about 4 hours)\nhttps://academy.claude.com/courses/ai-fluency-framework-foundations\n\n2. AI Foundations, from OpenAI (60 to 75 minutes, pass the test with 80% or more)\nhttps://academy.openai.com/public/courses/ai-foundations-juzjs\n\n3. Introduction to Generative AI, from Google (45 minutes, a badge)\nhttps://www.skills.google/course_templates/536\n\n4. Artificial Intelligence Fundamentals, from IBM SkillsBuild (about 10 hours, a Credly badge)\nhttps://www.credly.com/org/ibm-skillsbuild/badge/artificial-intelligence-fundamentals",
+  "followups": [
+    {
+      "label": "Which one first?",
+      "prompt": "I work as [your job]. Here are four AI courses: [paste the four from this page]. Tell me which one will help me most at work and why, in three sentences.",
+      "note": "All four are worth having; this just picks the order."
+    },
+    {
+      "label": "Put it on my CV",
+      "prompt": "I finished [course name] from [company]. Write one line for my CV and one for my LinkedIn, saying what I learned in plain words. No big claims.",
+      "note": "Add the badge link next to it."
+    },
+    {
+      "label": "Use it this week",
+      "prompt": "I just finished [course name]. Give me three small ways to use what it taught in my job as [your job] this week.",
+      "note": "Using it beats listing it."
+    }
+  ],
+  "checklist_title": "Finish all four in five steps",
+  "checklist": [
+    {
+      "title": "Start with Google",
+      "detail": "Introduction to Generative AI, 45 minutes. Sign in to earn the badge."
+    },
+    {
+      "title": "Then OpenAI",
+      "detail": "AI Foundations, about an hour. You need 80% on the test."
+    },
+    {
+      "title": "Then Anthropic",
+      "detail": "AI Fluency, about 4 hours, ending in a final assessment."
+    },
+    {
+      "title": "Then IBM",
+      "detail": "Artificial Intelligence Fundamentals on IBM SkillsBuild, the longest at about 10 hours."
+    },
+    {
+      "title": "Share the links",
+      "detail": "Add each badge link to your CV and LinkedIn so anyone can check it."
+    }
+  ],
+  "safety": [
+    "**Badges, not formal qualifications.** OpenAI's own help page says its badges are not certifications. Describe them as courses you completed.",
+    "**Check the price before you start.** Anthropic's current page and Google's course page don't state a price on the page itself.",
+    "**Use your own account.** Do the tests yourself: the badge is only worth something if it's really yours."
+  ],
+  "email": {
+    "tested": "We read the official pages for all four: Google 45 minutes, OpenAI about an hour, Anthropic about 4 hours, IBM about 10 hours. We have not taken them ourselves. All four links are on your guide page: plan.signalservice.ai/cert",
+    "safety": "These are badges, not formal qualifications, so describe them as courses you completed.",
+    "question": "which one are you starting with?"
+  },
+  "dm": {
+    "keyword": "CERT",
+    "replies": [
+      "Sent! Check your DMs for the links.",
+      "Done, the links are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere are all four links: AI courses from Anthropic, OpenAI, Google and IBM, each ending in a badge for your CV.\nTap below 👇",
+    "button": "Get the links",
+    "link": "https://plan.signalservice.ai/cert?utm_source=instagram&utm_medium=autodm&utm_campaign=cert"
+  },
+  "hub": {
+    "date": "2026-12-12 19:30",
+    "title": "Four free AI certificates for your CV",
+    "line": "Four AI courses from Anthropic, OpenAI, Google and IBM, each ending in a badge for your CV.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/dda35cb4bdc1f08deb3fb8eca80591e1b5143164/reels/2026-12-12/cert-cover.jpg",
+    "tags": "certificate certification course ai cv resume linkedin anthropic openai google ibm learn career badge"
+  }
+}
