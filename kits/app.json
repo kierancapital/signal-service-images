@@ -57,7 +57,7 @@
     {
       "label": "Put it online",
       "prompt": "How do I publish this app so I can send a link to it? Walk me through it step by step.",
-      "note": "In Claude, open the app and use its Publish or Share button to get a public link you can send to anyone."
+      "note": "Ask Claude this in the same chat, in a normal chat that is saved to your account (not an incognito one). It tells you where the share option for your app is and gives you a link to send. We have not done this step ourselves."
     }
   ],
   "checklist_title": "Use it in five steps",
@@ -80,7 +80,7 @@
     },
     {
       "title": "Put it online",
-      "detail": "In Claude, open the app (it is an artifact) and use its Publish or Share button to get a public link. Send that link to anyone."
+      "detail": "Paste the last prompt into the same chat and Claude walks you through sharing the app as a link. Use a normal saved chat, because an incognito chat cannot share. We have not done this step ourselves."
     }
   ],
   "safety": [
