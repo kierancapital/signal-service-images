@@ -1,5 +1,13 @@
 [
   {
+    "slug": "indeed",
+    "date": "2026-12-11 19:30",
+    "title": "Let Claude search Indeed and rank the jobs you could actually get",
+    "line": "Indeed plugs into Claude: one free prompt ranks the newest jobs against your CV and rewrites it for the best one.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/0f3dfdf742f6a1912fc1336618480e766f28a474/reels/2026-12-11/indeed-cover.jpg",
+    "tags": "indeed jobs job search cv resume claude connector career apply interview hiring"
+  },
+  {
     "slug": "menu",
     "date": "2026-12-10 19:30",
     "title": "Turn any menu into pictures",
