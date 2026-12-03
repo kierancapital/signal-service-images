@@ -1,5 +1,13 @@
 [
   {
+    "slug": "invoice",
+    "date": "2026-12-07 19:30",
+    "title": "Let Claude chase your unpaid invoices",
+    "line": "One free prompt: Claude sorts who owes you, drafts every reminder and shows the day your cash runs out.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/5bb9955facaab6f9487aa9bed4d2d4490f017812/reels/2026-12-07/invoice-cover.jpg",
+    "tags": "invoices unpaid late payment cash flow small business accounting reminders money claude bookkeeping"
+  },
+  {
     "slug": "coach",
     "date": "2026-12-06 19:30",
     "title": "Let Claude coach you to your first 100 customers",
