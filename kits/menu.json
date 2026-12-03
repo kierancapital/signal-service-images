@@ -1,0 +1,114 @@
+{
+  "slug": "menu",
+  "keyword": "MENU",
+  "name": "Menu to pictures prompt guide",
+  "checked": "2 Dec 2026",
+  "description": "The menu prompt from the reel: photograph any menu, upload it to ChatGPT and paste one line. It translates every dish and converts every price, then makes a picture menu with a photo of each dish.",
+  "page": {
+    "title": "Turn any menu into pictures",
+    "mark": "The menu translator",
+    "sub": "One free prompt for ChatGPT from the reel. Take a photo of a menu in any language, upload it and paste one line: every dish comes back in English with the price in your own money. Ask once more and you get a picture menu, with a photo of every dish and both prices.",
+    "prompt_how": "Upload a photo of the menu to a normal ChatGPT chat (not a temporary chat: those can't make images) and paste this under it. Change the currency to your own.",
+    "prompt_note": "ChatGPT makes images on the free plan too, with a daily limit. Ours ran on the free plan.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a Japanese menu",
+    "results": [
+      {
+        "name": "Ten dishes in English, with prices in dollars, in 21 seconds",
+        "ok": true
+      },
+      {
+        "name": "A picture menu with a photo of every dish",
+        "ok": true
+      },
+      {
+        "name": "Every name and price matched across both replies",
+        "ok": true
+      },
+      {
+        "name": "It explained the unfamiliar ones: takoyaki = octopus balls",
+        "ok": true
+      },
+      {
+        "name": "A photo of a real restaurant menu: ours was made for the test",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made our own Japanese menu with **ten dishes** and yen prices, uploaded it and pasted the line. **21 seconds** later it came back in English with **prices in dollars**, plus notes on what the less familiar dishes are: yakitori is grilled chicken skewers, karaage is fried chicken, and **takoyaki is octopus balls**. Then we asked for a picture menu: about **40 seconds** later, **a photo of every dish** with both prices, such as yakitori **¥980 | $6.09** and ramen **¥950 | $5.90**. Every name and price matched the first reply. **To be clear:** the photos are AI pictures of what each dish usually looks like, **not that restaurant's food**. **Not checked:** the exchange rate it used (it named its source), and a photo of a real menu in a restaurant.",
+    "tip": "**The tip:** ask for the picture menu in the follow-up. The one line alone gave us a translated text menu; the photos came from the second ask.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Translate this menu and make it visual. Show the prices in [your currency, for example: US dollars] too.",
+  "followups": [
+    {
+      "label": "The picture menu",
+      "prompt": "Now make it a picture menu: a realistic photo of every dish next to its English name, with both prices.",
+      "note": "This is the exact second line we ran. It took about 40 seconds."
+    },
+    {
+      "label": "What is in it?",
+      "prompt": "For each dish, list the main ingredients and anything I should know if I can't eat [what you can't eat]. Say clearly where you are not sure.",
+      "note": "Always check allergies with the staff, not the app."
+    },
+    {
+      "label": "Help me order",
+      "prompt": "We are [number] people and like [what you like]. Suggest what to order to share, with the total in [your currency].",
+      "note": "Handy when nobody can read the menu."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Photograph the menu",
+      "detail": "Flat, in good light, with every line readable."
+    },
+    {
+      "title": "Upload it to ChatGPT",
+      "detail": "A normal chat. Temporary chats can't make images."
+    },
+    {
+      "title": "Paste the line",
+      "detail": "Change the currency to your own."
+    },
+    {
+      "title": "Ask for the pictures",
+      "detail": "Use the first follow-up for a photo of every dish."
+    },
+    {
+      "title": "Check with the staff",
+      "detail": "Point at the original line on the menu when you order."
+    }
+  ],
+  "safety": [
+    "**The photos are not the real food.** They are AI pictures of what a dish usually looks like, not what that kitchen serves.",
+    "**Never rely on it for allergies.** Translations can miss an ingredient. Ask the staff.",
+    "**Prices are a guide.** It converts at a rate it finds, which may not be your bank's rate. Pay what the menu says."
+  ],
+  "email": {
+    "tested": "We uploaded a Japanese menu to ChatGPT. 21 seconds later it was in English with prices in dollars, and one more line made a photo of every dish. The prompt is on your guide page: plan.signalservice.ai/menu",
+    "safety": "The photos show what a dish usually looks like, not that kitchen's plate.",
+    "question": "where are you eating next?"
+  },
+  "dm": {
+    "keyword": "MENU",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the free menu prompt: photograph any menu, paste it into ChatGPT, and see every dish in English with your prices.\nTap below 👇",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/menu?utm_source=instagram&utm_medium=autodm&utm_campaign=menu"
+  },
+  "hub": {
+    "date": "2026-12-10 19:30",
+    "title": "Turn any menu into pictures",
+    "line": "One free prompt for ChatGPT: any menu in English, in your money, with a picture of every dish.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/3c842027985a7d25d3bd7a876f0072c315f51820/reels/2026-12-10/menu-cover.jpg",
+    "tags": "menu translate travel food restaurant chatgpt holiday japan foreign language prices pictures abroad"
+  }
+}
