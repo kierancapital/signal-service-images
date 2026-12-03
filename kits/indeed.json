@@ -1,0 +1,114 @@
+{
+  "slug": "indeed",
+  "keyword": "INDEED",
+  "name": "Indeed job match prompt guide",
+  "checked": "2 Dec 2026",
+  "description": "The Indeed prompt from the reel: add Indeed's official connector to Claude, upload your CV, and Claude searches the last seven days of jobs, ranks the ones you're most likely to get, and rewrites your CV for the top one. You press apply yourself.",
+  "page": {
+    "title": "Let Claude search Indeed and rank the jobs you could actually get",
+    "mark": "The Indeed job match",
+    "sub": "Indeed has an official connector for Claude, checked by Anthropic and sitting in Claude's connectors directory. Once it's added, Claude can search Indeed's jobs and open each one's full details. This prompt has it find recent jobs that fit your CV, rank them, and rewrite your CV for the best one in that ad's own words.",
+    "prompt_how": "First add the connector (steps 1 and 2 below). Then upload your CV to a Claude chat and paste this, with your details in the square brackets. The official listing: claude.com/connectors/indeed",
+    "prompt_note": "Indeed's terms ban automated applying, so Claude finds and ranks. You read the ads and press apply yourself.",
+    "tested_label": "what we checked",
+    "tested_title": "We checked the connector. We have not run the prompt yet",
+    "results": [
+      {
+        "name": "Indeed's connector is listed in Claude's directory, Anthropic verified",
+        "ok": true
+      },
+      {
+        "name": "Made by Indeed: search jobs and get each job's details",
+        "ok": true
+      },
+      {
+        "name": "Indeed's own docs: you sign in with your Indeed account",
+        "ok": true
+      },
+      {
+        "name": "This prompt with a real CV: not run yet",
+        "ok": false
+      },
+      {
+        "name": "Which Claude plans can use it: not stated",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We read the connector's page in Claude's directory (**claude.com/connectors/indeed**): it is **made by Indeed**, marked **Anthropic verified**, and can search job listings and open their full descriptions. Indeed's own docs (**docs.indeed.com/mcp**) say you add it in Claude and then **sign in with your Indeed account**, that it is in beta, and that it gives links to jobs rather than applying. Indeed's terms say automating its Apply process is prohibited. **Not checked:** we have not connected an Indeed account or run this prompt with a real CV, so we can't show you results yet, and neither page says which Claude plans can use it.",
+    "tip": "**The tip:** ask for the job ad's exact words next to each CV change. Then you can see it only moved your real experience into their language.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "You are my job search assistant. My CV is attached. I'm looking for [job title or kind of work] in [city, or remote], and I won't take less than [your minimum pay, or leave this out].\n\nUse the Indeed connector to search for every job I qualify for that was posted in the last 7 days. Open each job's full details. Then rank them by how likely I am to get an interview, based only on how well my CV matches what the ad asks for. For each job give me: the job title, the company, the location, the pay if the ad states it, the date posted, the link, a match score from 1 to 10 and one line on why.\n\nThen take the top job and rewrite my CV for it, using the words in that job ad wherever they truly describe my experience. Show me every change you made next to the line in the ad it came from.\n\nRules: only jobs you actually found, each with its link. Never invent a job, a pay figure or a date. Never add a skill, a job or a qualification I don't have. Don't apply to anything: I will press apply myself.",
+  "followups": [
+    {
+      "label": "A cover letter",
+      "prompt": "Write a short cover letter for the top job, under 200 words, using one real thing from the ad and one real result from my CV.",
+      "note": "Read it aloud. If it does not sound like you, change it."
+    },
+    {
+      "label": "The next one down",
+      "prompt": "Now rewrite my CV for job number 2 on the list, the same way, and show me the changes.",
+      "note": "One CV per job beats one CV for all of them."
+    },
+    {
+      "label": "Interview practice",
+      "prompt": "Give me the five questions I'm most likely to be asked for the top job, based on the ad, and tell me which part of my CV answers each one.",
+      "note": "Practise out loud before the day."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Add the connector",
+      "detail": "Open claude.com/connectors/indeed and press Add to Claude, or search Indeed in Claude's connectors."
+    },
+    {
+      "title": "Sign in with Indeed",
+      "detail": "Indeed's docs say to sign in with your Indeed account after adding it."
+    },
+    {
+      "title": "Upload your CV",
+      "detail": "In a Claude chat, then paste the prompt with your details in the brackets."
+    },
+    {
+      "title": "Check every job",
+      "detail": "Open each ad on Indeed and read it yourself before you apply."
+    },
+    {
+      "title": "Press apply yourself",
+      "detail": "Read the new CV line by line, then apply on Indeed."
+    }
+  ],
+  "safety": [
+    "**You press apply.** Indeed's terms prohibit using automation or bots to apply through Indeed Apply outside its official tools, and Indeed can restrict accounts that break its terms.",
+    "**Only true things on your CV.** Matching an ad's words is fine; claiming a skill you don't have is not. Check every change.",
+    "**The ranking is a guess.** Claude scores how well your CV fits the ad. It can't know who the employer will call."
+  ],
+  "email": {
+    "tested": "Indeed has an official, Anthropic-verified connector in Claude's directory. We have not run this prompt with a real CV yet. The prompt is on your guide page: plan.signalservice.ai/indeed",
+    "safety": "Indeed's terms ban automated applying, so always press apply yourself.",
+    "question": "what job are you looking for?"
+  },
+  "dm": {
+    "keyword": "INDEED",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the free Indeed prompt: add Indeed to Claude, upload your CV, and it ranks the jobs you could actually get.\nTap below 👇",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/indeed?utm_source=instagram&utm_medium=autodm&utm_campaign=indeed"
+  },
+  "hub": {
+    "date": "2026-12-11 19:30",
+    "title": "Let Claude search Indeed and rank the jobs you could actually get",
+    "line": "Indeed plugs into Claude: one free prompt ranks the newest jobs against your CV and rewrites it for the best one.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/0f3dfdf742f6a1912fc1336618480e766f28a474/reels/2026-12-11/indeed-cover.jpg",
+    "tags": "indeed jobs job search cv resume claude connector career apply interview hiring"
+  }
+}
