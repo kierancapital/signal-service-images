@@ -1,5 +1,13 @@
 [
   {
+    "slug": "ultra",
+    "date": "2026-12-13 19:30",
+    "title": "Get Claude's top plan free for six months",
+    "line": "Anthropic gives six months of Claude Ultra to open source builders. The link and the five ways in.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/2f4afe8ab6c72f806ddeb03c11b510867944e33d/reels/2026-12-13/ultra-cover.jpg",
+    "tags": "claude ultra open source free plan anthropic github developer coding maintainer pull requests"
+  },
+  {
     "slug": "cert",
     "date": "2026-12-12 19:30",
     "title": "Four free AI certificates for your CV",
