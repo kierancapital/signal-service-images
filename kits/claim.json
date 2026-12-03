@@ -1,0 +1,114 @@
+{
+  "slug": "claim",
+  "keyword": "CLAIM",
+  "name": "Claim your business in ChatGPT guide",
+  "checked": "2 Dec 2026",
+  "description": "The step by step guide from the reel: claim your business in ChatGPT's Business Hub so it shows your real details and products, see what people asked about, and (for online shops) publish your own agent.",
+  "page": {
+    "title": "Claim your business inside ChatGPT",
+    "mark": "Business Hub",
+    "sub": "ChatGPT now lets a business claim its own listing, called Business Hub. You search for your business, prove it's yours, then fix your details, connect your products and see the topics people were asking about when your business came up. Eligible online businesses can also publish an agent that answers customers inside ChatGPT.",
+    "prompt_how": "Open Business Hub in a browser and sign in to ChatGPT on the web (it is also in the ChatGPT sidebar). OpenAI's help page: help.openai.com/en/articles/20001635-businesses-in-chatgpt",
+    "prompt_note": "You don't need an ads account or a ChatGPT Enterprise agreement to claim an eligible business.",
+    "tested_label": "what we checked",
+    "tested_title": "We read OpenAI's help page. We did not claim a business",
+    "results": [
+      {
+        "name": "Business Hub: search by name, website or address",
+        "ok": true
+      },
+      {
+        "name": "Prove it with a phone, an email, your website or Shopify",
+        "ok": true
+      },
+      {
+        "name": "After claiming: details, products, Insights and an agent",
+        "ok": true
+      },
+      {
+        "name": "Claiming a business ourselves",
+        "ok": false
+      },
+      {
+        "name": "The price and the countries it works in: not stated",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We read OpenAI's help article on businesses in ChatGPT and opened Business Hub (**chatgpt.com/business-hub**). Its search box says **\"Search by name, website, or address\"**. You prove the business is yours with the **business phone** (a text or call), a **business email**, your **website** (a DNS record) or your **Shopify** store, depending on the listing, then wait for OpenAI's approval email. After that you can edit your profile, connect a **product feed**, see **Insights** (mentions, website clicks and the topics people asked about, but never their individual chats), add teammates, and, if you are an eligible online business, publish a **business agent**. The help page says agents **can't complete purchases, make bookings or check orders**. **Not checked:** we did not claim a business, and OpenAI doesn't state a price or a list of countries.",
+    "tip": "**The tip:** before you start, check which proof you can do in one go: the phone number or email on your listing, or access to your website's DNS settings.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "https://chatgpt.com/business-hub",
+  "followups": [
+    {
+      "label": "Write my description",
+      "prompt": "Write a short, plain description of my business for a ChatGPT listing, using only these facts: [what you do, where, who for, opening hours, what makes you different]. No claims I haven't given you.",
+      "note": "Paste it into your profile, then check it."
+    },
+    {
+      "label": "My product feed",
+      "prompt": "I sell [what you sell] on [where you sell it]. Explain in simple steps how to make a product feed as a CSV file with the right columns for my products.",
+      "note": "Business Hub takes a CSV, a hosted link or a Shopify catalogue."
+    },
+    {
+      "label": "Read my Insights",
+      "prompt": "Here are the topics from my Business Hub Insights: [paste them]. What do they tell me people want, and what should I add to my profile or website?",
+      "note": "Insights show topics, never individual chats."
+    }
+  ],
+  "checklist_title": "Claim it in five steps",
+  "checklist": [
+    {
+      "title": "Open Business Hub",
+      "detail": "chatgpt.com/business-hub, signed in on the web, or Business Hub in the ChatGPT sidebar."
+    },
+    {
+      "title": "Search your business",
+      "detail": "By name, website or address. Shops and restaurants claim the listing that already exists."
+    },
+    {
+      "title": "Match the details",
+      "detail": "Confirm your website and address, and which ChatGPT account will manage it."
+    },
+    {
+      "title": "Verify it",
+      "detail": "Phone, email, website (a DNS TXT record) or Shopify, whichever your listing offers. Then wait for the approval email."
+    },
+    {
+      "title": "Fix and connect",
+      "detail": "Update your details, connect your products, and check Insights."
+    }
+  ],
+  "safety": [
+    "**It may ask for ID.** OpenAI says its verification partner, Persona, may ask for business registration details, proof that you can act for the business, or a government ID for some features.",
+    "**No promise of more customers.** The help page says claiming doesn't guarantee better visibility.",
+    "**The agent has limits.** It can't take a payment, make a booking or check an order yet, and only eligible online businesses can create one."
+  ],
+  "email": {
+    "tested": "We read OpenAI's help page on Business Hub: search your business, verify it, then fix your details and connect your products. We have not claimed a business ourselves. The step by step guide is on your guide page: plan.signalservice.ai/claim",
+    "safety": "Claiming does not guarantee you will show up more often.",
+    "question": "what is your business?"
+  },
+  "dm": {
+    "keyword": "CLAIM",
+    "replies": [
+      "Sent! Check your DMs for the guide.",
+      "Done, the guide is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the step by step guide: claim your business in ChatGPT so it shows your real details and products.\nTap below 👇",
+    "button": "Get the guide",
+    "link": "https://plan.signalservice.ai/claim?utm_source=instagram&utm_medium=autodm&utm_campaign=claim"
+  },
+  "hub": {
+    "date": "2026-12-15 19:30",
+    "title": "Claim your business inside ChatGPT",
+    "line": "Claim your business inside ChatGPT so it shows your real details and products. The step by step guide.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/c95f66165f29a98bb575e0a15f0d7ed5f4c7ba46/reels/2026-12-15/claim-cover.jpg",
+    "tags": "chatgpt business hub claim listing small business local shop restaurant google business profile openai seo"
+  }
+}
