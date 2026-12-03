@@ -1,0 +1,114 @@
+{
+  "slug": "december",
+  "keyword": "DECEMBER",
+  "name": "December job finder prompt guide",
+  "checked": "2 Dec 2026",
+  "description": "The December job finder prompt from the reel: tell Claude what you do, and it searches for jobs posted in the last seven days, opens every job ad to check the date and pay, and plans a piece of real work for the best three.",
+  "page": {
+    "title": "Everyone waits until January to apply for jobs. Apply in December",
+    "mark": "The December job finder",
+    "sub": "One free prompt from the reel. Companies keep posting jobs in December while everyone else waits for January. Claude searches for jobs posted in the last seven days, opens every job ad to check the date and the pay on the page, gives you the ten best, and for the top three plans one small piece of real work to send with your application.",
+    "prompt_how": "Paste this into a Claude chat with web search switched on, and fill in the part about you in the square brackets.",
+    "prompt_note": "This is our own prompt in a normal chat, not a scraping tool. Some big job boards block Claude, so it finds what it can open.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a marketing job in New York",
+    "results": [
+      {
+        "name": "It read 25 pages and found 10 jobs from the last seven days",
+        "ok": true
+      },
+      {
+        "name": "7 of the 10 posted in the last 48 hours",
+        "ok": true
+      },
+      {
+        "name": "A fully remote job paying up to $105,000, posted 20 hours earlier",
+        "ok": true
+      },
+      {
+        "name": "A piece of real work for each of the best three",
+        "ok": true
+      },
+      {
+        "name": "Whether the job ads are still open: we did not reopen them",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We ran it for an invented marketing coordinator with three years' experience in New York City, open to remote work anywhere in the US. It **read 25 pages** and listed **10 jobs** posted in the last seven days, each with the date and pay **as the job ad states them**. It opened each job ad itself before trusting a listing, and dropped seven stale or removed ones. **7 of the 10** were posted in the last 48 hours. The top one was **fully remote**, paying **$90,000 to $105,000**, \"Posted **20 hours** ago\". For the best three it planned one piece of real work built from each company's own website, such as a one-page plan and registration tracker for a New York event. It was honest about its doubts: one job site shows the date it first spotted a job, and two employer pages show no date. **Not checked:** we didn't reopen the ten job ads afterwards or apply to anything.",
+    "tip": "**The tip:** send the piece of work with the application, not after it. It shows the employer what you would do in the job.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "You are my December job finder. About me: [your job title, years of experience, your city, and whether you'd work remotely]. Search the web right now for jobs that fit me and were posted in the last 7 days. Open every job ad and check the posting date and the pay on the page. Give me the 10 best in a table: company, job title, the date it was posted exactly as the page states it, pay if the page states it, and the link. Then pick the three I should apply to first, and for each one name one small piece of real work I could attach to stand out, and outline it using what that company's own site says. Rules: only jobs you actually found and opened today; if a site blocked you, say so; never invent a job. Finish with how many of the ten were posted in the last 48 hours.",
+  "followups": [
+    {
+      "label": "Build the piece of work",
+      "prompt": "Make the piece of work for job number [1] properly: one page, using only what the company's own site says, with gaps in square brackets for anything you don't know.",
+      "note": "Then put your own name and thinking into it."
+    },
+    {
+      "label": "My covering note",
+      "prompt": "Write a short covering note for job number [1], under 150 words, that mentions the piece of work I'm attaching and one real result from my experience: [your result].",
+      "note": "Keep it short. The work does the talking."
+    },
+    {
+      "label": "Again next week",
+      "prompt": "Run the same search again and show me only jobs you did not list last time: [paste last week's table]",
+      "note": "New jobs keep appearing all month."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your job title, experience, city, and whether you would work remotely."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "With web search on."
+    },
+    {
+      "title": "Open every job ad",
+      "detail": "Check it is real, recent and still open before you apply."
+    },
+    {
+      "title": "Make the piece of work",
+      "detail": "One page. Use the first follow-up, then make it yours."
+    },
+    {
+      "title": "Apply yourself",
+      "detail": "Send it with your application, and keep the table for next week."
+    }
+  ],
+  "safety": [
+    "**Check every job ad yourself.** Claude flagged that some posting dates were uncertain, and some pages were out of date. Open each one before you apply.",
+    "**It can't see every job board.** Some blocked it, so treat the list as a head start, not the whole market.",
+    "**Only true work.** If you send a sample, it must be your own thinking. Use Claude's outline as a starting point and check every fact about the company."
+  ],
+  "email": {
+    "tested": "We ran the December job finder for a marketing job in New York. Claude read 25 pages and found 10 jobs from the last week; 7 were posted in the last 2 days. The prompt is on your guide page: plan.signalservice.ai/december",
+    "safety": "Open every job ad yourself before you apply.",
+    "question": "what job are you looking for?"
+  },
+  "dm": {
+    "keyword": "DECEMBER",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the free December job finder prompt: tell Claude what you do and it finds jobs posted this week, before the January rush.\nTap below 👇",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/december?utm_source=instagram&utm_medium=autodm&utm_campaign=december"
+  },
+  "hub": {
+    "date": "2026-12-04 19:30",
+    "title": "Everyone waits until January to apply for jobs. Apply in December",
+    "line": "One free prompt: Claude finds jobs posted in the last seven days and plans a piece of work to send with each.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6808cf7997125872cc76be8bb95765dec721f9c7/reels/2026-12-04/december-cover.jpg",
+    "tags": "jobs job search december apply career cv hiring new job claude remote work application"
+  }
+}
