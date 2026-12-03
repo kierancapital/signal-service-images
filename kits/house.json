@@ -1,0 +1,114 @@
+{
+  "slug": "house",
+  "keyword": "HOUSE",
+  "name": "Floor plan to 3D house guide",
+  "checked": "2 Dec 2026",
+  "description": "The floor plan prompt from the reel: upload a photo of any floor plan to Claude and it builds a furnished 3D house you can walk through, right in the chat, with a button for every room and a dollhouse view.",
+  "page": {
+    "title": "Turn a floor plan into a house you can walk through",
+    "mark": "The floor plan prompt",
+    "sub": "One free prompt from the reel. Upload a photo of a floor plan and Claude builds the whole house in 3D inside the chat: furniture in every room, the sizes from the plan, and arrow keys to walk around. A follow-up prompt adds a button for each room, a tour and a Dollhouse button that lifts the roof off.",
+    "prompt_how": "Upload a clear photo or scan of your floor plan to a Claude chat and paste this under it. Change the part in square brackets if you like.",
+    "prompt_note": "Plans with the size written in each room work best: Claude builds to those numbers.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a two bedroom plan",
+    "results": [
+      {
+        "name": "A furnished 3D house in the chat, in about 15 minutes",
+        "ok": true
+      },
+      {
+        "name": "Living room, kitchen and both bedrooms to the sizes on the plan",
+        "ok": true
+      },
+      {
+        "name": "A button for every room, a Tour and a Dollhouse view",
+        "ok": true
+      },
+      {
+        "name": "It caught a mistake in our drawing: the bathroom",
+        "ok": true
+      },
+      {
+        "name": "A plan of a real house: ours was drawn for the test",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We drew our own two bedroom plan (12.0 x 7.8 m, the size written in each room), uploaded it and asked for an architect-style 3D render of it that we could walk through. Claude thought for about **15 minutes** and built a furnished, lit 3D house **inside the chat**, with a button for each room (Living room, Kitchen, Bedroom 1, Bedroom 2, Hall and Bathroom), a **Tour** button and a **Dollhouse** button that lifts the roof off. It said the other rooms **match the plan exactly**. Then it **caught a mistake**: the bathroom as drawn was about **3.8 x 1.4 m** but the label said **2.4 x 2.0 m**, so it built the labeled size. It also added a doorway from the hall to the kitchen and a door to the bathroom. **Not checked:** a plan of a real house (ours was made for the test). It is a 3D model, not a photo-real render, and the house lives in the chat.",
+    "tip": "**The tip:** if Claude says a room doesn't match its label, believe it and check your plan. It found two real mistakes in ours.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Turn this floor plan into an interactive 3D model of the house that I can walk through, with furniture in every room. Make it look as realistic as you can, like an architect's render and not a block model: soft daylight coming through the windows, real shadows, wood floors, painted walls, fabric on the sofa and the beds, rounded shapes, small details like cushions, plants, books and picture frames. Keep the rooms and walls to the sizes written on the plan. I should be able to walk with the arrow keys or WASD and look around with the mouse. Under the view, add a row of buttons: one for each room, one called Tour that walks me slowly through every room by itself, and one called Dollhouse that shows the whole house from above with the roof off. Make the view about 3:4 portrait, and it should work in this chat.",
+  "followups": [
+    {
+      "label": "Buttons and a dollhouse",
+      "prompt": "Add a row of buttons under the view: one for each room, one called Tour that walks me slowly through every room by itself, and one called Dollhouse that shows the whole house from above with the roof off. Make the view taller too (about 3:4 portrait).",
+      "note": "In our newest test the buttons came with the first build. Ask for them like this if yours doesn't have them."
+    },
+    {
+      "label": "Try a new layout",
+      "prompt": "Move [the furniture or the wall you want to change] to [where you want it] and rebuild the house so I can walk through the new version.",
+      "note": "Good for testing an idea before anyone picks up a tool."
+    },
+    {
+      "label": "Check my plan",
+      "prompt": "List every room on the plan, the size written on it and the size as drawn. Tell me where the two disagree, and anything that looks wrong, such as a room with no door.",
+      "note": "It flagged a bathroom and a missing door on ours."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Photograph the plan",
+      "detail": "Flat, in good light, with every room label readable."
+    },
+    {
+      "title": "Upload it to Claude",
+      "detail": "In a Claude chat, then paste the prompt under the photo."
+    },
+    {
+      "title": "Walk through it",
+      "detail": "Arrow keys or WASD to move, the mouse to look around."
+    },
+    {
+      "title": "Ask for the buttons",
+      "detail": "Use the first follow-up for a button per room, a tour and the dollhouse view."
+    },
+    {
+      "title": "Read what it caught",
+      "detail": "If it says a size or a door is wrong, check the plan before you rely on it."
+    }
+  ],
+  "safety": [
+    "**It is a model, not a survey.** Use it to picture a home, not to order materials or furniture. Measure the real rooms.",
+    "**It builds what the plan says.** If the plan is wrong, so is the house. Read anything Claude flags about sizes or doors.",
+    "**Only plans you may use.** Your own plan, or one you have permission to use."
+  ],
+  "email": {
+    "tested": "We uploaded our own two bedroom floor plan. Claude built a furnished 3D house in the chat in about 15 minutes and caught a mistake in our drawing. The prompt is on your guide page: plan.signalservice.ai/house",
+    "safety": "It is a model, not a survey, so measure the real rooms.",
+    "question": "whose floor plan are you trying first?"
+  },
+  "dm": {
+    "keyword": "HOUSE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the free floor plan prompt: upload any plan to Claude, paste it, and walk through the house in 3D.\nTap below 👇",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/house?utm_source=instagram&utm_medium=autodm&utm_campaign=house"
+  },
+  "hub": {
+    "date": "2026-12-03 19:30",
+    "title": "Turn a floor plan into a house you can walk through",
+    "line": "One free prompt: Claude turns a photo of a floor plan into a furnished 3D house you can walk through.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/42621203248ed18da86c37653e2313050320e4e6/reels/2026-12-03/house-cover.jpg",
+    "tags": "house home floor plan 3d model property renovation interior design architecture walkthrough claude"
+  }
+}
