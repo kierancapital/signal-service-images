@@ -1,5 +1,13 @@
 [
   {
+    "slug": "cert",
+    "date": "2026-12-12 19:30",
+    "title": "Four free AI certificates for your CV",
+    "line": "Four AI courses from Anthropic, OpenAI, Google and IBM, each ending in a badge for your CV.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/dda35cb4bdc1f08deb3fb8eca80591e1b5143164/reels/2026-12-12/cert-cover.jpg",
+    "tags": "certificate certification course ai cv resume linkedin anthropic openai google ibm learn career badge"
+  },
+  {
     "slug": "indeed",
     "date": "2026-12-11 19:30",
     "title": "Let Claude search Indeed and rank the jobs you could actually get",
