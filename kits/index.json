@@ -1,5 +1,13 @@
 [
   {
+    "slug": "app",
+    "date": "2026-12-09 19:30",
+    "title": "Build your app in ninety seconds",
+    "line": "One free prompt: describe an app in plain English and Claude builds a working one in the chat in about 90 seconds.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/1a84cccbfa15d8b7a62770e38068bb1fb1939c75/reels/2026-12-09/app-cover.jpg",
+    "tags": "app build an app no code claude booking app small business prototype mobile app idea startup"
+  },
+  {
     "slug": "seven",
     "date": "2026-12-08 19:30",
     "title": "Seven free Claude skills worth installing",
