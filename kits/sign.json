@@ -1,0 +1,114 @@
+{
+  "slug": "sign",
+  "keyword": "SIGN",
+  "name": "SignuDoc setup guide",
+  "checked": "2 Dec 2026",
+  "description": "The setup guide from the reel: SignuDoc is a free, open source e-signature app. You put it on your own Vercel account, upload a PDF, drop in signature boxes and send a link. Here are the steps from its own page, and the costs.",
+  "page": {
+    "title": "Send contracts to sign without paying per seat",
+    "mark": "SignuDoc",
+    "sub": "SignuDoc is an open source e-signature app (MIT licence, not affiliated with DocuSign). You upload a PDF, place the signature boxes and send a link. The other person signs on any phone with no account, it sends reminders, and everyone gets a sealed PDF and an audit certificate. It runs on your own Vercel account, with your own branding.",
+    "prompt_how": "The project is on GitHub. Open it and use the Deploy to Vercel button in its README. The steps below are from that README:\ngithub.com/NYLLON-SOFTWARE/SignuDoc",
+    "prompt_note": "Its README says there is nothing to type in Vercel and no terminal to open.",
+    "tested_label": "what we checked",
+    "tested_title": "We read its code page on GitHub. We did not install it",
+    "results": [
+      {
+        "name": "Open source, MIT licence, updated recently",
+        "ok": true
+      },
+      {
+        "name": "Signers need no account: a link, on any phone",
+        "ok": true
+      },
+      {
+        "name": "Reminders, a sealed PDF and an audit certificate",
+        "ok": true
+      },
+      {
+        "name": "$8,100 a year for 15 DocuSign seats: SignuDoc's own estimate",
+        "ok": true
+      },
+      {
+        "name": "Installing it and signing a real document ourselves",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We read SignuDoc's GitHub page and README. It is **open source under the MIT licence** and describes itself as **not affiliated with DocuSign**. Per its README: upload a PDF, add **up to 25 signers**, place signature, initials, date and other fields, and each signer gets **a link by email** and signs on **any phone, tablet or computer**; **people who only sign never need an account**. It sends **automatic reminders** and every finished PDF and its **audit certificate** carry a seal. Its README says **a 15-person team pays DocuSign $8,100 a year** for Business Pro seats ($5,400 for Standard), and calls those figures \"estimates for illustration, not quotes\". **Not checked:** we have not installed it or signed anything with it, and we did not check DocuSign's prices on DocuSign's own page.",
+    "tip": "**The tip:** do step 5 (your own email domain on Resend) before you send to anyone. Until then, its emails reach only the address on your Resend account.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
+  "followups": [
+    {
+      "label": "Walk me through it",
+      "prompt": "I want to set up SignuDoc from this README: [paste the README]. I have never used Vercel. Walk me through it one step at a time and wait for me to say done before the next step.",
+      "note": "Paste the README itself so Claude follows the real steps."
+    },
+    {
+      "label": "Is it right for my business?",
+      "prompt": "I send about [number] documents a month to [who signs them]. Using only this README, [paste it], tell me what SignuDoc costs me on free plans and when I would need to pay for Vercel Pro.",
+      "note": "Its README says the free plans carry about 250 documents a month."
+    },
+    {
+      "label": "My first template",
+      "prompt": "Turn my [contract or form] into a list of the fields a signer needs to fill in: signatures, initials, dates, text boxes, and who signs in what order.",
+      "note": "Then place those fields in SignuDoc."
+    }
+  ],
+  "checklist_title": "Set it up in five steps",
+  "checklist": [
+    {
+      "title": "Click Deploy to Vercel",
+      "detail": "On the GitHub page, then sign in to Vercel (a free account works for personal use)."
+    },
+    {
+      "title": "Add three free services",
+      "detail": "Resend (email), Neon Postgres and a private Vercel Blob store, each on a free plan, as the README lists."
+    },
+    {
+      "title": "Click Deploy",
+      "detail": "Vercel builds your own copy. Nothing to type, no terminal."
+    },
+    {
+      "title": "Open your new site",
+      "detail": "Name your organisation and create the first account, which is the administrator."
+    },
+    {
+      "title": "Set up your email domain",
+      "detail": "Add your domain on Resend, or emails only reach your own Resend address."
+    }
+  ],
+  "safety": [
+    "**Free for personal use only on Vercel.** Its README says Vercel's free plan is for personal, non-commercial use; a company on Vercel Pro pays $20 a month. The free services carry about 250 documents a month.",
+    "**The $8,100 is an estimate.** SignuDoc's own README calls its cost figures \"estimates for illustration, not quotes\". We did not check DocuSign's prices.",
+    "**You run it, so you look after it.** It lives on your own account: keep it updated and keep the signed PDFs backed up. For contracts with legal weight, check the e-signature rules where you are."
+  ],
+  "email": {
+    "tested": "We read SignuDoc's GitHub page: free, open source, signers need no account, and it runs on your own Vercel account. We have not installed it ourselves. The setup guide is on your guide page: plan.signalservice.ai/sign",
+    "safety": "Vercel's free plan is for personal, non-commercial use.",
+    "question": "what do you need people to sign?"
+  },
+  "dm": {
+    "keyword": "SIGN",
+    "replies": [
+      "Sent! Check your DMs for the setup guide.",
+      "Done, the setup guide is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the setup guide for SignuDoc: the free, open source way to send contracts to sign on any phone.\nTap below 👇",
+    "button": "Get the setup guide",
+    "link": "https://plan.signalservice.ai/sign?utm_source=instagram&utm_medium=autodm&utm_campaign=sign"
+  },
+  "hub": {
+    "date": "2026-12-16 19:30",
+    "title": "Send contracts to sign without paying per seat",
+    "line": "A free, open source e-signature app on your own account: send a contract, they sign on their phone.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/478e05b9218adc5abf7ce710308c674e41ea8171/reels/2026-12-16/sign-cover.jpg",
+    "tags": "esignature e-signature docusign contract sign pdf open source vercel github small business freelance"
+  }
+}
