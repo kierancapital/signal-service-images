@@ -1,0 +1,114 @@
+{
+  "slug": "seven",
+  "keyword": "SEVEN",
+  "name": "Seven Claude skills guide",
+  "checked": "2 Dec 2026",
+  "description": "All seven skills from the reel, by name, with where each comes from and how to add a skill file to Claude: humanizer, hundred-million-offers, mom-test, influence-psychology, contagious, good-strategy-bad-strategy and doc-coauthoring.",
+  "page": {
+    "title": "Seven free Claude skills worth installing",
+    "mark": "The 7 skills",
+    "sub": "A skill is one file that teaches Claude a job it does badly on its own. Add it once and Claude follows it. These seven are free on GitHub: one rewrites anything that sounds like AI, one builds an offer, one writes customer interview questions, one scores your copy, one makes word of mouth, one is a whole strategy book, and one writes proposals. We ran all seven on one sample business.",
+    "prompt_how": "First get the seven skill files. All are free on GitHub:\n1. humanizer: github.com/blader/humanizer\n2. hundred-million-offers: github.com/wondelai/skills\n3. mom-test: github.com/wondelai/skills\n4. influence-psychology: github.com/wondelai/skills\n5. contagious: github.com/wondelai/skills\n6. good-strategy-bad-strategy: github.com/wondelai/skills\n7. doc-coauthoring: github.com/anthropics/skills\nAdd them to Claude (the five steps below), then paste this, with your business in the square brackets.",
+    "prompt_note": "You can also attach the seven files straight to one chat. That is how we tested them.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran all seven on a sample window cleaner",
+    "results": [
+      {
+        "name": "humanizer: a line of fluff became \"for $18 a visit\"",
+        "ok": true
+      },
+      {
+        "name": "hundred-million-offers: a named shopfront plan with a rain guarantee",
+        "ok": true
+      },
+      {
+        "name": "mom-test: five questions about what customers really did",
+        "ok": true
+      },
+      {
+        "name": "influence-psychology: \"Call us for a quote\" went from 2 to 8 out of 10",
+        "ok": true
+      },
+      {
+        "name": "Each one installed as a skill (we attached the files to one chat)",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We attached the seven skill files, unchanged, to one Claude chat and asked it to use each on the same invented business: a two-person window cleaner, 60 houses, **$18 a clean**. **humanizer** turned \"We are thrilled to announce that our cutting-edge window cleaning solutions...\" into \"We clean house windows for **$18 a visit** and leave them streak-free.\" **hundred-million-offers** built \"The Before-Opening Shopfront Plan\" with a **\"Rain Check\" guarantee**. **mom-test** wrote five questions about past behavior, like \"Tell me about the last time a cleaner let you down.\" **influence-psychology** scored \"Call us for a quote\" **2 out of 10** and rewrote it to an **8**. **good-strategy-bad-strategy** said to win low-rise offices and **not to chase high-rise work**. **contagious** came up with a **$16 Street Round deal** when three neighbors sign up. **doc-coauthoring** outlined a proposal to a landlord with **40 properties**. **Not checked:** each one installed as a permanent skill. Five of the seven come from one collection, wondelai/skills.",
+    "tip": "**The tip:** give it the real numbers (your price, your customers, your area). Every good answer we got was built on a real figure.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Use each of the attached skills, one at a time, on my business. My business: [what you do, where, how many customers you have, your price].\n\nFor each skill, give me its result under its own heading:\n1) humanizer: rewrite this line so it doesn't sound like AI: [a line from your website or flyer].\n2) hundred-million-offers: build me one offer for [the customers you want more of].\n3) mom-test: write five questions to ask a customer, about what they have really done, not what they might do.\n4) influence-psychology: score this call to action out of 10 and rewrite it: [your call to action].\n5) good-strategy-bad-strategy: tell me what to chase and what not to chase next.\n6) contagious: give me one idea that gets my customers talking about us.\n7) doc-coauthoring: outline a one-page proposal to [a bigger customer you want].\n\nRules: use only facts I've given you. If you need a fact you don't have, ask me or leave a gap in square brackets. Never invent a customer, a number or a quote.",
+  "followups": [
+    {
+      "label": "One skill properly",
+      "prompt": "Use only the [skill name] skill, and go deeper on my business: [what you want from it]. Ask me the questions it needs answered first.",
+      "note": "One at a time gives longer, sharper answers."
+    },
+    {
+      "label": "Your whole website",
+      "prompt": "Use humanizer on every paragraph of my homepage: [paste it]. Show the old line and the new line side by side.",
+      "note": "It refused to invent equipment for us. Keep it to the truth."
+    },
+    {
+      "label": "Test it on a reader",
+      "prompt": "Here is my finished proposal: [paste it]. Read it as [the person it is for] would and tell me what they would still want to know.",
+      "note": "This is the last stage of doc-coauthoring."
+    }
+  ],
+  "checklist_title": "Add a skill in five steps",
+  "checklist": [
+    {
+      "title": "Turn on code execution",
+      "detail": "In Claude: Settings, Capabilities, then \"Code execution and file creation\" (called \"Create and edit files\" in the newer layout)."
+    },
+    {
+      "title": "Download each skill",
+      "detail": "On GitHub, open the repository, press Code, then Download ZIP. Inside, find the folder with the skill's name; its SKILL.md file is the skill."
+    },
+    {
+      "title": "Zip one folder per skill",
+      "detail": "Each skill goes up as its own ZIP of that skill's folder."
+    },
+    {
+      "title": "Upload it to Claude",
+      "detail": "Customize, then Skills, then \"+\", \"+ Create skill\" and \"Upload a skill\". Choose the ZIP. Repeat for all seven."
+    },
+    {
+      "title": "Ask for the job",
+      "detail": "Paste the prompt. Or skip the upload and attach the SKILL.md files to one chat, as we did."
+    }
+  ],
+  "safety": [
+    "**Read a skill before you upload it.** Skills can run scripts. These are plain text files from public GitHub repositories, so open each one and check it first.",
+    "**Check your plan.** Anthropic's help page says skills work on Free and paid plans with code execution switched on; Anthropic's skills repository says paid plans. See support.claude.com/en/articles/12512180-using-skills-in-claude.",
+    "**It is only as true as what you tell it.** The skills build on your facts. Check every number before you print or post anything."
+  ],
+  "email": {
+    "tested": "We ran seven free Claude skills on one sample window cleaner. humanizer turned AI fluff into \"$18 a visit\" and influence-psychology took a call to action from 2 to 8 out of 10. All seven, with links, are on your guide page: plan.signalservice.ai/seven",
+    "safety": "Read each skill file before you upload it.",
+    "question": "which skill are you adding first?"
+  },
+  "dm": {
+    "keyword": "SEVEN",
+    "replies": [
+      "Sent! Check your DMs for the skills.",
+      "Done, the skills are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere are all seven free Claude skills, with where to get each one and how to add it to Claude.\nTap below 👇",
+    "button": "Get the skills",
+    "link": "https://plan.signalservice.ai/seven?utm_source=instagram&utm_medium=autodm&utm_campaign=seven"
+  },
+  "hub": {
+    "date": "2026-12-08 19:30",
+    "title": "Seven free Claude skills worth installing",
+    "line": "Seven free skill files that teach Claude jobs it does badly on its own, from copywriting to strategy.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/0379a4a40be8f8ea033e43a5af5291d87a49d04d/reels/2026-12-08/seven-cover.jpg",
+    "tags": "claude skills small business marketing copywriting offers strategy humanizer sales proposal free github"
+  }
+}
