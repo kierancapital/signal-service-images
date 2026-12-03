@@ -1,0 +1,114 @@
+{
+  "slug": "app",
+  "keyword": "APP",
+  "name": "Build an app prompt guide",
+  "checked": "2 Dec 2026",
+  "description": "The app builder prompt from the reel: describe your app in plain English and Claude builds a working app right in the chat in about ninety seconds, with nothing to install. Say what you don't like and it rebuilds it.",
+  "page": {
+    "title": "Build your app in ninety seconds",
+    "mark": "The app builder",
+    "sub": "One free prompt from the reel. Say what the app does, who it's for and how it should look, and Claude builds a working app right in the chat that you can tap through straight away. Don't like something? Say so, and it rebuilds it in about a minute. It lives in the chat, but it's easy to put online.",
+    "prompt_how": "Paste this into a Claude chat and replace the parts in square brackets with your own app. Our dog groomer example is below each bracket's description.",
+    "prompt_note": "The more you say about what happens when someone taps, the better it works.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves: a booking app for a dog groomer",
+    "results": [
+      {
+        "name": "A working app in the chat in about 90 seconds",
+        "ok": true
+      },
+      {
+        "name": "Three sizes, three services, prices that change as you tap",
+        "ok": true
+      },
+      {
+        "name": "A booked slot can't be booked twice",
+        "ok": true
+      },
+      {
+        "name": "A diary that adds up today's earnings: $62, 2 dogs",
+        "ok": true
+      },
+      {
+        "name": "Putting it online for real customers: not done",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked for a booking app for an invented mobile dog groomer called Muddy Paws. Claude thought for 36 seconds and the app was on screen in **about 90 seconds**: a paw logo, **three dog sizes**, **three services** with prices that change with the size (a full groom **$40, $50 or $60**), seven days, six time slots with booked ones greyed out, name and ZIP code boxes and a running total. A **booked slot can't be booked twice**, and the **Diary** tab showed \"You'll earn today **$62** · 2 dogs\". The first version's labels were hard to read; **one line** and it **rebuilt the app in about a minute**. Claude said itself: \"Bookings only last while this chat is open.\" **Not checked:** we didn't put it online, and we didn't book a slot all the way through to a new diary entry.",
+    "tip": "**The tip:** if something looks wrong, say exactly what (\"the labels are hard to read\") rather than \"make it better\".",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Build me a working [kind of app, for example: booking app] for [who it is for, for example: a mobile dog groomer called Muddy Paws], and make it work right here in this chat. Phone-sized, in portrait.\n\n[What a user does, step by step. For example: a customer picks the dog's size, picks a service (full groom, bath and tidy, nail trim) and sees the price change, picks a day and a free time slot, types their name and postcode, and presses Book.]\n\n[One rule it must follow. For example: a booked slot can't be booked twice.]\n\n[A second tab for you. For example: a second tab called Diary shows me today's bookings in order with the total I'll earn.]\n\nMake it look like a real app someone paid for: [the look, for example: warm colors, big buttons, a paw logo].",
+  "followups": [
+    {
+      "label": "Fix what you see",
+      "prompt": "[What you don't like, for example: the labels are hard to read]. Fix that and rebuild the app.",
+      "note": "One line fixed ours in about a minute."
+    },
+    {
+      "label": "Add a feature",
+      "prompt": "Add [the feature, for example: a cancel button on each booking in the Diary] and keep everything else the same.",
+      "note": "One change at a time is easiest to check."
+    },
+    {
+      "label": "Put it online",
+      "prompt": "How do I publish this app so I can send a link to it? Walk me through it step by step.",
+      "note": "In Claude, open the app and use its Publish or Share button to get a public link you can send to anyone."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Describe your app",
+      "detail": "What it does, who it is for, what happens when someone taps, and how it should look."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "In a normal chat. Nothing to install."
+    },
+    {
+      "title": "Tap through it",
+      "detail": "Try every button, as your customer would."
+    },
+    {
+      "title": "Say what to change",
+      "detail": "One thing at a time. It rebuilds in about a minute."
+    },
+    {
+      "title": "Put it online",
+      "detail": "In Claude, open the app (it is an artifact) and use its Publish or Share button to get a public link. Send that link to anyone."
+    }
+  ],
+  "safety": [
+    "**Bookings only last while the chat is open.** Claude told us so. To take real bookings from customers you would need somewhere to store them.",
+    "**Test it before anyone relies on it.** Try every button and every wrong input yourself.",
+    "**Real customer data needs care.** If you put it online with names and addresses, you are responsible for keeping them safe."
+  ],
+  "email": {
+    "tested": "We asked Claude for a booking app for a dog groomer. A working app appeared in the chat in about 90 seconds, and one line rebuilt it when we didn't like the labels. The prompt is on your guide page: plan.signalservice.ai/app",
+    "safety": "Bookings only last while the chat is open.",
+    "question": "what app would you build?"
+  },
+  "dm": {
+    "keyword": "APP",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the free app builder prompt: describe your app in plain English and Claude builds a working one right in the chat.\nTap below 👇",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/app?utm_source=instagram&utm_medium=autodm&utm_campaign=app"
+  },
+  "hub": {
+    "date": "2026-12-09 19:30",
+    "title": "Build your app in ninety seconds",
+    "line": "One free prompt: describe an app in plain English and Claude builds a working one in the chat in about 90 seconds.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/1a84cccbfa15d8b7a62770e38068bb1fb1939c75/reels/2026-12-09/app-cover.jpg",
+    "tags": "app build an app no code claude booking app small business prototype mobile app idea startup"
+  }
+}
