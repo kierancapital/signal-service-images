@@ -1,0 +1,114 @@
+{
+  "slug": "invoice",
+  "keyword": "INVOICE",
+  "name": "Unpaid invoices prompt guide",
+  "checked": "2 Dec 2026",
+  "description": "The unpaid invoices prompt from the reel: give Claude your unpaid invoices, your balance and your bills, and it sorts who owes you, drafts every reminder and maps your cash day by day. Nothing is sent.",
+  "page": {
+    "title": "Let Claude chase your unpaid invoices",
+    "mark": "The invoice chaser",
+    "sub": "One free prompt from the reel. Paste in your unpaid invoices, your bank balance and your bills. Claude sorts who is late and by how much, drafts a reminder for each that gets firmer the later it is, tells you who to phone instead, and maps your cash day by day to show when it would run out.",
+    "prompt_how": "Paste this into a Claude chat and fill in the square brackets with your own invoices and bills. It is the same three jobs Anthropic's Claude for Small Business does with your accounts connected, done by hand.",
+    "prompt_note": "Want it connected to your accounts instead? That is Claude for Small Business: it needs a paid Claude plan (Pro, Max, Ultra, Team or Enterprise) and you add it at claude.ai/customize/plugins. We did not test that plugin.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on seven made-up invoices",
+    "results": [
+      {
+        "name": "$8,890 overdue across 5 invoices, sorted most overdue first",
+        "ok": true
+      },
+      {
+        "name": "A reminder for each, from \"Quick reminder\" to \"Final reminder\"",
+        "ok": true
+      },
+      {
+        "name": "It said which customers to phone as well as emailing (three of them)",
+        "ok": true
+      },
+      {
+        "name": "A day by day cash map, and the day payroll fails",
+        "ok": true
+      },
+      {
+        "name": "Anthropic's Claude for Small Business plugin itself",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We typed seven **made-up** unpaid invoices for a made-up sign company in Austin, Texas into a plain Claude chat, with a bank balance and three bills. It sorted them most overdue first: **$8,890 overdue** across **5 invoices**, $12,060 owed in all. It drafted five reminders, from a gentle **\"Quick reminder\"** at **5 days** late to a **\"Final reminder\"** at **49 days**, and said to **phone three customers** as well as emailing, because an email alone is easy to ignore. Its day by day cash map showed the money running out on payday, **$3,350 short** for payroll. Then it noticed **payday was Christmas Day, when the banks are closed**, so payroll would really have to be funded **three days earlier**. It said a late fee should only go in if your own invoice terms set one, and ended: \"Nothing has been sent or saved.\" **Not checked:** Anthropic's Claude for Small Business plugin (it needs your real accounts connected).",
+    "tip": "**The tip:** add a second case, \"what if my two biggest customers pay next week?\". Seeing both lines side by side shows you who to chase first.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "You are my accounts assistant. I run a [kind of business] in [your city and state]. Today is [today's date, with the day of the week]. Here are my unpaid invoices (customer, amount, due date): [for each one: customer, amount, due date]. My bank balance today is [amount]. Bills coming up: [for each one: what it is, amount, date it goes out, including payroll]. Do three jobs. 1) Sort the invoices, most overdue first, with days overdue, the total overdue and the total owed to me. 2) Write the reminder email for each overdue invoice, friendlier for the newest and firmer the later it is, and tell me if I should phone anyone instead of emailing. 3) Map my cash day by day to [the end of the month] in two cases: nobody pays, or the two biggest overdue invoices pay on [date]. Tell me the exact date I can't cover a bill, and anything about the dates I should watch out for. Don't send or save anything.",
+  "followups": [
+    {
+      "label": "Make them sound like me",
+      "prompt": "Rewrite the emails in my own tone: [paste an email you have sent before]. Keep the amounts and dates exactly the same.",
+      "note": "Check every figure again after any rewrite."
+    },
+    {
+      "label": "A phone script",
+      "prompt": "Write me a short, calm phone script for [customer], who is [number] days late: what to say, what to ask, and what to agree before I hang up.",
+      "note": "It told us a call finds out fast if there is a dispute."
+    },
+    {
+      "label": "Next week",
+      "prompt": "Here is what was paid since last time: [payments]. Update the list, the emails and the cash map.",
+      "note": "Run it every week until the list is empty."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Gather your invoices",
+      "detail": "Customer, number, amount and due date for each unpaid one."
+    },
+    {
+      "title": "Add your balance and bills",
+      "detail": "Your bank balance today, and every bill to the end of the month, payroll included."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Fill in the brackets. It drafts everything and sends nothing."
+    },
+    {
+      "title": "Check every figure",
+      "detail": "Compare the totals and the days late with your own records."
+    },
+    {
+      "title": "Send them yourself",
+      "detail": "Read each email, phone where it says, then send from your own email."
+    }
+  ],
+  "safety": [
+    "**Nothing sends until you do.** Claude only drafts. Check each email before it goes, and in Claude for Small Business you approve before anything sends, posts or pays.",
+    "**Check any late fee.** Claude only suggests a late fee if your own invoice terms set one. Check your terms, and the rules where you are, before you add one.",
+    "**Keep customer details safe.** Only paste in what Claude needs, and follow your own rules on customer data."
+  ],
+  "email": {
+    "tested": "We gave Claude seven made-up invoices. It found $8,890 overdue, drafted a reminder for each and showed the day payroll couldn't be paid. The prompt is on your guide page: plan.signalservice.ai/invoice",
+    "safety": "Claude only drafts: check every email and figure before you send.",
+    "question": "how many unpaid invoices are you chasing?"
+  },
+  "dm": {
+    "keyword": "INVOICE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the free invoice prompt: paste it into Claude with your unpaid invoices, and it drafts every reminder and maps your cash.\nTap below 👇",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/invoice?utm_source=instagram&utm_medium=autodm&utm_campaign=invoice"
+  },
+  "hub": {
+    "date": "2026-12-07 19:30",
+    "title": "Let Claude chase your unpaid invoices",
+    "line": "One free prompt: Claude sorts who owes you, drafts every reminder and shows the day your cash runs out.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/5bb9955facaab6f9487aa9bed4d2d4490f017812/reels/2026-12-07/invoice-cover.jpg",
+    "tags": "invoices unpaid late payment cash flow small business accounting reminders money claude bookkeeping"
+  }
+}
