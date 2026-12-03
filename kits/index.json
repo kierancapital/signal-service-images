@@ -1,5 +1,13 @@
 [
   {
+    "slug": "menu",
+    "date": "2026-12-10 19:30",
+    "title": "Turn any menu into pictures",
+    "line": "One free prompt for ChatGPT: any menu in English, in your money, with a picture of every dish.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/3c842027985a7d25d3bd7a876f0072c315f51820/reels/2026-12-10/menu-cover.jpg",
+    "tags": "menu translate travel food restaurant chatgpt holiday japan foreign language prices pictures abroad"
+  },
+  {
     "slug": "app",
     "date": "2026-12-09 19:30",
     "title": "Build your app in ninety seconds",
