@@ -1,0 +1,114 @@
+{
+  "slug": "advisor",
+  "keyword": "ADVISOR",
+  "name": "Claude advisor setup guide",
+  "checked": "2 Dec 2026",
+  "description": "The setup guide from the reel: Claude Code's advisor lets a cheaper model do the work and call the smartest model only at key moments. One line turns it on.",
+  "page": {
+    "title": "Make your Claude usage limit last longer",
+    "mark": "The advisor",
+    "sub": "In Claude Code, the advisor lets a cheaper model do the routine work and consult a stronger model only at key moments: planning, a hard bug, the final check. Anthropic's own test found the fastest model with the advisor cost 85% less per task than the middle model working alone. You turn it on with one line.",
+    "prompt_how": "Type this in Claude Code (the Code tab in the Claude desktop app, or the claude command in a terminal). The official page: code.claude.com/docs/en/advisor",
+    "prompt_note": "Anthropic marks the advisor as experimental, so it may change.",
+    "tested_label": "what we checked",
+    "tested_title": "We read Anthropic's docs and blog. We did not measure it",
+    "results": [
+      {
+        "name": "The command, from the official docs: /advisor opus",
+        "ok": true
+      },
+      {
+        "name": "What it does: a second, stronger model at key moments",
+        "ok": true
+      },
+      {
+        "name": "85% less per task: Anthropic's own test, not ours",
+        "ok": true
+      },
+      {
+        "name": "Our own usage with it switched on",
+        "ok": false
+      },
+      {
+        "name": "Which Claude plans have it: not listed",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We read the official doc (**code.claude.com/docs/en/advisor**) and Anthropic's blog post on it. The doc says the advisor lets Claude **consult a second, typically stronger model at key moments**, and that pairing a faster model with a stronger advisor **typically costs less** than running the stronger model throughout. The numbers are **Anthropic's own test**: Haiku (the fastest model) with an Opus advisor **cost 85% less per task** than Sonnet (the middle model) alone, though it scored lower than Sonnet working alone. Sonnet with an Opus advisor cost **11.9% less** per task. **Not checked:** we did not run it or measure our own usage, and the docs don't list which plans have it. It works in Claude Code, not in the ordinary Claude chat as far as we could find.",
+    "tip": "**The tip:** the saving comes from the main model being cheaper. Pick Sonnet or Haiku as your main model, then add Opus as the advisor.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "/advisor opus",
+  "followups": [
+    {
+      "label": "Pick from a list",
+      "prompt": "/advisor",
+      "note": "Opens a picker so you can choose the advisor model."
+    },
+    {
+      "label": "Turn it off",
+      "prompt": "/advisor off",
+      "note": "Back to one model doing everything."
+    },
+    {
+      "label": "Always on",
+      "prompt": "{\"advisorModel\": \"opus\"}",
+      "note": "The setting from the official docs, for your Claude Code settings file. Or start Claude Code with: claude --advisor opus"
+    }
+  ],
+  "checklist_title": "Set it up in five steps",
+  "checklist": [
+    {
+      "title": "Open Claude Code",
+      "detail": "The Code tab in the Claude desktop app, or claude in a terminal. It needs a paid Claude plan or an API account."
+    },
+    {
+      "title": "Choose a cheaper main model",
+      "detail": "Sonnet or Haiku. Haiku can call the advisor but can't be one."
+    },
+    {
+      "title": "Type /advisor opus",
+      "detail": "Opus becomes the advisor. Subagents use the same advisor."
+    },
+    {
+      "title": "Work as normal",
+      "detail": "The main model asks the advisor when it needs to: planning, unclear failures, the final check."
+    },
+    {
+      "title": "Watch your limit",
+      "detail": "Advisor calls still count toward your plan's usage limits. Type /advisor off to stop."
+    }
+  ],
+  "safety": [
+    "**It is experimental.** Anthropic says so on the docs page, so it can change or be removed. It needs the Anthropic API, Claude Platform on AWS or Claude Models on Google Cloud: not Bedrock, Vertex Agent Platform or Foundry.",
+    "**Not free usage.** There's nothing extra to buy, but every advisor call adds tokens, and they count toward your plan's limits.",
+    "**The 85% is Anthropic's test, not a promise.** That pairing also scored lower than the middle model on its own. Your saving depends on your work."
+  ],
+  "email": {
+    "tested": "We read Anthropic's advisor docs: type /advisor opus in Claude Code and a cheaper model does the work. In Anthropic's own test, Haiku with an Opus advisor cost 85% less per task than Sonnet alone. The setup guide is on your guide page: plan.signalservice.ai/advisor",
+    "safety": "It is experimental, and advisor calls still count toward your usage limits.",
+    "question": "what do you use Claude Code for?"
+  },
+  "dm": {
+    "keyword": "ADVISOR",
+    "replies": [
+      "Sent! Check your DMs for the setup guide.",
+      "Done, the setup guide is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the setup guide for Claude's advisor: one line in Claude Code, and a cheaper model does the routine work.\nTap below 👇",
+    "button": "Get the setup guide",
+    "link": "https://plan.signalservice.ai/advisor?utm_source=instagram&utm_medium=autodm&utm_campaign=advisor"
+  },
+  "hub": {
+    "date": "2026-12-14 19:30",
+    "title": "Make your Claude usage limit last longer",
+    "line": "One line in Claude Code: a cheaper model does the work and the smartest one steps in only when needed.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/34780e83ac4484252371cae99730920c397c2b3e/reels/2026-12-14/advisor-cover.jpg",
+    "tags": "claude code advisor usage limit opus sonnet haiku cost developer coding tokens anthropic"
+  }
+}
