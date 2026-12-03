@@ -1,0 +1,114 @@
+{
+  "slug": "ultra",
+  "keyword": "ULTRA",
+  "name": "Claude for Open Source guide",
+  "checked": "2 Dec 2026",
+  "description": "The link and the five ways in from the reel: Anthropic's Claude for Open Source gives six months of Claude Ultra to people who build open source software. Here is who qualifies, how to apply and the limits.",
+  "page": {
+    "title": "Get Claude's top plan free for six months",
+    "mark": "Claude for Open Source",
+    "sub": "Anthropic gives six months of Claude Ultra, its top plan, to people who maintain or contribute to open source software. You don't need a famous project: there are five different ways to qualify, and you apply on Anthropic's own page. There are 10,000 places, and Anthropic can close it at any time.",
+    "prompt_how": "Open the page, check the five ways in below, and press Apply now. Everything here is from Anthropic's own page and terms:\nclaude.com/open-source-max\nanthropic.com/claude-for-oss-terms",
+    "prompt_note": "Anthropic does not say on the page what the application form asks.",
+    "tested_label": "what we checked",
+    "tested_title": "We read Anthropic's page and terms. We did not apply",
+    "results": [
+      {
+        "name": "Anthropic's own page: 6 months of Claude Ultra, on us",
+        "ok": true
+      },
+      {
+        "name": "The five ways in, from the page",
+        "ok": true
+      },
+      {
+        "name": "The limit: 10,000 places, open until Anthropic closes it",
+        "ok": true
+      },
+      {
+        "name": "Applying: we did not apply ourselves",
+        "ok": false
+      },
+      {
+        "name": "Whether places are still left",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We read the official page (**claude.com/open-source-max**) and the terms. The offer is **six months of Claude Ultra**, Anthropic's top plan, and you need to meet **any one of five** ways in. The terms say the programme is **limited to 10,000 approved recipients** and stays open **until Anthropic closes it**, and that meeting a threshold **doesn't guarantee acceptance**. The page still showed its Apply now button when we checked. **Not checked:** we did not apply ourselves, so we can't tell you what the form asks or how long a reply takes, and we can't see how many of the 10,000 places are gone.",
+    "tip": "**The tip:** if you are close to a number but not over it, the page itself says to apply anyway and tell them about your work.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Claude for Open Source: https://claude.com/open-source-max\nThe terms: https://www.anthropic.com/claude-for-oss-terms\n\nThe five ways in (you need any one):\n1. You maintain a package or library that 500 or more repositories depend on, or 100 or more packages depend on, or that gets 200,000 or more downloads a month across npm, PyPI and similar.\n2. You are a listed committer or maintainer on a recognised foundation or language project (the page gives examples such as CPython, Rust, the Node.js TSC, an Apache PMC, CNCF, Kubernetes, the Linux kernel, Django and Rails).\n3. You have had 100 or more pull requests merged into repositories you don't own in the last 12 months.\n4. You maintain a repository with 20 or more different outside contributors whose pull requests were merged in the last 12 months.\n5. You maintain a repository with an OpenSSF criticality score of 0.4 or above.\n\nClose but not quite? The page says: apply anyway and tell us about it.",
+  "followups": [
+    {
+      "label": "Do I qualify?",
+      "prompt": "Here is my GitHub profile: [link]. Here are the five ways in to Claude for Open Source: [paste the five from this page]. Tell me which ones I might meet and what I should check myself before I apply. If you can't see a number, say so; don't guess.",
+      "note": "Check every number yourself on GitHub or your package page."
+    },
+    {
+      "label": "Tell them about your work",
+      "prompt": "I maintain [project]. In five plain sentences, help me explain what it does, who uses it and why it matters, using only these facts: [your facts].",
+      "note": "For the \"apply anyway\" case. Keep it true and in your own words."
+    },
+    {
+      "label": "After six months",
+      "prompt": "Make me a reminder list for six months from the day I activate Claude Ultra: what to check, and what happens to my plan.",
+      "note": "The free months do not renew by themselves."
+    }
+  ],
+  "checklist_title": "Apply in five steps",
+  "checklist": [
+    {
+      "title": "Open the page",
+      "detail": "claude.com/open-source-max, the official page from Anthropic."
+    },
+    {
+      "title": "Check the five ways in",
+      "detail": "You need any one. Look up your real numbers first."
+    },
+    {
+      "title": "Read the terms",
+      "detail": "anthropic.com/claude-for-oss-terms: one person only, not a company."
+    },
+    {
+      "title": "Press Apply now",
+      "detail": "Tell them which way in you meet, with links they can check."
+    },
+    {
+      "title": "Activate within 90 days",
+      "detail": "If you get a code, the six months start the day you activate it."
+    }
+  ],
+  "safety": [
+    "**No guarantee of a place.** The terms say meeting a threshold doesn't guarantee acceptance, there are 10,000 places, and it stays open only until Anthropic closes it.",
+    "**Read the small print.** It has no cash value, you may still be charged for overages, it is for a person (not a company), and it does not renew by itself. If you already pay for a plan, that plan resumes afterwards unless you cancel it.",
+    "**Be honest in the form.** Only claim the numbers you really have."
+  ],
+  "email": {
+    "tested": "We read Anthropic's Claude for Open Source page and terms: six months of Claude Ultra, five ways to qualify, 10,000 places. We did not apply ourselves. The link and the five ways in are on your guide page: plan.signalservice.ai/ultra",
+    "safety": "There are 10,000 places and no guarantee, so apply soon and check the terms.",
+    "question": "which open source project do you work on?"
+  },
+  "dm": {
+    "keyword": "ULTRA",
+    "replies": [
+      "Sent! Check your DMs for the guide.",
+      "Done, the guide is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting 🙌\nHere's the link and the five ways in: Anthropic's own page for six months of Claude Ultra, free for open source builders.\nTap below 👇",
+    "button": "Get the guide",
+    "link": "https://plan.signalservice.ai/ultra?utm_source=instagram&utm_medium=autodm&utm_campaign=ultra"
+  },
+  "hub": {
+    "date": "2026-12-13 19:30",
+    "title": "Get Claude's top plan free for six months",
+    "line": "Anthropic gives six months of Claude Ultra to open source builders. The link and the five ways in.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/2f4afe8ab6c72f806ddeb03c11b510867944e33d/reels/2026-12-13/ultra-cover.jpg",
+    "tags": "claude ultra open source free plan anthropic github developer coding maintainer pull requests"
+  }
+}
