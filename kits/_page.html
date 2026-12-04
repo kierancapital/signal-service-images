@@ -279,7 +279,7 @@ if (store.get("kit_" + KIT) === "1") unlock(false, "");
 // Nobody can lose their guide: after INBOX_WAIT_MS a link appears that opens it right here.
 // INBOX_GATE: "off" = the guide opens on the page for everyone (as before) · "gmail" = Gmail addresses get the inbox screen · "all" = everyone does.
 // Only switch it on once the live welcome email's guide link ends in ?k=… (otherwise the email leads back to the email box).
-const INBOX_GATE = "off";
+const INBOX_GATE = "all";
 const INBOX_WAIT_MS = 60000;
 const SENDER = "news@daily.signalservice.ai";
 const isGmail = (email) => /@(gmail|googlemail)\.com$/i.test(email);
