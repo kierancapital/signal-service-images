@@ -104,13 +104,26 @@ details.code pre{margin:0;background:var(--ink);color:#F3F0E8;font-family:var(--
     <div class="body">
       <h1>{{title_marked}}</h1>
       <p class="sub">{{sub}}</p>
-      <form id="gate" novalidate>
+      <form id="gate" novalidate data-sparkloop-upscribe="false">
         <label class="q" for="email">Enter your email to open it</label>
         <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" required>
         <button class="btn" id="go" type="submit">Claim my guide</button>
         <div class="err" id="err">That email doesn't look right. Try again?</div>
         <p class="small">You'll also be added to our free newsletter, Signal Service, so you can stay ahead with AI. Unsubscribe any time.</p>
       </form>
+    </div>
+  </section>
+
+  <!-- Inbox screen (built 2026-12-04, switch: INBOX_GATE in the script). Gmail sign-ups are sent to their inbox to open the guide from our email. -->
+  <section class="win" id="inbox" hidden>
+    <div class="chrome"><i></i><i></i><i></i><span>one last step</span><b class="pill green">SENT</b></div>
+    <div class="body">
+      <h2>Your guide is in your inbox</h2>
+      <p>We just emailed it to <b id="inbox-email"></b>. Open the email and tap the button inside to unlock your guide.</p>
+      <a class="btn" id="open-mail" href="#" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none;margin-bottom:18px">Open Gmail</a>
+      <p class="note" id="mail-hint" style="display:none">Didn't open? Go to your email app and search "Signal Service".</p>
+      <p class="note"><b>Not there?</b> Look in Spam or Promotions. Open our email and tap "Not spam" (or drag it to Primary), so your guide and everything after it reaches you.</p>
+      <p class="small" id="inbox-wait">It can take a minute to arrive.</p>
     </div>
   </section>
 
@@ -181,13 +194,24 @@ const KIT = "{{slug}}";
 const $ = (id) => document.getElementById(id);
 const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const q = new URLSearchParams(location.search);
+// ---- Paid recommendations pop-up (SparkLoop "Signup Flow"), built 2026-12-02. The code is further down, above send(). ----
+// SPARKLOOP_ID is the publication ID from SparkLoop → Settings → Script (it looks like pub_1a2b3c…; it is public, not a secret).
+// "" = switched off: none of the pop-up code loads or runs, and the page behaves exactly as before.
+const SPARKLOOP_ID = "";
+const RECS_FOR_EXISTING = false; // false = new sign-ups only. An email already on our list just gets its guide.
+// SparkLoop's own links put a tag in the address that its script reads when it starts: its install check (SLVerifyInstall),
+// its test and debug modes, and partner links (someone recommending us). On those visits the address is left alone and the
+// script loads with the page. slTest = the three that are us checking the set-up.
+const slTest = Boolean(SPARKLOOP_ID) && ["SLVerifyInstall", "test_mode", "debug"].some((k) => q.has(k));
+const slLink = slTest || (Boolean(SPARKLOOP_ID) && ["partner_mode", "rh_ref", "rh_partner", "sl_campaign", "subscriber_id"].some((k) => q.has(k)));
+const SL_CHECK_EMAIL = "signup@sparkloop.co"; // the address SparkLoop's install check tells you to type into the form
 const utm = {utm_source: q.get("utm_source") || "kit", utm_medium: q.get("utm_medium") || "", utm_campaign: q.get("utm_campaign") || KIT};
 // Tidy address bar (2026-11-15, Kieran: the URL looked cluttered): the tracking tags are read above, then dropped from the
 // address so people see plan.signalservice.ai/<kit>. A reload in the same tab still counts the sign-up under its source.
 try {
   if (q.get("utm_source")) sessionStorage.setItem("utm_" + KIT, JSON.stringify(utm));
   else { const kept = JSON.parse(sessionStorage.getItem("utm_" + KIT) || "null"); if (kept) Object.assign(utm, kept); }
-  if (location.search && history.replaceState) history.replaceState(null, "", location.pathname + location.hash);
+  if (location.search && history.replaceState && !slLink) history.replaceState(null, "", location.pathname + location.hash);
 } catch (e) {}
 
 // The library (optional). The Worker's page builder only knows the shape every kit shares (1 prompt, 3 follow-ups, a 5-point list), so a kit
@@ -248,6 +272,55 @@ function unlock(scroll, message){
 // email box for anyone who added #kit to the address; it only existed for the kit email, which is switched off.)
 if (store.get("kit_" + KIT) === "1") unlock(false, "");
 
+// ---- Inbox screen (built 2026-12-04; 01 Process/Email Deliverability.md, "Inbox screen") ----
+// Why: Gmail hid our emails from almost every Gmail sign-up (2.7% ever opened, against 25% elsewhere), because the guide showed on
+// the page and nobody needed the email. With this on, a NEW Gmail sign-up is sent to their inbox: the guide opens from the
+// button in our welcome email (its link ends ?k=<subscriber id>). Finding, opening and clicking that email is what tells Gmail we're wanted.
+// Nobody can lose their guide: after INBOX_WAIT_MS a link appears that opens it right here.
+// INBOX_GATE: "off" = the guide opens on the page for everyone (as before) · "gmail" = Gmail addresses get the inbox screen · "all" = everyone does.
+// Only switch it on once the live welcome email's guide link ends in ?k=… (otherwise the email leads back to the email box).
+const INBOX_GATE = "off";
+const INBOX_WAIT_MS = 60000;
+const SENDER = "news@daily.signalservice.ai";
+const isGmail = (email) => /@(gmail|googlemail)\.com$/i.test(email);
+// Private test switch: plan.signalservice.ai/<guide>?gate=test shows the inbox screen for any address, whatever INBOX_GATE says
+// (for walking the real path end to end without changing it for the public).
+const gateTest = q.get("gate") === "test";
+const gated = (email) => gateTest || INBOX_GATE === "all" || (INBOX_GATE === "gmail" && isGmail(email));
+// The button fits the reader's email provider. Gmail's link searches for our email, Spam included. The others open the inbox
+// (their web mail has no search link that works for everyone). An address we don't recognise gets no button, just the words.
+function mailButton(email){
+  const dom = (email.split("@")[1] || "").toLowerCase(), phoneApple = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const search = "from:(" + SENDER + ") in:anywhere newer_than:1d";
+  if (/^(gmail|googlemail)\.com$/.test(dom)) return ["Open Gmail", phoneApple ? "googlegmail://" : "https://mail.google.com/mail/?authuser=" + encodeURIComponent(email) + "#search/" + encodeURIComponent(search)];
+  if (/^(outlook|hotmail|live|msn)\./.test(dom)) return ["Open Outlook", phoneApple ? "ms-outlook://" : "https://outlook.live.com/mail/0/"];
+  if (/^(yahoo|ymail|rocketmail)\./.test(dom)) return ["Open Yahoo Mail", phoneApple ? "ymail://" : "https://mail.yahoo.com/"];
+  if (/^(icloud|me|mac)\.com$/.test(dom)) return ["Open Mail", phoneApple ? "message://" : "https://www.icloud.com/mail"];
+  if (/^(proton|protonmail|pm)\./.test(dom)) return ["Open Proton Mail", "https://mail.proton.me/"];
+  return null;
+}
+function showInbox(email){
+  $("gate").closest("section").hidden = true;
+  $("inbox-email").textContent = email;
+  const btn = $("open-mail");
+  const mb = mailButton(email);
+  if (mb) {
+    btn.textContent = mb[0]; btn.href = mb[1];
+    if (!/^https:/.test(mb[1])) btn.removeAttribute("target"); // an app link: stay on this page if the app isn't installed
+    btn.addEventListener("click", () => setTimeout(() => { if (!document.hidden) $("mail-hint").style.display = "block"; }, 1500));
+  } else { btn.style.display = "none"; $("mail-hint").textContent = 'Open your email app and search "Signal Service".'; $("mail-hint").style.display = "block"; }
+  $("inbox").hidden = false;
+  $("inbox").scrollIntoView({behavior: "smooth", block: "start"});
+  setTimeout(() => {
+    const w = $("inbox-wait"), a = document.createElement("a");
+    a.href = "#"; a.textContent = "Open my guide here instead.";
+    a.addEventListener("click", (e) => { e.preventDefault(); $("inbox").hidden = true; unlock(true, "Here's your guide. It's in your email too, so you always have it."); });
+    w.textContent = "Can't find the email? "; w.append(a);
+  }, INBOX_WAIT_MS);
+}
+// Arriving from the button in our email (?k=<subscriber id>, read before the address bar was tidied): straight to the guide.
+if (/^[\w-]{8,}$/.test(q.get("k") || "")) unlock(false, "Here's your guide. Copy the prompt now so you have it.");
+
 // Email check WARNINGS from the Worker (2026-11-16 v2: warn, never block). Every warning has a one-tap way through: the address
 // is resent with keep: true, which skips all checks. "typo" comes with a suggested fix.
 const SIGNUP_WARNINGS = {
@@ -273,18 +346,70 @@ function warn(kind){
   err.append(document.createElement("br"), pick(label, keepMine));
   err.style.display = "block";
 }
+// ---- Paid recommendations pop-up (SparkLoop "Signup Flow"), built 2026-12-02 ----
+// What it does: someone gives their email, the guide unlocks, and SparkLoop's pop-up of recommended newsletters opens on this
+// same page straight away (Kieran, 2 Dec: "they get their guide, and literally it pops up straight away"). The guide is already
+// open behind it, so closing the pop-up costs the reader nothing.
+// Switch and settings: SPARKLOOP_ID near the top of this script. Local test: python3 test_recs_popup.py.
+// Full write-up and the dashboard settings that go with it: 01 Process/Comment Keyword Funnel.md, "Recommendations pop-up".
+let recsAsked = false, recsReady = false;
+function loadRecs(){
+  if (!SPARKLOOP_ID || !RELAY_URL || recsAsked) return;
+  recsAsked = true;
+  // SparkLoop reads these settings from window.SL when it starts (checked in its script, 2 Dec 2026).
+  // scan_forms false: it must not watch our form by itself; we tell it about a sign-up only after our own checks pass.
+  // utm_source / utm_campaign: the address bar is tidied on load, so we hand over the real source and the guide's name
+  // ourselves. That is what lets SparkLoop's reports split earnings by guide and by where the reader came from.
+  window.SL = {scan_forms: false, utm_source: utm.utm_source, utm_campaign: KIT};
+  window.sparkloop_delay = 1; // its default is to wait 0.8 s before starting
+  document.addEventListener("sl:ready", () => { recsReady = true; }, {once: true}); // SparkLoop's own "I have started" signal
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://js.sparkloop.app/embed.js?publication_id=" + encodeURIComponent(SPARKLOOP_ID);
+  s.setAttribute("data-sparkloop", "");
+  document.head.appendChild(s);
+}
+function openRecs(email){
+  if (!SPARKLOOP_ID || !RELAY_URL) return;
+  loadRecs();
+  const began = Date.now(); let done = false, seen = 0;
+  const go = () => {
+    if (done) return;
+    // Until SparkLoop has started, window.SL is only our settings object, so check for its function, not just for SL.
+    const there = window.SL && typeof window.SL.trackSubscriber === "function";
+    if (there && !seen) seen = Date.now();
+    // Normal case: SparkLoop has said it is ready. Safety net: its function has been there 1.5 s with no signal (if they ever rename it).
+    if (there && (recsReady || Date.now() - seen > 1500)) { done = true; try { window.SL.trackSubscriber(email); } catch (e) {} return; }
+    if (Date.now() - began < 12000) setTimeout(go, 100); // keep trying for 12 s, then give up quietly: the guide is open either way
+  };
+  document.addEventListener("sl:ready", go, {once: true}); // open the moment it is ready, with no wait
+  go();
+}
+// Start loading SparkLoop when someone taps into the email box, so it is ready by the time the guide unlocks.
+// People who only look at the page, and return visits that skip the email box, never load it.
+// The exception is a visit from one of SparkLoop's own links (see slLink): there its script has to be on the page from the start.
+if (slLink) loadRecs();
+else if (SPARKLOOP_ID) $("email").addEventListener("focus", loadRecs, {once: true});
+
 async function send(){
   const email = $("email").value.trim();
   $("err").style.display = "none";
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showErr("That email doesn't look right. Try again?"); return; }
   $("go").disabled = true; $("go").textContent = "Sending…";
+  loadRecs(); // if it has not started yet (the box was filled without a tap), load it while the sign-up is on its way
   try {
-    if (!RELAY_URL) { await new Promise((r) => setTimeout(r, 500)); unlock(true, "Preview: nothing was sent. Live, the guide unlocks here."); return; }
+    if (slTest && RELAY_URL && email.toLowerCase() === SL_CHECK_EMAIL) { unlock(true, "SparkLoop install check: this address was not added to the list."); openRecs(email); return; }
+    if (!RELAY_URL) { await new Promise((r) => setTimeout(r, 500)); if (gated(email)) showInbox(email); else unlock(true, "Preview: nothing was sent. Live, the guide unlocks here."); return; }
     const keep = keepTyped !== "" && keepTyped === email.toLowerCase();
     const res = await fetch(RELAY_URL, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({email, lead_magnet: KIT, ...utm, check: true, ...(keep ? {keep: true} : {})})});
     const data = await res.json().catch(() => ({}));
     if (!res.ok || !data.ok) { const x = new Error(data.error || "send"); x.suggestion = data.suggestion; throw x; }
-    unlock(true, data.existing ? "You're already on the list. Here's your guide." : "Done. Your guide is below. Copy the prompt now so you have it.");
+    // New sign-ups on a gated address go to their inbox. People already on the list get no new welcome email, so their guide opens here.
+    if (!data.existing && !keep && gated(email)) showInbox(email);
+    else unlock(true, data.existing ? "You're already on the list. Here's your guide." : "Done. Your guide is below. Copy the prompt now so you have it.");
+    // The pop-up: new sign-ups only, and not for an address the reader kept after a "fake / temporary inbox" warning
+    // (partners only pay for real readers, and junk referrals get a publication paused in the network).
+    if ((RECS_FOR_EXISTING || slTest || !data.existing) && !keep) openRecs(email);
   } catch (err) {
     $("go").disabled = false; $("go").textContent = "Claim my guide";
     if (err.message === "typo" && err.suggestion) askTypo(err.suggestion);
