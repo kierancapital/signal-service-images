@@ -104,6 +104,14 @@
     "tags": "claude skills small business marketing copywriting offers strategy humanizer sales proposal free github"
   },
   {
+    "slug": "handoff",
+    "date": "2026-12-08 14:30",
+    "title": "Move a long Claude chat into a fresh one without losing anything",
+    "line": "One free prompt packs a long Claude chat into a short note a fresh chat can pick up.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6eb148be9b23a44bf17efdf1c77b4a47669dfb85/reels/2026-12-08/handoff-cover.jpg",
+    "tags": "chat handoff long chat context memory summary productivity claude prompt project notes fresh start"
+  },
+  {
     "slug": "invoice",
     "date": "2026-12-07 19:30",
     "title": "Let Claude chase your unpaid invoices",
