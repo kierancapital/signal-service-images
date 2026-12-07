@@ -1,0 +1,114 @@
+{
+  "slug": "invest",
+  "keyword": "INVEST",
+  "name": "Top investor filing guide",
+  "checked": "6 Dec 2026",
+  "description": "The investor prompt from the reel: name a big investor and Claude reads their fund's latest 13F filing on the SEC's own site, then tells you in plain words what they bought, added to, cut and sold. Information, not financial advice.",
+  "page": {
+    "title": "See what any top investor just bought",
+    "mark": "The 13F reader",
+    "sub": "One free prompt from the reel. Big US funds have to report their US stock holdings every quarter in a public filing called a 13F. Put an investor's name in the brackets and Claude finds the latest filing on sec.gov, compares it with the one before, and lists what was newly bought, added to, cut and sold completely, with the link to the filing. This is information from a public filing, not financial advice.",
+    "prompt_how": "Paste this into a Claude chat. Change the investor in square brackets. Claude searches sec.gov by itself.",
+    "prompt_note": "A 13F is weeks old when it comes out. It shows what a fund held at the end of the quarter, not what it holds today.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on Berkshire Hathaway",
+    "results": [
+      {
+        "name": "The latest filing found on sec.gov: about $304 billion in 30 holdings",
+        "ok": true
+      },
+      {
+        "name": "One new name: Bending Spoons, about $689 million",
+        "ok": true
+      },
+      {
+        "name": "Lennar about doubled, Bank of America cut, nothing sold completely",
+        "ok": true
+      },
+      {
+        "name": "Those figures checked by us against the filing on sec.gov",
+        "ok": true
+      },
+      {
+        "name": "Another investor, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked about **Warren Buffett's Berkshire Hathaway**. Claude read 3 pages, all on sec.gov, and found the latest 13F, covering the quarter to the **end of September**. It holds **$304,196,581,325** across **30 securities** in 27 companies. The **only new name** was **Bending Spoons**: **20,689,655 shares, about $689 million**. It also roughly **doubled its Lennar stake**, added to Delta, **cut Bank of America by about 27.5 million shares** and sold nothing completely. We opened the filing on sec.gov ourselves and the total, the number of holdings, the Bending Spoons row and the share counts all **matched**. Claude also listed what a 13F doesn't show: trade dates and prices, anything since the quarter ended, cash, bonds and stocks listed only abroad. Its dollar values for what was added or cut are its own estimates at the quarter end price. **Claude did not say this isn't financial advice, so we're saying it: it isn't.** The figures are from the public filing as we read it on the day we tested.",
+    "tip": "**The tip:** ask for the link to the filing every time and open it. The share counts are right there on the SEC's own page.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Show me what [Warren Buffett's Berkshire Hathaway] just bought. Find this investor's fund's latest 13F quarterly holdings filing on the US SEC's own site (sec.gov EDGAR) and compare it with the filing before it. Tell me: the filing date and which quarter it covers, how many days old it is today, how many holdings it lists and their total value. Then, in plain words, list what was newly bought, added to, cut, and sold completely, each with the number of shares and the dollar value. Put the biggest new buy at the top. Give me the link to the filing on sec.gov. Stick to facts from the filing, and say plainly what a 13F does not show.",
+  "followups": [
+    {
+      "label": "Compare two investors",
+      "prompt": "Do the same for [second investor], then list any holdings both of them have. Facts from the filings only.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Explain one holding",
+      "prompt": "In plain words, what does [company] do, and how has this investor's number of shares changed over its last four 13F filings? Facts from the filings only, with the links.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "What it leaves out",
+      "prompt": "List everything this 13F does not show about this investor, so I don't read too much into it.",
+      "note": "Claude covered this in our first reply too."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick an investor",
+      "detail": "A big fund that files a 13F, like Berkshire Hathaway."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "Put the name in the brackets. Claude finds the filing on sec.gov."
+    },
+    {
+      "title": "Open the link",
+      "detail": "Check the share counts on the SEC's own page."
+    },
+    {
+      "title": "Note the date",
+      "detail": "The holdings are from the end of the quarter, so they are weeks old."
+    },
+    {
+      "title": "Don't copy the trades",
+      "detail": "Use it to learn, then decide for yourself or ask a licensed adviser."
+    }
+  ],
+  "safety": [
+    "**This isn't financial advice.** It's a summary of a public filing. Don't buy or sell because a famous investor did.",
+    "**13F filings are weeks old.** They show the end of the last quarter, and the fund may have traded since.",
+    "**Some numbers are estimates.** The dollar values for what was added or cut are Claude's arithmetic at the quarter end price, not the real trade prices."
+  ],
+  "email": {
+    "tested": "We asked Claude what Berkshire Hathaway just bought. It read the SEC filing: about $304 billion in 30 holdings and one new name, Bending Spoons, about $689 million. We checked the figures on sec.gov. The prompt is on your guide page: plan.signalservice.ai/invest",
+    "safety": "This isn't financial advice, and 13F filings are weeks old.",
+    "question": "which investor do you want to look up first?"
+  },
+  "dm": {
+    "keyword": "INVEST",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free investor prompt: name a big investor and Claude reads their latest SEC filing and shows you what they bought and sold. It isn't financial advice.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/invest?utm_source=instagram&utm_medium=autodm&utm_campaign=invest"
+  },
+  "hub": {
+    "date": "2026-12-15 14:30",
+    "title": "See what any top investor just bought",
+    "line": "One free prompt: Claude reads a big investor's latest SEC filing and shows what they bought and sold.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/eee292c330a9b4ec18b44859b4a975b348b7c238/reels/2026-12-15/invest-cover.jpg",
+    "tags": "investing stocks investor warren buffett berkshire hathaway 13f sec filing portfolio hedge fund finance markets claude"
+  }
+}
