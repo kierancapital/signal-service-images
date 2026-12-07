@@ -1,5 +1,13 @@
 [
   {
+    "slug": "files",
+    "date": "2026-12-19 14:30",
+    "title": "Ask for the files the government keeps on you",
+    "line": "One free ChatGPT prompt writes your requests for the files federal agencies keep on you.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ceaba555f3e136c9f09f7b08acff3f0c1cdc574a/reels/2026-12-19/files-cover.jpg",
+    "tags": "foia privacy act government records fbi irs social security passport veteran files request letters chatgpt rights"
+  },
+  {
     "slug": "site",
     "date": "2026-12-18 14:30",
     "title": "Design a 3D website for your business in one prompt",
