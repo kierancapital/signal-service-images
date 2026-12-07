@@ -1,0 +1,114 @@
+{
+  "slug": "game",
+  "keyword": "GAME",
+  "name": "Build your own video game guide",
+  "checked": "6 Dec 2026",
+  "description": "The game prompt from the reel: name a world and a hero, and Claude builds a complete little video game that plays right in the chat, with a title screen, a score, three lives, three levels and a high score.",
+  "page": {
+    "title": "Build your own video game in the chat",
+    "mark": "The game builder",
+    "sub": "One free prompt from the reel. Put your world and your hero in the brackets and Claude writes a whole little arcade game that plays right in the chat: a title screen, a score, 3 lives, at least 3 levels that look different and get harder, a Game Over screen with Play Again and a high score.",
+    "prompt_how": "Paste this into a Claude chat. Change the two parts in square brackets. When it's ready, click the game once so it gets the keyboard.",
+    "prompt_note": "Arrow keys or WASD to move, and Space to act. Use your own ideas for the world and hero, not characters from real games.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves: a jetpack corgi in a candy kingdom",
+    "results": [
+      {
+        "name": "Title screen, score, 3 hearts, Game Over and Play Again all worked",
+        "ok": true
+      },
+      {
+        "name": "3 levels, each with a new look and a new enemy",
+        "ok": true
+      },
+      {
+        "name": "The \"Kingdom saved!\" win screen (reached with a script holding the keys)",
+        "ok": true
+      },
+      {
+        "name": "The high score saved while we played",
+        "ok": true
+      },
+      {
+        "name": "A person timed on a real keyboard, the free plan, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked for **a corgi with a jetpack in a candy kingdom floating in the sky**. Claude thought for **3 minutes 25 seconds** and the whole game was ready in **under 8 minutes**. It made **\"Jetpack Corgi\"**: a title screen, a score, **3 hearts**, a bark that pops enemies, and **3 levels**, each with a new sky and a new enemy (sour clouds, then licorice bats, then jawbreakers that flash before they shoot in). We played it in the chat, lost all 3 hearts and got **\"New high score!\"** with Play Again. Our test tool could only tap keys, so to check levels 2 and 3 we played the saved game in a browser with a small script holding the keys: all 3 levels cleared and the **\"Kingdom saved!\"** win screen came up. **Not checked:** how long a person on a real keyboard takes, and the free plan. Claude said the chat preview may not keep the high score after a reload.",
+    "tip": "**The tip:** pick a world and a hero that are easy to picture. Claude draws everything in code, so simple, bright ideas come out best.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Build me a complete little video game that plays right here in the chat. My world: [YOUR WORLD]. My hero: [YOUR HERO]. Make it one self-contained HTML artifact (no outside files, images or libraries; draw everything yourself in code) that someone who never plays games understands in one second. It must have: a title screen with Start, a score, at least 3 levels that get harder and look different, 3 lives, a Game Over screen with Play Again, and a saved high score. Make it feel great: smooth movement, particles, a little screen shake, bright colorful art polished enough to film. Controls: arrow keys or WASD plus Space, with a small on-screen hint. After the artifact, tell me in 3 short lines how to play and what changes each level.",
+  "followups": [
+    {
+      "label": "Make it easier",
+      "prompt": "Make level 1 slower and give me 5 lives instead of 3. Keep everything else the same.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Add a level",
+      "prompt": "Add a fourth level with a new look and a new enemy, and show the win screen after it.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Change the hero",
+      "prompt": "Keep the same game, but make the hero [your new hero] and the world [your new world].",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick a world and a hero",
+      "detail": "Something easy to picture, like a corgi with a jetpack in a candy kingdom."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "Put them in the brackets and send it. Give it a few minutes."
+    },
+    {
+      "title": "Click the game once",
+      "detail": "So it gets the keyboard, then press Start."
+    },
+    {
+      "title": "Play it",
+      "detail": "Arrow keys or WASD to move, Space to act. P pauses."
+    },
+    {
+      "title": "Ask for changes",
+      "detail": "Easier, harder, another level or a new hero, in one line."
+    }
+  ],
+  "safety": [
+    "**It lives in the chat.** Claude said the chat preview may not keep the high score after a reload.",
+    "**It's a small arcade game.** Expect a fun little game you can play in a minute or two.",
+    "**Keep it your own.** Use your own world and hero, not characters or names from real games or films."
+  ],
+  "email": {
+    "tested": "We asked Claude for a jetpack corgi in a candy kingdom and were playing it in the chat under 8 minutes later: 3 levels, 3 lives, a high score and a win screen. The prompt is on your guide page: plan.signalservice.ai/game",
+    "safety": "It's a small arcade game that lives in the chat.",
+    "question": "what's the world and the hero of your game?"
+  },
+  "dm": {
+    "keyword": "GAME",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free game prompt: pick a world and a hero, paste it into Claude, and play your own game right in the chat.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/game?utm_source=instagram&utm_medium=autodm&utm_campaign=game"
+  },
+  "hub": {
+    "date": "2026-12-13 14:30",
+    "title": "Build your own video game in the chat",
+    "line": "One free prompt: name a world and a hero, and Claude builds a 3 level game you play in the chat.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/7065168a0e3e5441b3f70343ba6c8266da34dcd5/reels/2026-12-13/game-cover.jpg",
+    "tags": "game video game build a game arcade kids fun claude play coding no code create corgi"
+  }
+}
