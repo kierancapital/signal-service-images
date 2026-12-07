@@ -1,0 +1,114 @@
+{
+  "slug": "handoff",
+  "keyword": "HANDOFF",
+  "name": "Chat handoff prompt guide",
+  "checked": "6 Dec 2026",
+  "description": "The handoff prompt from the reel: at the end of a long Claude chat, paste it and Claude writes one short note with the goal, every decision, what you dropped, what changed and the next step, so a brand new chat carries on where you left off.",
+  "page": {
+    "title": "Move a long Claude chat into a fresh one without losing anything",
+    "mark": "The handoff note",
+    "sub": "One free prompt from the reel. Long chats get slow and messy. Paste this at the end of one and Claude writes a handoff note under about 300 words: the goal, every decision with its numbers, what you tried and rejected, anything you changed your mind about, open questions and the exact next step. Paste the note into a brand new chat and carry on.",
+    "prompt_how": "Paste this at the end of any long Claude chat. There is nothing to fill in. Then copy the note it writes into a brand new chat.",
+    "prompt_note": "A new chat doesn't remember the old one, so paste the whole note.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a 6,000 word chat",
+    "results": [
+      {
+        "name": "A 6,000 word chat in, a 319 word note out (about 19 times shorter)",
+        "ok": true
+      },
+      {
+        "name": "It kept our $50 gift box price and left out its own $54 idea",
+        "ok": true
+      },
+      {
+        "name": "A fresh chat with only the note got 5 out of 5 questions right",
+        "ok": true
+      },
+      {
+        "name": "It told the launch date story in order, all three dates",
+        "ok": true
+      },
+      {
+        "name": "Whether a long chat really gets worse (we did not measure that), and the last two follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We planned a made-up candle shop in one long chat: **26 messages, about 6,000 words**, with real decisions along the way. We dropped free shipping (it killed the margin), dropped wooden wicks (they tunneled in 3 of 4 burn tests) and moved the launch date **twice**. Then we pasted the prompt. In about **49 seconds** Claude wrote a **319 word** note (we asked for under 300) in six parts: goal, decisions, rejected, changed, open questions, next step. It kept **our** gift box price of $50 and left out its own $54 suggestion, as the prompt asks. We opened a brand new chat, pasted **only the note** and asked 5 questions. It got **5 out of 5** in about 10 seconds, including the rejected free shipping idea and the date that changed twice. **To be clear:** the questions test what the note was meant to carry. We did not measure the long chat getting worse.",
+    "tip": "**The tip:** in an incognito chat, open a new tab for the fresh chat. Reloading the same tab kept our old conversation.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "This chat is getting long. Write me a handoff note I can paste into a brand-new chat so it can carry on exactly where we are, without seeing this conversation. Include: 1) the goal, 2) every decision we made, with the exact numbers, 3) what we tried and rejected, and why, 4) anything we changed our minds about (give the final answer and what it replaced), 5) open questions, 6) the exact next step. Under 300 words, plain text, no fluff. Only include what I actually decided, not suggestions of yours I didn't take.",
+  "followups": [
+    {
+      "label": "Start the fresh chat",
+      "prompt": "I'm continuing my project from another chat. Here is the handoff note from that chat:\n\n[paste the note]\n\nUsing only that note, answer these questions, one or two lines each: [your questions]",
+      "note": "This is how we opened our fresh chat, with five questions about what we had decided."
+    },
+    {
+      "label": "Update the note",
+      "prompt": "Update the handoff note with everything we decided since you wrote it. Keep the same six sections and stay under 300 words.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the note",
+      "prompt": "Read this handoff note and tell me anything a new chat would need that is missing or unclear: [paste the note]",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Wait for a long chat",
+      "detail": "When a chat gets long or slow, or Claude starts losing track, it is time."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "At the end of that chat. There is nothing to fill in."
+    },
+    {
+      "title": "Read the note",
+      "detail": "Check the numbers and decisions are yours, and fix anything wrong."
+    },
+    {
+      "title": "Open a brand new chat",
+      "detail": "In incognito, use a new tab. Paste the whole note."
+    },
+    {
+      "title": "Carry on",
+      "detail": "Ask your next question, or start with the next step the note gives you."
+    }
+  ],
+  "safety": [
+    "**Read the note before you use it.** It is a summary, so check the numbers and decisions match what you agreed.",
+    "**Only what you decided.** The prompt tells Claude to leave out its own ideas you didn't take. Ours did, but check.",
+    "**Keep private things out.** Don't put anything in a note that you wouldn't paste into a chat."
+  ],
+  "email": {
+    "tested": "We turned a 6,000 word Claude chat into a 319 word note. A brand new chat given only the note got 5 out of 5 questions right. The prompt is on your guide page: plan.signalservice.ai/handoff",
+    "safety": "Read the note before you use it, and check the numbers are yours.",
+    "question": "which long chat are you moving first?"
+  },
+  "dm": {
+    "keyword": "HANDOFF",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free handoff prompt: paste it at the end of a long Claude chat and carry on in a fresh one without losing anything.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/handoff?utm_source=instagram&utm_medium=autodm&utm_campaign=handoff"
+  },
+  "hub": {
+    "date": "2026-12-08 14:30",
+    "title": "Move a long Claude chat into a fresh one without losing anything",
+    "line": "One free prompt packs a long Claude chat into a short note a fresh chat can pick up.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6eb148be9b23a44bf17efdf1c77b4a47669dfb85/reels/2026-12-08/handoff-cover.jpg",
+    "tags": "chat handoff long chat context memory summary productivity claude prompt project notes fresh start"
+  }
+}
