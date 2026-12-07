@@ -1,0 +1,114 @@
+{
+  "slug": "site",
+  "keyword": "SITE",
+  "name": "3D website design prompt guide",
+  "checked": "6 Dec 2026",
+  "description": "The 3D website prompt from the reel: give Claude your business name and what you sell, and it designs a one-page site in the chat with a real 3D model of your product that moves as you scroll and spins when you drag it.",
+  "page": {
+    "title": "Design a 3D website for your business in one prompt",
+    "mark": "The 3D website designer",
+    "sub": "One free prompt from the reel. Put your business and what you sell in the brackets and Claude builds a one-page site right in the chat: a bold headline, sections with prices, reviews, opening hours, a big Book or Buy button, and a 3D model of your main product, made in code, that turns and moves as you scroll. It's a design you can show people. Nothing is hosted.",
+    "prompt_how": "Paste this into a Claude chat. Change the three parts in square brackets.",
+    "prompt_note": "It uses a free 3D library (three.js) and a web font from the internet, so it needs a connection to play.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a made-up surf shop",
+    "results": [
+      {
+        "name": "A scrolling page with a 3D surfboard that moves through 6 poses",
+        "ok": true
+      },
+      {
+        "name": "It flips over at Wetsuits and stands up for Lessons",
+        "ok": true
+      },
+      {
+        "name": "Drag to spin it, and \"Book a lesson\" flips the board",
+        "ok": true
+      },
+      {
+        "name": "Ready in under 9 minutes",
+        "ok": true
+      },
+      {
+        "name": "Putting it online as a real site, the free plan, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked for **Saltline Surf Co.**, a made-up surf shop in San Diego selling handmade surfboards, wetsuits and lessons. Claude thought for about 4 minutes and the page was ready in **under 9 minutes**. The hero is a **3D surfboard built in code**, with fins and a glossy finish, and as you scroll it moves through **6 poses**: flat under the headline, tilting up for surfboards, **flipping over for wetsuits**, **standing up and turning for lessons**, then a dark close-up at the end. **Drag it and it spins.** Press \"Book a lesson\" and the board flips. It wrote the headline (\"Shaped by hand. Ridden by the Pacific.\"), prices, reviews and opening hours. **Prices, hours and reviews are placeholders Claude made up**, and it said so. **Not checked:** putting it online. Inside the chat some buttons were hard to read (pale on pale), though they looked fine in the saved page.",
+    "tip": "**The tip:** when it's done, send Claude your real prices, hours and reviews. It offered to swap them in.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Build a one-page website for my business that plays right here in the chat. Business: [YOUR BUSINESS NAME], [WHAT KIND OF BUSINESS AND WHERE]. What we sell: [YOUR PRODUCTS OR SERVICES]. Make it one HTML artifact with a real 3D scene as the hero (three.js is fine), built in code with no outside images: a 3D model of our main product that turns, tilts and moves as you scroll down the page and spins when you drag it, with lighting, shadows and depth. The 3D should keep changing as the page scrolls (it moves between sections and the camera angle shifts), not sit still. Under it: a bold headline, three product or service sections with prices in dollars, short reviews, opening hours and a big Book or Buy button. Premium, Apple-clean design, polished enough to film. After the artifact, tell me in 3 short lines what the 3D does and how to interact with it.",
+  "followups": [
+    {
+      "label": "Put in my real details",
+      "prompt": "Replace the placeholder prices, hours and reviews with these real ones: [your prices, hours and real customer reviews]. Keep the design the same.",
+      "note": "Claude offered this itself. Not tried by us yet."
+    },
+    {
+      "label": "Make the buttons readable",
+      "prompt": "Make every button easy to read on the light sections, with dark text or a solid background.",
+      "note": "Ours were hard to read inside the chat. Not tried by us yet."
+    },
+    {
+      "label": "Make it fit a phone",
+      "prompt": "Check the page works on a phone screen, and fix anything that is too small or cut off.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your business name, what kind of business and where, and what you sell."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Give it a few minutes. The 3D takes the longest."
+    },
+    {
+      "title": "Scroll and drag",
+      "detail": "Scroll inside the page to move the 3D, and drag it to spin."
+    },
+    {
+      "title": "Swap in real details",
+      "detail": "Send your real prices, hours and reviews. The first ones are placeholders."
+    },
+    {
+      "title": "Show it to someone",
+      "detail": "Use it as a design to share or hand to whoever builds your real site."
+    }
+  ],
+  "safety": [
+    "**It's a design that lives in the chat.** Nothing is hosted, and the Book button doesn't take bookings.",
+    "**Replace the placeholders.** The prices, hours and reviews are made up. Never publish reviews that aren't from real customers.",
+    "**Check it on a phone.** We tested it on a computer screen."
+  ],
+  "email": {
+    "tested": "We asked Claude for a site for a made-up surf shop. Under 9 minutes later it had a page with a 3D surfboard that turns as you scroll and spins when you drag it. The prompt is on your guide page: plan.signalservice.ai/site",
+    "safety": "It's a design in the chat, and the prices and reviews in it are placeholders.",
+    "question": "what's your business, and what would you put in 3D?"
+  },
+  "dm": {
+    "keyword": "SITE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free 3D website prompt: give Claude your business name and what you sell, and it designs a page with a 3D model that moves as you scroll.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/site?utm_source=instagram&utm_medium=autodm&utm_campaign=site"
+  },
+  "hub": {
+    "date": "2026-12-18 14:30",
+    "title": "Design a 3D website for your business in one prompt",
+    "line": "One free prompt: Claude designs a page for your business with a 3D product that moves as you scroll.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/15a65f8db963b6e16b1217bb5c6e86773bc8af60/reels/2026-12-18/site-cover.jpg",
+    "tags": "website web design 3d landing page small business claude three.js design shop brand scroll animation"
+  }
+}
