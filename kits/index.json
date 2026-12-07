@@ -64,6 +64,14 @@
     "tags": "certificate certification course ai cv resume linkedin anthropic openai google ibm learn career badge"
   },
   {
+    "slug": "setup",
+    "date": "2026-12-12 14:30",
+    "title": "Find small businesses hiring someone to set up AI",
+    "line": "One free prompt: Claude finds small businesses paying someone to set up AI, with the pay as posted.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/baaa49094cc551704141e9cade061b12f1e7d377/reels/2026-12-12/setup-cover.jpg",
+    "tags": "ai jobs small business side hustle freelance ai setup automation claude chatgpt remote work office manager consultant job search"
+  },
+  {
     "slug": "indeed",
     "date": "2026-12-11 19:30",
     "title": "Let Claude search Indeed and rank the jobs you could actually get",
