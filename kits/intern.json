@@ -1,0 +1,114 @@
+{
+  "slug": "intern",
+  "keyword": "INTERN",
+  "name": "New internships finder guide",
+  "checked": "6 Dec 2026",
+  "description": "The internship prompt from the reel: tell Claude your field and it searches career sites and job boards for summer internships first posted in the last seven days, checks each date and the pay, and lists them newest first.",
+  "page": {
+    "title": "Find internships posted this week",
+    "mark": "The new internship finder",
+    "sub": "One free prompt from the reel. Put your field, country, the summer you want and today's date in the brackets. Claude searches company career sites and job boards for internships first posted in the last 7 days, opens each posting, and gives you a table, newest first, with the date, where it confirmed the date, the pay as stated and the link. It tells you which dates it couldn't confirm.",
+    "prompt_how": "Paste this into a Claude chat. Change the four parts in square brackets. Claude searches the web by itself.",
+    "prompt_note": "Open every posting yourself. Many job pages don't show a posted date, so some dates come from job boards.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for computer science",
+    "results": [
+      {
+        "name": "11 summer internships dated in the last 7 days",
+        "ok": true
+      },
+      {
+        "name": "Highest pay you can count on: Gusto, $58.65 an hour",
+        "ok": true
+      },
+      {
+        "name": "It left out older reposts, such as Airbnb and Lyft",
+        "ok": true
+      },
+      {
+        "name": "Dates confirmed on the company's own page: only 3 of the 11",
+        "ok": true
+      },
+      {
+        "name": "Any posting opened by us, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked as a US **computer science** student looking for a summer internship. Claude read 14 pages and found **11 internships** dated in the last 7 days, newest first. The highest pay you can count on was **Gusto at $58.65 an hour** (NVIDIA's range went higher but started at $20). **Disney** was on the list, and Claude opened Disney's own posting and the date was on it. It also left out roles that only looked new, such as older Airbnb and Lyft postings, and flagged that some don't sponsor visas. **Be careful with this one:** Claude could only confirm **3 of the 11 dates** on the company's own posting. The other 8 came from job boards and trackers, which sometimes disagree. **Not checked:** we didn't open any posting ourselves.",
+    "tip": "**The tip:** run it once a week. A role posted this week has the shortest queue.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Find me internships that opened this week. Me: a [computer science] student in the [United States] looking for a [summer 2027] internship. Today is [today's date]. Search widely for postings first published in the last 7 days: company career sites on Greenhouse, Lever, Ashby and Workday, plus job boards that show a posted date (LinkedIn, Built In, Simplify, and the GitHub internship lists). Aim for at least 10. Open every posting yourself and check the posted date and the pay as written. Then give me a table, newest first: company, role, city, date posted, where you confirmed the date, pay as stated, and the direct link. Leave out anything older than 7 days, and mark any date you couldn't confirm on the posting itself. End with: how many you found, how many you confirmed were posted in the last 7 days, and the highest-paying one.",
+  "followups": [
+    {
+      "label": "Check one posting",
+      "prompt": "Open [link to the posting] and quote the posted date, the pay, the internship dates and whether they sponsor visas, word for word from the page.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Fit my resume",
+      "prompt": "Here is my resume: [paste your resume]. For [company and role], tell me which three things to move to the top, using only what is true on my resume.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Next week",
+      "prompt": "Run the same search again for the last 7 days, and leave out anything on this list: [paste last list].",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your field, your country, the summer you want, and today's date."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "It searches career sites and job boards by itself."
+    },
+    {
+      "title": "Look at the date column",
+      "detail": "See which dates it confirmed on the company's own page."
+    },
+    {
+      "title": "Open every posting",
+      "detail": "Check the date, the pay and who can apply before you spend time on it."
+    },
+    {
+      "title": "Apply early",
+      "detail": "Then run it again next week."
+    }
+  ],
+  "safety": [
+    "**Check every date yourself.** Only 3 of our 11 dates were confirmed on the company's own page. Job boards sometimes disagree.",
+    "**Read who can apply.** Some roles don't sponsor visas, and some run past a normal summer.",
+    "**Apply on the company's own site.** Use the employer's page, not a copy on another board."
+  ],
+  "email": {
+    "tested": "We asked Claude for computer science internships posted in the last 7 days. It found 11, newest first, with Gusto paying $58.65 an hour. It could only confirm 3 of the dates on the company's own page. The prompt is on your guide page: plan.signalservice.ai/intern",
+    "safety": "Open each posting yourself and check the date before you apply.",
+    "question": "what field are you looking for an internship in?"
+  },
+  "dm": {
+    "keyword": "INTERN",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free internship prompt: tell Claude your field and it finds internships posted in the last seven days, newest first.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/intern?utm_source=instagram&utm_medium=autodm&utm_campaign=intern"
+  },
+  "hub": {
+    "date": "2026-12-20 14:30",
+    "title": "Find internships posted this week",
+    "line": "One free prompt: Claude finds internships posted in the last 7 days, newest first, with the pay.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/e3bf491fc7caf5db51af9fecd3dfa0b39da21624/reels/2026-12-20/intern-cover.jpg",
+    "tags": "internship internships summer internship computer science student college jobs career early career apply claude new grad"
+  }
+}
