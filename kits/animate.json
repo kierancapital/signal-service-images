@@ -1,0 +1,114 @@
+{
+  "slug": "animate",
+  "keyword": "ANIMATE",
+  "name": "Animated explainer prompt guide",
+  "checked": "6 Dec 2026",
+  "description": "The animated explainer prompt from the reel: ask Claude any what-if question and it draws a short animated explainer, scene by scene, that plays right in the chat, with captions, a play button and a progress bar.",
+  "page": {
+    "title": "Turn any idea into an animated explainer",
+    "mark": "The animated explainer",
+    "sub": "One free prompt from the reel. Put your what-if question in the brackets and Claude draws a short animated explainer right in the chat: 6 to 8 moving scenes, one caption each, a big Play button, Replay, a progress bar you can click and a scene counter. One more line gives you the same explainer in a whole new art style. It is a silent animation that plays in the chat.",
+    "prompt_how": "Paste this into a Claude chat. Change the question in square brackets.",
+    "prompt_note": "Want miles instead of kilometers? Add \"Use miles\" at the end. Our first version used kilometers.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on \"What if the Moon disappeared?\"",
+    "results": [
+      {
+        "name": "8 moving scenes, about 56 seconds, ready in about 5 and a half minutes",
+        "ok": true
+      },
+      {
+        "name": "Play, Replay, a progress bar you can click and a scene counter",
+        "ok": true
+      },
+      {
+        "name": "A stick figure version and a clean minimal version, one line each",
+        "ok": true
+      },
+      {
+        "name": "The minimal version done in under 3 minutes",
+        "ok": true
+      },
+      {
+        "name": "Its science facts checked by us, the free plan, and the last follow-up",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked **\"What if the Moon disappeared?\"** in an incognito Claude chat. About **5 and a half minutes** later it played **8 moving scenes**, about **56 seconds** in all, drawn in code: the Moon's distance, the tides, darker nights, no more total solar eclipses, the length of the day, Earth's tilt, corals that spawn by the Moon, and a takeaway. Each scene has a caption and a number, and Claude listed how sure scientists are about each one (it called the tilt scene the least certain). Then one line each gave us a **hand-drawn stick figure version** (about 4 to 5 minutes) and a **clean minimal version** (**under 3 minutes**). **Not checked:** we didn't check the numbers against sources ourselves, we didn't confirm the Moon visibly vanishes in scene 1, and we ran it on a paid plan, so we don't know if the free plan does the same. It has no sound, and in an incognito chat you can't share it as a link.",
+    "tip": "**The tip:** once you like the facts, ask for a new look in one line. The facts and captions stay the same, and the new style comes back much faster.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Turn this what-if question into a short animated explainer that plays right here in the chat: [YOUR WHAT-IF QUESTION]. Build it as one self-contained HTML artifact (no outside files, images, fonts or libraries) in a tall 9:16 frame, about 45 to 60 seconds long, in 6 to 8 scenes. Every scene needs shapes you draw yourself that really move to show the idea (not just text fading in), one short caption of under 12 words, and one real number. Use a bold, colorful flat-cartoon look with smooth easing. Add a big Play button, a Replay button, a progress bar and a scene counter. Accuracy first: only well-established science. After the artifact, list each scene's number and say how sure scientists are about it.",
+  "followups": [
+    {
+      "label": "Stick figure version",
+      "prompt": "Now build the exact same explainer again as a new one: same scenes, same facts and captions, same controls (Play, Replay, progress bar, scene counter), but in a hand-drawn stick-figure look: white paper background, black marker lines with a slight wobble, a little stick-figure person reacting in every scene, and one red accent color. Use miles instead of km.",
+      "note": "This is the second message we sent. It took about 4 to 5 minutes."
+    },
+    {
+      "label": "Clean minimal version",
+      "prompt": "Now build the same explainer a third time as a new one: same scenes, same facts and captions, same controls, but in a clean minimal-shapes look: off-white background, simple flat circles, lines and arcs, a thin modern sans-serif, one bold accent color, generous white space and smooth slow camera moves, like a premium Apple-style motion graphic.",
+      "note": "This is the third message we sent. It was done in under 3 minutes."
+    },
+    {
+      "label": "Check the numbers",
+      "prompt": "List every number in the explainer, what it means and where it comes from. Mark any I should double-check before I share this.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick a question",
+      "detail": "A what-if works best: what if the Moon disappeared, what if we stopped sleeping, what if bees vanished."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "Put your question in the brackets and send it. Give it a few minutes."
+    },
+    {
+      "title": "Press Play",
+      "detail": "Tap the picture to pause, or click the progress bar to jump to a scene."
+    },
+    {
+      "title": "Try a new look",
+      "detail": "Use the stick figure or minimal follow-up. Same facts, new style."
+    },
+    {
+      "title": "Check the facts",
+      "detail": "Read Claude's list of how sure scientists are, and check any number you plan to share."
+    }
+  ],
+  "safety": [
+    "**Check the facts before you share it.** Claude rates how sure scientists are about each scene, but it can still get a number wrong.",
+    "**It is silent.** It plays in the chat as an animation with captions and no sound, so add your own voice if you want one.",
+    "**It lives in the chat.** In an incognito chat you can't save or share it as a link."
+  ],
+  "email": {
+    "tested": "We asked Claude what would happen if the Moon disappeared. About five minutes later it played 8 animated scenes in the chat, and a whole new art style took under 3 minutes. The prompt is on your guide page: plan.signalservice.ai/animate",
+    "safety": "It has no sound, and you should check the facts before you share it.",
+    "question": "what question are you animating first?"
+  },
+  "dm": {
+    "keyword": "ANIMATE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free animated explainer prompt: ask Claude any what-if question and it draws a short animation, scene by scene, right in the chat.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/animate?utm_source=instagram&utm_medium=autodm&utm_campaign=animate"
+  },
+  "hub": {
+    "date": "2026-12-17 14:30",
+    "title": "Turn any idea into an animated explainer",
+    "line": "One free prompt: ask Claude a what-if question and it draws an animated explainer in the chat.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/70e4e2dcb94ea1358bf621a6541419250cc91745/reels/2026-12-17/animate-cover.jpg",
+    "tags": "animation animated explainer video science what if moon education teach claude cartoon motion graphics"
+  }
+}
