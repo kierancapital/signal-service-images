@@ -1,0 +1,114 @@
+{
+  "slug": "channel",
+  "keyword": "CHANNEL",
+  "name": "Faceless YouTube channel plan guide",
+  "checked": "7 Dec 2026",
+  "description": "The faceless channel prompt from the reel: tell Claude what you're into, and it searches the web for small faceless YouTube channels with one video far bigger than the channel, picks a niche you can do without showing your face, and writes a channel name, 10 titles and the script for video one.",
+  "page": {
+    "title": "Plan a faceless YouTube channel with Claude",
+    "mark": "The faceless channel planner",
+    "sub": "One free prompt from the reel. Put your interests, your hours a week and your country in the brackets. Claude searches the web for small faceless channels (under 50,000 subscribers) with a recent video far bigger than the channel, tells you which numbers it could check, picks one niche you could copy without showing your face, and writes a launch plan: a channel name, 10 video titles and a word for word script for your first Short, with the visuals for each line. It plans the channel. You make and upload the videos.",
+    "prompt_how": "Paste this into a Claude chat. Change the three parts in square brackets. Claude searches the web by itself.",
+    "prompt_note": "Claude can't open YouTube's own pages, so its counts come from other sites and can be months old. Check each channel on YouTube.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for history and money",
+    "results": [
+      {
+        "name": "8 small faceless channels with one video far bigger than the channel",
+        "ok": true
+      },
+      {
+        "name": "Found and planned in under 4 minutes",
+        "ok": true
+      },
+      {
+        "name": "A channel name, 10 titles and a 70 second script",
+        "ok": true
+      },
+      {
+        "name": "3 of the 8 checked by us on YouTube",
+        "ok": true
+      },
+      {
+        "name": "The other 5 channels, the facts in the script, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked as someone in the US with **5 hours a week**, into **history and money**. In **under 4 minutes** Claude found **8 small faceless channels**, each with a recent video many times bigger than the channel, and said plainly which numbers came from where. It picked the niche **\"Hidden fortunes from history\"**, then wrote a channel name, **10 video titles** and a **70 second script** for video one with a visual for every line. We checked 3 of the channels on YouTube ourselves. One has **2.01K subscribers** and a video at **87,863 views**. A cartoon and voiceover channel has **31.2K subscribers** and one video at **2,306,419 views**, while most of its other recent videos got 600 to 4.9K. **Be careful with this one:** Claude could not read YouTube itself, so its counts came from third-party tracking sites and were 1 to 4 months old (that cartoon channel had more than doubled since). Most of the channels it found were about money, and only one was about history. **Not checked:** the other 5 channels and the facts in the script.",
+    "tip": "**The tip:** search YouTube for the channel name before you use it, and use illustrations, not press photos.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I want to start a faceless YouTube channel (no person on camera) and I want you to do the research and the launch for me. About me: I'm interested in [your interests, e.g. history and money], I have [hours per week] hours a week, and I live in [your country]. Step 1, find the outliers: search the live web and YouTube right now for faceless channels in or near my interests that are SMALL (under 50,000 subscribers) but have a recent video (last 6 months) with far more views than their subscriber count. Find at least 8. For each give: channel name, subscriber count, the video title, its views, upload date, the link, and views divided by subscribers. Then tell me honestly which channel and video pages you actually opened and read yourself, and which numbers came only from search results. Step 2, pick ONE niche from those outliers that a beginner could copy without showing their face in my weekly hours, and say why in three lines. Step 3, give me a launch pack: a channel name, 10 video titles modelled on the outliers, and the full word-for-word script for video one as a YouTube Short (60 to 90 seconds read aloud), with the visuals to use for each line. End with a table of the outliers sorted by views divided by subscribers, biggest first.",
+  "followups": [
+    {
+      "label": "Script for video two",
+      "prompt": "Now write the full word for word script for video two from the titles list, 60 to 90 seconds read aloud, with the visuals for each line. List every fact in it and where you found it.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the facts",
+      "prompt": "List every fact, name, number and date in the video one script, with the source for each. Mark anything you couldn't confirm so I can fix it before I record.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Plan my week",
+      "prompt": "Turn my [hours per week] hours a week into a simple weekly plan for making these videos: what to do each day, and which tools to use for the voiceover and the pictures.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your interests, your hours a week and your country."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "It searches the web by itself and tells you where each number came from."
+    },
+    {
+      "title": "Check the channels on YouTube",
+      "detail": "Open each one and look at the real subscriber and view counts."
+    },
+    {
+      "title": "Check the name and the facts",
+      "detail": "Search YouTube for the channel name, and check every fact in the script."
+    },
+    {
+      "title": "Make the first video",
+      "detail": "Record the voiceover, add your own pictures, and upload it yourself."
+    }
+  ],
+  "safety": [
+    "**Check every number on YouTube.** Claude can't read YouTube itself, so its counts come from tracking sites and can be months old.",
+    "**One big video isn't an income.** Most of the cartoon channel's other recent videos got a few thousand views or fewer. A hit doesn't mean a channel earns money.",
+    "**Use your own pictures and words.** Don't copy another channel's videos, and use illustrations rather than press photos."
+  ],
+  "email": {
+    "tested": "We asked Claude to find small faceless YouTube channels with one video blowing up. In under 4 minutes it found 8, then wrote a channel name, 10 titles and a 70 second script. We checked one on YouTube: 2.01K subscribers and a video at 87,863 views. The prompt is on your guide page: plan.signalservice.ai/channel",
+    "safety": "Claude can't read YouTube itself, so check every number on YouTube before you copy an idea.",
+    "question": "what would your faceless channel be about?"
+  },
+  "dm": {
+    "keyword": "CHANNEL",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free faceless channel prompt: tell Claude what you're into, and it finds small channels with one video blowing up, then plans your own.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/channel?utm_source=instagram&utm_medium=autodm&utm_campaign=channel"
+  },
+  "hub": {
+    "date": "2026-12-11 14:30",
+    "title": "Plan a faceless YouTube channel with Claude",
+    "line": "One free prompt: Claude finds small faceless channels blowing up, then plans your own.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/83fae718d23fd33e68c6bc779e2a18d26ec48776/reels/2026-12-11/channel-cover.jpg",
+    "tags": "faceless youtube channel youtube shorts content creator niche ideas video ideas script side hustle grow on youtube claude"
+  }
+}
