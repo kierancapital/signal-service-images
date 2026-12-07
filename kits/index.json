@@ -1,5 +1,13 @@
 [
   {
+    "slug": "intern",
+    "date": "2026-12-20 14:30",
+    "title": "Find internships posted this week",
+    "line": "One free prompt: Claude finds internships posted in the last 7 days, newest first, with the pay.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/e3bf491fc7caf5db51af9fecd3dfa0b39da21624/reels/2026-12-20/intern-cover.jpg",
+    "tags": "internship internships summer internship computer science student college jobs career early career apply claude new grad"
+  },
+  {
     "slug": "files",
     "date": "2026-12-19 14:30",
     "title": "Ask for the files the government keeps on you",
