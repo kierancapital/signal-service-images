@@ -1,5 +1,13 @@
 [
   {
+    "slug": "site",
+    "date": "2026-12-18 14:30",
+    "title": "Design a 3D website for your business in one prompt",
+    "line": "One free prompt: Claude designs a page for your business with a 3D product that moves as you scroll.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/15a65f8db963b6e16b1217bb5c6e86773bc8af60/reels/2026-12-18/site-cover.jpg",
+    "tags": "website web design 3d landing page small business claude three.js design shop brand scroll animation"
+  },
+  {
     "slug": "animate",
     "date": "2026-12-17 14:30",
     "title": "Turn any idea into an animated explainer",
