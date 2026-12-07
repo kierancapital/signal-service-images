@@ -16,6 +16,14 @@
     "tags": "chatgpt business hub claim listing small business local shop restaurant google business profile openai seo"
   },
   {
+    "slug": "invest",
+    "date": "2026-12-15 14:30",
+    "title": "See what any top investor just bought",
+    "line": "One free prompt: Claude reads a big investor's latest SEC filing and shows what they bought and sold.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/eee292c330a9b4ec18b44859b4a975b348b7c238/reels/2026-12-15/invest-cover.jpg",
+    "tags": "investing stocks investor warren buffett berkshire hathaway 13f sec filing portfolio hedge fund finance markets claude"
+  },
+  {
     "slug": "advisor",
     "date": "2026-12-14 19:30",
     "title": "Make your Claude usage limit last longer",
