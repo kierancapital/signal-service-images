@@ -1,0 +1,114 @@
+{
+  "slug": "hustle",
+  "keyword": "HUSTLE",
+  "name": "Side hustle scout prompt guide",
+  "checked": "6 Dec 2026",
+  "description": "The side hustle prompt from the reel: ChatGPT interviews you with five questions, then searches what people really charge and gives you three side hustles built on what you already know, each with a starting price and a first step.",
+  "page": {
+    "title": "Find the side hustle you're already qualified for",
+    "mark": "The side hustle scout",
+    "sub": "One free prompt for ChatGPT from the reel. It interviews you first, five questions one at a time, about your job, your skills, your free hours, what people already ask you for and where you live. Then it searches the web for real going rates and gives you exactly three side hustles built on what you already know, each with who would pay, a starting price, the hours and a first step for this week. It makes no income promises.",
+    "prompt_how": "Paste this into a ChatGPT chat. There's nothing to fill in, because ChatGPT asks you the questions one at a time.",
+    "prompt_note": "Answer honestly, especially question 4. What people already ask you for is the best clue.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, as a made-up dental hygienist",
+    "results": [
+      {
+        "name": "5 questions, one at a time, exactly as asked",
+        "ok": true
+      },
+      {
+        "name": "3 side hustles with starting prices: $150 a trip, $35 an hour, $75 an article",
+        "ok": true
+      },
+      {
+        "name": "It named a source for each price",
+        "ok": true
+      },
+      {
+        "name": "It refused a hustle built on judging kids' teeth from photos",
+        "ok": true
+      },
+      {
+        "name": "The sources it named, opened by us, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We played a made-up **dental hygienist in Austin, Texas**, 8 years in the job, **6 free hours a week**, whose friends all ask her to plan their trips. ChatGPT asked **5 questions, one at a time**, then wrote a report in under 40 seconds with **three side hustles**: a **custom travel itinerary planner at $150 a trip**, an **online dental hygiene tutor at $35 an hour**, and a **dental content writer at $75 an article**. It named a source for each price, such as a travel planner's advertised rate. Its pick was travel planning, because she already has **proof of demand**. It also **refused to build a hustle on judging kids' teeth from photos** and pointed her to the state dental board's rules. It made no income promises and called its hours suggestions. **Not checked:** we didn't open the sources it named, so the rates are what ChatGPT said it found. The $150 is a starting price for our sample person, not a promise of income.",
+    "tip": "**The tip:** start with the one people already ask you for. That's the proof that someone wants it.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "You're my side-hustle scout. Interview me first: ask me 5 questions, ONE at a time, and wait for my answer before asking the next: 1) my job and how long I've done it, 2) my strongest skills, 3) how many hours a week I can spare, 4) what friends, family or coworkers already ask me to help with, 5) my city and whether I'd rather work online or in person. Then search the web for real going rates and give me exactly 3 side hustles built on what I already know. For each one: what it is in one line, who would pay for it, a starting price based on the real rates you found (name the source), how many hours a week it takes, and the first step I can take this week. No income promises and no guesses dressed up as facts. End with the one I should start first and why.",
+  "followups": [
+    {
+      "label": "Check the rates",
+      "prompt": "For each starting price you gave me, show me the exact line from the source and the link, so I can check it myself.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "My first week",
+      "prompt": "Turn your top pick into a plan for my first 7 days that fits the hours I said I have.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "My first message",
+      "prompt": "Write a short, friendly message I can send to friends offering [your side hustle] at [your price], saying exactly what is included.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Paste the prompt",
+      "detail": "Into a normal ChatGPT chat. It starts with question 1."
+    },
+    {
+      "title": "Answer five questions",
+      "detail": "One at a time. Be specific about what people already ask you for."
+    },
+    {
+      "title": "Read your three ideas",
+      "detail": "Each has a starting price, the hours and a first step."
+    },
+    {
+      "title": "Check the rates",
+      "detail": "Open the sources it names before you set your price."
+    },
+    {
+      "title": "Take the first step",
+      "detail": "Do the one thing it gives you for this week."
+    }
+  ],
+  "safety": [
+    "**No promise of income.** A starting price is where you begin. Nobody can promise you'll earn it.",
+    "**Check the sources.** Open the rates ChatGPT names before you set your own price.",
+    "**Know your rules.** Some jobs have rules about side work and advice. Check your license rules and your employer's policy."
+  ],
+  "email": {
+    "tested": "We played a dental hygienist whose friends ask her to plan their trips. ChatGPT interviewed us and gave three side hustles with starting prices, top pick $150 a trip. The prompt is on your guide page: plan.signalservice.ai/hustle",
+    "safety": "It's a starting price, with no promise of income.",
+    "question": "what do people already ask you to help with?"
+  },
+  "dm": {
+    "keyword": "HUSTLE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free side hustle prompt: ChatGPT interviews you and finds three side hustles built on skills you already have.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/hustle?utm_source=instagram&utm_medium=autodm&utm_campaign=hustle"
+  },
+  "hub": {
+    "date": "2026-12-16 14:30",
+    "title": "Find the side hustle you're already qualified for",
+    "line": "One free ChatGPT prompt interviews you and finds side hustles built on what you already know.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/84f160d2d993e6869e72e4d9b36c23a23535470c/reels/2026-12-16/hustle-cover.jpg",
+    "tags": "side hustle extra income freelance chatgpt skills career part time small business money job second job"
+  }
+}
