@@ -136,6 +136,14 @@
     "tags": "menu translate travel food restaurant chatgpt holiday japan foreign language prices pictures abroad"
   },
   {
+    "slug": "edit",
+    "date": "2026-12-10 14:30",
+    "title": "Turn your raw video into a finished short with Claude",
+    "line": "One free prompt for Claude Code turns a raw talking video into a captioned vertical short.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/b35e4b5a4ff5d5d97e4b5b744951266cf89d180e/reels/2026-12-10/edit-cover.jpg",
+    "tags": "video editing edit short reel captions subtitles tiktok youtube shorts claude code creator content raw clip"
+  },
+  {
     "slug": "app",
     "date": "2026-12-09 19:30",
     "title": "Build your app in ninety seconds",
