@@ -1,5 +1,13 @@
 [
   {
+    "slug": "animate",
+    "date": "2026-12-17 14:30",
+    "title": "Turn any idea into an animated explainer",
+    "line": "One free prompt: ask Claude a what-if question and it draws an animated explainer in the chat.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/70e4e2dcb94ea1358bf621a6541419250cc91745/reels/2026-12-17/animate-cover.jpg",
+    "tags": "animation animated explainer video science what if moon education teach claude cartoon motion graphics"
+  },
+  {
     "slug": "sign",
     "date": "2026-12-16 19:30",
     "title": "Send contracts to sign without paying per seat",
