@@ -1,0 +1,114 @@
+{
+  "slug": "edit",
+  "keyword": "EDIT",
+  "name": "Raw video to finished short guide",
+  "checked": "7 Dec 2026",
+  "description": "The video editor prompt from the reel: give Claude Code one raw talking clip and it cuts the dead air, makes it vertical, adds word by word captions, zooms in on the key words and levels the sound. It needs a paid Claude plan.",
+  "page": {
+    "title": "Turn your raw video into a finished short with Claude",
+    "mark": "The video editor prompt",
+    "sub": "One free prompt from the reel, for Claude Code. Point it at a raw talking video and it transcribes every word, cuts the silences and filler words, crops to vertical around your face, adds captions word by word, zooms in on the words that matter and evens out the sound. You don't open an editing app. Claude Code needs a paid Claude plan (Pro or above), and it uses free tools on your own computer.",
+    "prompt_how": "Open Claude Code (the Code tab in the Claude desktop app, or the claude command in a terminal) and paste this. Change the parts in square brackets first.",
+    "prompt_note": "It uses free tools on your computer: ffmpeg, Python and a Whisper speech to text model. If one is missing, Claude tells you the install command and waits for your OK.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a 90 second IShowSpeed clip",
+    "results": [
+      {
+        "name": "29 cuts: 46 seconds of dead air and 11 filler and repeated words gone",
+        "ok": true
+      },
+      {
+        "name": "170 caption words timed one by one, plus 3 zooms",
+        "ok": true
+      },
+      {
+        "name": "First finished version ready in a few minutes",
+        "ok": true
+      },
+      {
+        "name": "About 1 caption word in 10 wrong on fast streamer speech, which we left in so you can see",
+        "ok": true
+      },
+      {
+        "name": "A fresh Claude Code session, a phone clip, a fresh install, a listen with sound and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We gave it a **90 second** IShowSpeed clip (his footage, not ours, used only as a test example): Speed talking to a handheld camera during a flag football game, with a music bed and other voices underneath. We followed the prompt step by step in Claude Code on a Mac. It transcribed the clip, cut **46 seconds of dead air** (mostly the quiet stretches between plays) and **11 filler and repeated words** (a \"so\" at the start of a sentence, a \"kind of\", a line he said twice), made **29 cuts** in all, cropped it to vertical around his face, burned in **170 caption words** one by one and zoomed in on **3 words** (faster, bruise, costs). The sound went from quiet to about the level the apps expect, with no help from us. The **first finished version was ready in a few minutes**. It then looked at its own preview frames, found shots where his face was too small to crop around, changed its own rule and rendered again by itself. **About 1 caption word in 10 was wrong** (17 of 170): a shouted play call came out as nonsense three times, and \"his cleat\" came out as \"it's Klee\". Fast streamer speech over music is much harder for speech to text than one person talking clearly. **Not checked:** a brand new Claude Code session (ours reused the script from an earlier run of the same prompt, so a fresh run writes its own script, takes longer and may differ), a listen with sound, a vertical phone clip, a fresh install of the tools, Windows, and the follow-ups below. It also captioned other people's voices as if he said them, and with so many cuts the jumps can feel choppy. A landscape clip cropped to vertical looks soft; a clip filmed vertically looks much better.",
+    "tip": "**The tip:** film your clip vertically if you can. Our landscape clip had to be cropped and blown up, which made it soft.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "You are my video editor. Turn my raw talking video into a finished vertical short, with no editing by me.\n\nMy video: [full path to your video file, e.g. /Users/you/Desktop/raw-take.mp4]\nSave everything in: [folder for the finished files, e.g. /Users/you/Desktop/edited]\n\nUse only free tools that are already on my computer (ffmpeg, Python, and a Whisper speech-to-text model such as faster-whisper). Before you start, check what is installed. If something is missing, tell me the one install command and wait for my OK. Don't upload my video anywhere.\n\nDo these steps:\n1. Transcribe the video with Whisper, with a start and end time for every word. Save it as transcript.json.\n2. Cut out the dead air: any silence longer than 0.4 seconds gets trimmed to about 0.15 seconds. Also cut filler words (\"um\", \"uh\", \"you know\", \"kind of\" when it's just filler, a \"so\" that only starts a sentence), and any line I restart or repeat (keep the last, cleanest take). Leave a tiny bit of breathing room so no word is clipped.\n3. Make it vertical, 1080x1920. If the video is landscape, crop to 9:16 and keep my face in the frame (find the face, don't just take the middle).\n4. Burn in captions word by word: 1 to 3 words on screen at a time, bold white sans-serif with a thin black outline, the word being spoken in [your highlight color, e.g. yellow], placed in the lower third, timed to the transcript after the cuts.\n5. Pick the [2 to 4] most important or emphasized words and add a quick punch-in zoom (about 115%) on each, held for 1 to 2 seconds. Use clean cuts, no bouncy effects.\n6. Even out the sound to about -14 LUFS (the level Instagram, TikTok and YouTube expect), with peaks no higher than -1 dB.\n7. Export one MP4 (H.264, AAC audio), 1080x1920, 30 fps.\n\nThen hand back:\n- the finished video's path,\n- the numbers: original length, finished length, seconds of dead air removed, how many cuts you made, how many caption words, which words got a zoom,\n- a 9-frame contact sheet of the finished video so I can check it at a glance,\n- anything you weren't sure about (for example a word the transcript may have misheard).",
+  "followups": [
+    {
+      "label": "Fix the captions",
+      "prompt": "List every caption word the transcript was unsure about, with its time in the finished video. I will tell you the right words, then burn the captions in again and export a new version.",
+      "note": "About 1 caption word in 10 was wrong in ours, and this is how you would fix them. Not tried by us yet."
+    },
+    {
+      "label": "A shorter cut",
+      "prompt": "From the same video, make a 30 to 45 second version from the strongest part, with the same caption style and zooms, and give me the new numbers.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Change the caption look",
+      "prompt": "Render it again with the spoken word in [your color] and [1 or 2] words on screen at a time. Keep every cut the same.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Have a paid Claude plan",
+      "detail": "Claude Code comes with Pro or above. The normal chat on claude.ai can't run programs on your computer."
+    },
+    {
+      "title": "Put your clip in a folder",
+      "detail": "One talking video, ideally filmed vertically. Make a folder for the finished files too."
+    },
+    {
+      "title": "Fill in the brackets",
+      "detail": "The path to your video, the output folder, your highlight color and how many zooms you want."
+    },
+    {
+      "title": "Paste it into Claude Code",
+      "detail": "It checks your tools first and asks before installing anything."
+    },
+    {
+      "title": "Watch it with sound",
+      "detail": "Read every caption and listen to the cuts before you post. Fix any misheard words first."
+    }
+  ],
+  "safety": [
+    "**Read every caption.** Speech to text mishears words. The prompt asks Claude to flag the ones it is unsure about, but it doesn't fix them for you.",
+    "**It needs a paid Claude plan.** Claude Code comes with Pro or above. The tools it uses (ffmpeg, Python, Whisper) are free.",
+    "**Your video stays on your computer.** The transcript text goes to Claude. Only edit video you made or have the right to use."
+  ],
+  "email": {
+    "tested": "We gave Claude Code a 90 second IShowSpeed clip as a test and one prompt. It made 29 cuts and timed 170 caption words, first version in a few minutes. The prompt is on your guide page: plan.signalservice.ai/edit",
+    "safety": "It needs Claude Code on a paid Claude plan, and it got about 1 caption in 10 wrong on fast streamer speech, so read your captions before you post.",
+    "question": "what video are you editing first?"
+  },
+  "dm": {
+    "keyword": "EDIT",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free video editor prompt: paste it into Claude Code with your raw clip and it hands back a finished short with captions. It needs a paid Claude plan.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/edit?utm_source=instagram&utm_medium=autodm&utm_campaign=edit"
+  },
+  "hub": {
+    "date": "2026-12-10 14:30",
+    "title": "Turn your raw video into a finished short with Claude",
+    "line": "One free prompt for Claude Code turns a raw talking video into a captioned vertical short.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/b35e4b5a4ff5d5d97e4b5b744951266cf89d180e/reels/2026-12-10/edit-cover.jpg",
+    "tags": "video editing edit short reel captions subtitles tiktok youtube shorts claude code creator content raw clip"
+  }
+}
