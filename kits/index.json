@@ -32,6 +32,14 @@
     "tags": "claude ultra open source free plan anthropic github developer coding maintainer pull requests"
   },
   {
+    "slug": "game",
+    "date": "2026-12-13 14:30",
+    "title": "Build your own video game in the chat",
+    "line": "One free prompt: name a world and a hero, and Claude builds a 3 level game you play in the chat.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/7065168a0e3e5441b3f70343ba6c8266da34dcd5/reels/2026-12-13/game-cover.jpg",
+    "tags": "game video game build a game arcade kids fun claude play coding no code create corgi"
+  },
+  {
     "slug": "cert",
     "date": "2026-12-12 19:30",
     "title": "Four free AI certificates for your CV",
