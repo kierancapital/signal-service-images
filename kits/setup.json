@@ -1,0 +1,114 @@
+{
+  "slug": "setup",
+  "keyword": "SETUP",
+  "name": "Small business AI setup jobs guide",
+  "checked": "7 Dec 2026",
+  "description": "The AI setup jobs prompt from the reel: tell Claude your city and what you're good at, and it searches job boards and freelance sites for small businesses paying someone to set up AI, with the pay as posted, then writes three services you could sell, each with a price.",
+  "page": {
+    "title": "Find small businesses hiring someone to set up AI",
+    "mark": "The AI setup job finder",
+    "sub": "One free prompt from the reel. Put your city and your job and skills in the brackets. Claude searches job boards and freelance sites for small businesses (under 100 staff) paying someone to set up Claude, ChatGPT or other AI tools for daily work: inbox, invoices, scheduling, reports and customer replies. It skips coding jobs and gives you a table with the pay exactly as posted, the date if shown, the link, and whether it opened the page itself. Then it picks the best-paid one, lists the skills it asks for, and writes three services you could sell to local businesses, each with a price.",
+    "prompt_how": "Paste this into a Claude chat. Change the parts in square brackets. Claude searches the web by itself.",
+    "prompt_note": "Many job sites block Claude from opening their pages, so most rows come from search results. Open every listing yourself.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a made-up office manager",
+    "results": [
+      {
+        "name": "13 small business AI setup listings in about 2 minutes",
+        "ok": true
+      },
+      {
+        "name": "Top pay: a San Diego hat company at $20,000 a month, opened by us",
+        "ok": true
+      },
+      {
+        "name": "Three services to sell, priced by Claude: $1,500, $500 + $350 a month, $950",
+        "ok": true
+      },
+      {
+        "name": "Pages Claude could open itself: only 3 of the 13",
+        "ok": true
+      },
+      {
+        "name": "Most other rows, a fresh chat, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked as a made-up **office manager in Columbus, Ohio**, good with QuickBooks, Excel and Google Workspace, with no coding background. About **2 minutes** later Claude had **13 listings**: a catering company, a Pilates studio, a dental office, a 4 person estate planning law firm, an HVAC company and more, each with the pay as posted. The top one was a **San Diego hat company at $20,000 a month**, full-time and in person. We opened that posting ourselves: the pay is on it, it asks for \"tools like Claude, ChatGPT\", and no posting date is shown. Claude then wrote three services to sell: an **AI office setup at $1,500**, monthly reporting at **$500 plus $350 a month**, and an inbox and scheduling setup at **$950**. Claude says these prices are its own suggestions, not from the listings. **Be careful with this one:** job sites blocked Claude, so it could only open **3 of the 13**. Two links we checked were already closed, and several pay far less, from $720 to $1,200 a month. **Not checked:** most of the other rows. We ran it as a follow-up in a chat that already had an earlier search, so a fresh chat will give you a different list.",
+    "tip": "**The tip:** start small. Claude suggested trying the first service with 2 or 3 businesses you already know at about $750, in return for a testimonial.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Search the live web right now for jobs and freelance gigs where a SMALL business (under 100 staff) is paying someone to set up Claude, ChatGPT or other AI tools and automations for how the business runs: things like inbox, invoices, scheduling, reports, customer replies. Skip software-engineering roles that need coding. Look across job boards and freelance sites (Indeed, LinkedIn, Upwork, Contra, Wellfound, company career pages) and include remote roles plus roles near [your city]. Find at least 10 that are open now. For each give, in a table: business, what they do, job title, pay exactly as posted, date posted or how long ago, link, and \"OPENED\" if you read the page yourself or \"SEARCH ONLY\" if you only saw a search snippet. Never fill in a pay or date you did not see. Then: (1) the best-paid one and the skills it asks for, (2) a one-page starter of three services I could sell to small businesses in [your city], each with a price in dollars and what the owner gets, based on my background: [your job and skills]. End with one count line: listings found, how many opened, top pay as posted, newest posting date.",
+  "followups": [
+    {
+      "label": "Check one listing",
+      "prompt": "Open [link to the listing] and quote the pay, the hours, where the work is done and the skills it asks for, word for word from the page. If you can't open it, say so.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Write my pitch",
+      "prompt": "Write a short, friendly email I could send to the owner of a [type of business] near me, offering the first service on my starter list. Use only what is true about me: [your job and skills].",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Search again",
+      "prompt": "Run the same search again, and leave out anything on this list: [paste the last list].",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your city, and your job and skills in a few words."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "It searches job boards and freelance sites by itself."
+    },
+    {
+      "title": "Look at the last column",
+      "detail": "OPENED means Claude read the page. SEARCH ONLY means it only saw a snippet."
+    },
+    {
+      "title": "Open every listing",
+      "detail": "Check it is still open, then the pay, the hours and where the work is."
+    },
+    {
+      "title": "Price your own services",
+      "detail": "Claude's prices are a starting point. Change them to fit your area."
+    }
+  ],
+  "safety": [
+    "**Open every listing yourself.** Job sites blocked Claude, so it opened only 3 of our 13, and two links we checked were already closed.",
+    "**The top pay is not typical.** Our $20,000 a month job is full-time and in person in San Diego. Several listings paid $720 to $1,200 a month.",
+    "**Apply on the real page.** Use the business's own listing, and never pay anyone to apply."
+  ],
+  "email": {
+    "tested": "We asked Claude for small businesses paying someone to set up AI. About 2 minutes later it had 13, topped by a San Diego hat company paying $20,000 a month. Claude could only open 3 of the 13 itself, so check each one. The prompt is on your guide page: plan.signalservice.ai/setup",
+    "safety": "Open each listing yourself before you apply. Some pay far less, and some close fast.",
+    "question": "what are you good at that a small business would pay for?"
+  },
+  "dm": {
+    "keyword": "SETUP",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free AI setup jobs prompt: tell Claude your city and what you're good at, and it finds small businesses paying someone to set up AI, with the pay.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/setup?utm_source=instagram&utm_medium=autodm&utm_campaign=setup"
+  },
+  "hub": {
+    "date": "2026-12-12 14:30",
+    "title": "Find small businesses hiring someone to set up AI",
+    "line": "One free prompt: Claude finds small businesses paying someone to set up AI, with the pay as posted.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/baaa49094cc551704141e9cade061b12f1e7d377/reels/2026-12-12/setup-cover.jpg",
+    "tags": "ai jobs small business side hustle freelance ai setup automation claude chatgpt remote work office manager consultant job search"
+  }
+}
