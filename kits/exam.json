@@ -1,0 +1,114 @@
+{
+  "slug": "exam",
+  "keyword": "EXAM",
+  "name": "Notes to practice exam guide",
+  "checked": "6 Dec 2026",
+  "description": "The exam prompt from the reel: paste your notes and Claude writes a realistic practice paper with marks and a time limit, then marks your answers like an examiner and tells you exactly which lines of your notes to reread.",
+  "page": {
+    "title": "Turn your notes into a practice exam",
+    "mark": "The practice exam",
+    "sub": "One free prompt from the reel. Paste your notes under it and Claude writes a practice paper the way a teacher would set it: mixed question types, the marks for each question, a total and a time limit, with no answers shown. Send your answers and it marks every question strictly, gives you a total, a percentage and a grade, explains every lost mark and quotes the exact lines of your notes to reread.",
+    "prompt_how": "Paste this into a Claude chat with your notes at the bottom. Change the two parts in square brackets first.",
+    "prompt_note": "Answer with your notes closed, and set a timer. It only tests what you really know.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on our history notes",
+    "results": [
+      {
+        "name": "A 60 minute, 50 mark paper in about 25 seconds",
+        "ok": true
+      },
+      {
+        "name": "Marked in about 35 seconds: 35 out of 50, 70 percent, a C",
+        "ok": true
+      },
+      {
+        "name": "All 6 of our 6 planted mistakes caught",
+        "ok": true
+      },
+      {
+        "name": "9 lines to reread, each quoted from our notes",
+        "ok": true
+      },
+      {
+        "name": "Notes as a photo or PDF, a teacher marking the same answers, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We pasted **583 words** of our own high school notes on the causes of World War One. About **25 seconds** later Claude set a **60 minute, 50 mark paper**: 10 multiple choice, 4 short answers, a source question and an essay, all from our notes. We answered it with **6 mistakes on purpose**, such as Switzerland instead of Belgium. It marked us in about **35 seconds**: **35 out of 50, 70 percent, a grade C**. It **caught all 6 mistakes**, gave the right answer for each and why it mattered, and marked the essay down for too little detail. It finished with **9 lines to reread**, each quoting the heading and line from our notes. **Not checked:** notes as a photo or PDF (we pasted text). The grade is Claude's own marking, and a teacher or exam board could mark the same answers differently.",
+    "tip": "**The tip:** put your class level in the subject bracket (for example \"World History, high school\"). The questions match it.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Turn my notes into the exam. My subject: [World History, high school]. My notes are pasted below. Write a realistic practice exam based only on these notes, set the way a real teacher would set it: mixed question types (multiple choice, short answer, one source or explain question, and one longer essay question), the marks shown for each question, a total of [50] marks and a time limit. Do not show any answers. Then stop and wait for my answers. When I send them, mark every question strictly like an examiner: give the marks for each one, my total, a percentage and a letter grade, explain exactly why I lost each mark, and finish with a short list of exactly which parts of my notes I should reread (quote the heading and the line).\n\nMY NOTES:\n[paste your notes]",
+  "followups": [
+    {
+      "label": "Another paper",
+      "prompt": "Write a second practice paper from the same notes, with new questions, and more of them on the parts I got wrong.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Just my weak spots",
+      "prompt": "Ask me 10 quick questions, one at a time, only on the lines you told me to reread. Mark each one before the next.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "The mark scheme",
+      "prompt": "Show me the mark scheme for this paper, so I can see what a full mark answer needs for each question.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your subject and level, and the total marks you want."
+    },
+    {
+      "title": "Paste your notes",
+      "detail": "Under the prompt, where it says to."
+    },
+    {
+      "title": "Answer with notes closed",
+      "detail": "Set a timer for the time limit it gives you."
+    },
+    {
+      "title": "Send your answers",
+      "detail": "All in one message. It marks every question."
+    },
+    {
+      "title": "Reread the lines it quotes",
+      "detail": "Then try the follow-up for another paper."
+    }
+  ],
+  "safety": [
+    "**It's practice.** The paper comes only from your notes, so if your notes are missing something, so is the paper.",
+    "**The grade is Claude's own marking.** A teacher or exam board could mark the same answers differently. Use it to find gaps.",
+    "**Use your own notes.** Don't paste in anything you aren't allowed to share."
+  ],
+  "email": {
+    "tested": "We pasted our history notes into Claude. About 25 seconds later we had a 60 minute, 50 mark paper. We got 6 answers wrong on purpose and it caught all 6. The prompt is on your guide page: plan.signalservice.ai/exam",
+    "safety": "It's a practice paper, and the grade is Claude's own marking.",
+    "question": "which subject are you testing yourself on first?"
+  },
+  "dm": {
+    "keyword": "EXAM",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free exam prompt: paste your notes into Claude and it writes a practice exam, then marks your answers.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/exam?utm_source=instagram&utm_medium=autodm&utm_campaign=exam"
+  },
+  "hub": {
+    "date": "2026-12-09 14:30",
+    "title": "Turn your notes into a practice exam",
+    "line": "One free prompt turns your notes into a practice exam, then marks your answers like an examiner.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/8e9b2e36870e2740126a15f674bea987f232e419/reels/2026-12-09/exam-cover.jpg",
+    "tags": "exam study test revision practice paper notes quiz school college grade studying finals history claude"
+  }
+}
