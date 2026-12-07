@@ -64,6 +64,14 @@
     "tags": "app build an app no code claude booking app small business prototype mobile app idea startup"
   },
   {
+    "slug": "exam",
+    "date": "2026-12-09 14:30",
+    "title": "Turn your notes into a practice exam",
+    "line": "One free prompt turns your notes into a practice exam, then marks your answers like an examiner.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/8e9b2e36870e2740126a15f674bea987f232e419/reels/2026-12-09/exam-cover.jpg",
+    "tags": "exam study test revision practice paper notes quiz school college grade studying finals history claude"
+  },
+  {
     "slug": "seven",
     "date": "2026-12-08 19:30",
     "title": "Seven free Claude skills worth installing",
