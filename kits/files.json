@@ -1,0 +1,114 @@
+{
+  "slug": "files",
+  "keyword": "FILES",
+  "name": "Government files request prompt guide",
+  "checked": "6 Dec 2026",
+  "description": "The records request prompt from the reel: tell ChatGPT a little about your life and it lists the federal agencies most likely to keep a file on you, explains your rights, and writes every request letter, ready for you to fill in and send.",
+  "page": {
+    "title": "Ask for the files the government keeps on you",
+    "mark": "The records request helper",
+    "sub": "One free prompt for ChatGPT from the reel. In the US you have a legal right to ask for your own records under the Privacy Act and FOIA. Describe your situation in the brackets and ChatGPT lists the agencies most likely to hold a file on you, explains your rights and the legal deadline, finds each official request page, writes every request letter with blanks for your details, and ends with a tracker. ChatGPT can't see your files. You send the letters and the agencies reply.",
+    "prompt_how": "Paste this into a ChatGPT chat. Put your country in the first square brackets and describe your situation in the square brackets at the end. Leave the other brackets as they are and fill them in yourself later.",
+    "prompt_note": "Don't type your Social Security number or other ID numbers into the chat. Copy the letters out and fill in your details yourself.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a made-up veteran",
+    "results": [
+      {
+        "name": "8 agencies and 8 request letters in 54 seconds",
+        "ok": true
+      },
+      {
+        "name": "Each letter cites the Privacy Act and FOIA, with blanks for your details",
+        "ok": true
+      },
+      {
+        "name": "A tracker with how to send each one and when to follow up",
+        "ok": true
+      },
+      {
+        "name": "The 20 working day FOIA deadline, checked by us on foia.gov",
+        "ok": true
+      },
+      {
+        "name": "Sending a letter, the fees and addresses it gave, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We described a made-up **US Army veteran who became a citizen**, with a passport, who files taxes and travels once a year. ChatGPT searched 11 websites and in **54 seconds** listed **8 agencies**: the FBI, the IRS, Social Security, the State Department (passport records), USCIS (the immigration file), Customs and Border Protection (travel records), the National Archives (the Army personnel file) and the VA. It wrote **8 full letters** with blanks for your name, date of birth, address and signature, and a tracker. It said under FOIA an agency has **20 working days** to decide, plus up to 10 more with written notice. We checked that against the law on **foia.gov** and it **matched**. It also said that is a deadline for the decision, not delivery, and backlogs can take months. **Other countries:** our full test was in America. We also ran the prompt for a made-up person in the **UK** and in **India**. Both times it named the right law (UK GDPR and the Data Protection Act in the UK, the Right to Information Act in India), gave the legal deadline (**one calendar month** in the UK, **30 days** in India, both checked by us on official pages) and wrote every letter: **8** for the UK and **5** for India. **Not checked:** we sent nothing to any agency, and we didn't check the fees, addresses or request pages it gave (one wasn't a .gov address). A person born in the US who never served would get fewer agencies.",
+    "tip": "**The tip:** send the ones ChatGPT puts first, and write the date you sent each one in the tracker so you know when to follow up.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I live in [YOUR COUNTRY] and I want to see every file the government keeps on me. Be my records-request assistant. 1) List the government agencies most likely to hold records on an ordinary person in my situation (consider at least the police, the tax office, social security or benefits, passport records, immigration, and the military and veterans' services if I served) and say what each file probably contains. 2) Explain in plain English my right under my country's privacy, data-protection or freedom-of-information law to get my own file, including the legal deadline for them to reply. 3) For each agency, search the web and give the official government request page, the ID they need, and any fee. 4) Write every request letter ready to send, using [YOUR NAME], [DATE OF BIRTH], [ADDRESS], [EMAIL] and [SIGNATURE] placeholders. 5) Finish with a tracker table: agency, how to send it, date sent, legal reply deadline, follow-up date. Count how many agencies and letters you gave me. My situation: [YOUR SITUATION: citizen or resident, military service, passport, benefits, anything else relevant].",
+  "followups": [
+    {
+      "label": "Check one agency",
+      "prompt": "For [agency], open its official request page and tell me exactly how to send the request, what ID it needs and any fee, quoting the page.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "A polite follow-up",
+      "prompt": "Write a short, polite follow-up letter to [agency]. I sent my request on [date] and haven't had a reply. Use the same placeholders.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "My tracker",
+      "prompt": "Turn the tracker into a simple checklist. I sent these on these dates: [agencies and dates]. Add the date to follow up on each one.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Describe your situation",
+      "detail": "Citizen or green card, military service, passport, anything relevant. No ID numbers."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "ChatGPT lists the agencies and writes a letter for each."
+    },
+    {
+      "title": "Check each request page",
+      "detail": "Open the official page and check how to send it, the ID and any fee."
+    },
+    {
+      "title": "Fill in and send",
+      "detail": "Add your details yourself, then send each one the way the page asks."
+    },
+    {
+      "title": "Track the replies",
+      "detail": "Write the date you sent each one, and follow up if you hear nothing."
+    }
+  ],
+  "safety": [
+    "**ChatGPT can't see your files.** It tells you where to ask and writes the letters. You send them with your ID, and the agencies reply.",
+    "**Replies can take longer.** FOIA gives 20 working days to decide, but many agencies take longer, and some records may be held back.",
+    "**Some copies cost money.** Most requests for your own records are free, but some copies have a fee. Check each agency's page."
+  ],
+  "email": {
+    "tested": "We asked ChatGPT for a made-up veteran who became a citizen. In 54 seconds it listed 8 agencies and wrote 8 request letters. The prompt is on your guide page: plan.signalservice.ai/files",
+    "safety": "ChatGPT can't see your files. You send the letters, and agencies can take longer than 20 working days.",
+    "question": "which agency would you ask first?"
+  },
+  "dm": {
+    "keyword": "FILES",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free records request prompt: ChatGPT works out which agencies likely keep a file on you and writes every request letter for you.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/files?utm_source=instagram&utm_medium=autodm&utm_campaign=files"
+  },
+  "hub": {
+    "date": "2026-12-19 14:30",
+    "title": "Ask for the files the government keeps on you",
+    "line": "One free ChatGPT prompt writes your requests for the files federal agencies keep on you.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ceaba555f3e136c9f09f7b08acff3f0c1cdc574a/reels/2026-12-19/files-cover.jpg",
+    "tags": "foia privacy act government records fbi irs social security passport veteran files request letters chatgpt rights"
+  }
+}
