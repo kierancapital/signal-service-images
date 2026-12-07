@@ -1,0 +1,114 @@
+{
+  "slug": "europe",
+  "keyword": "EUROPE",
+  "name": "Paid PhD in Europe guide",
+  "checked": "6 Dec 2026",
+  "description": "The paid PhD prompt from the reel: tell Claude what you studied and it searches official university job pages in Europe for PhD positions that pay a salary, with what each pays, who can apply and the deadline.",
+  "page": {
+    "title": "Find a paid PhD in Europe",
+    "mark": "The paid PhD finder",
+    "sub": "One free prompt from the reel. In much of Europe a PhD can be a real job, with an employment contract and a salary. Put your background in the brackets and Claude searches official university job pages and national job portals, opens each posting and lists the salary as the page states it, whether non-EU applicants can apply, the deadline and the link.",
+    "prompt_how": "Paste this into a Claude chat. Change the three parts in square brackets. Claude searches the web by itself.",
+    "prompt_note": "Salaries and deadlines change all the time. Check every figure on the official university page before you apply.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a PhD in AI",
+    "results": [
+      {
+        "name": "11 open salaried AI PhD positions in 7 countries",
+        "ok": true
+      },
+      {
+        "name": "Top salary printed on a posting: €4,051 a month (the top of the Dutch scale)",
+        "ok": true
+      },
+      {
+        "name": "Every one open to non-EU applicants or with no nationality limit",
+        "ok": true
+      },
+      {
+        "name": "The TU Delft posting opened by us: the deadline and salary matched",
+        "ok": true
+      },
+      {
+        "name": "The other 10 postings, opened by us, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked as an American with a master's in computer science who wants a PhD in AI. Claude searched the web, read 9 pages and found **11 salaried PhD positions** open that day in **7 countries**: the Netherlands, Finland, Denmark, Germany, Norway, Sweden and Switzerland. The highest salary **printed on a posting** was **€4,051 a month**, the top step of the Dutch PhD scale (it starts at **€3,204**). Every listing was open to non-EU applicants or set no nationality limit, though you'd still need a residence permit. The nearest deadline was **TU Delft, 11 days after our search**. We opened that posting ourselves and the deadline and salary range matched. **Not checked:** the other 10 postings. Claude said itself that one page wouldn't load, three links were copies on other job boards, and three ads gave no amount. Its dollar figures are rough conversions and the Dutch ones include bonuses, so go by the euro amounts.",
+    "tip": "**The tip:** read each posting's rules before you write. One university in our list said it rejects motivation letters written by AI.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Find me a paid PhD in Europe. About me: I'm an [American] with a [master's in computer science] and I want a PhD in [artificial intelligence]. Search the web right now, using official university job pages and national job portals (for example EURAXESS and the vacancy pages of universities in the Netherlands, Germany, Denmark, Sweden, Norway, Finland and Switzerland), for PhD positions that are open today and pay a salary (an employment contract, not a scholarship I have to find myself). Open each posting to check it. List at least 10 in a table: university, country, topic, the salary as the page states it plus roughly in US dollars a year, whether non-EU applicants can apply, the deadline, and the direct link. Only include positions whose deadline hasn't passed. Then tell me how many you found, the highest salary, the nearest deadline, and the three I should apply to first and why.",
+  "followups": [
+    {
+      "label": "Check one posting",
+      "prompt": "Open [link to the posting] and quote, word for word, the salary line, who can apply, the deadline and what they want in the application.",
+      "note": "Read the page yourself too. Not tried by us yet."
+    },
+    {
+      "label": "Only my countries",
+      "prompt": "Search again, only in [countries], and only for positions with a deadline at least [3] weeks away.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Match it to me",
+      "prompt": "Here is my CV: [paste your CV]. For the three positions you'd apply to first, tell me which of my skills match what they ask for, and what's missing. Don't write the application for me.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Where you are from, your degree, and the subject you want a PhD in."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "It searches the official pages by itself and makes a table."
+    },
+    {
+      "title": "Open every link",
+      "detail": "Check the salary, who can apply and the deadline on the university's own page."
+    },
+    {
+      "title": "Read the rules",
+      "detail": "Some want a research proposal, some won't accept letters written by AI."
+    },
+    {
+      "title": "Apply early",
+      "detail": "Deadlines come fast, and these posts are competitive."
+    }
+  ],
+  "safety": [
+    "**Check every figure on the official page.** Salaries and deadlines change, and we only opened one posting ourselves.",
+    "**These are competitive.** Finding a paid position doesn't mean you'll get it.",
+    "**Plan for a visa.** Open to non-EU applicants still means you need a residence permit, which universities often help with."
+  ],
+  "email": {
+    "tested": "We asked Claude for a paid PhD in AI. It found 11 open positions in 7 countries, paying up to €4,051 a month, none limited to Europeans. The prompt is on your guide page: plan.signalservice.ai/europe",
+    "safety": "Salaries and deadlines change, so check every figure on the official university page.",
+    "question": "what would you do a PhD in?"
+  },
+  "dm": {
+    "keyword": "EUROPE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free paid PhD prompt: tell Claude what you studied and it finds PhDs in Europe that pay you a salary.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/europe?utm_source=instagram&utm_medium=autodm&utm_campaign=europe"
+  },
+  "hub": {
+    "date": "2026-12-14 14:30",
+    "title": "Find a paid PhD in Europe",
+    "line": "One free prompt: Claude finds PhDs in Europe that pay a salary, with pay, who can apply and the deadline.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/b1218f79b0426637df560ab90fe3b78d1aa6f112/reels/2026-12-14/europe-cover.jpg",
+    "tags": "phd europe study abroad paid phd salary university graduate school masters research netherlands germany claude"
+  }
+}
