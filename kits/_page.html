@@ -112,7 +112,7 @@ details.code pre{margin:0;background:var(--ink);color:#F3F0E8;font-family:var(--
     <div class="body">
       <h1>{{title_marked}}</h1>
       <p class="sub">{{sub}}</p>
-      <form id="gate" novalidate data-sparkloop-upscribe="false">
+      <form id="gate" novalidate>
         <label class="q" for="email">Enter your email to open it</label>
         <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" required>
         <button class="btn" id="go" type="submit">Claim my guide</button>
@@ -202,24 +202,20 @@ const KIT = "{{slug}}";
 const $ = (id) => document.getElementById(id);
 const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const q = new URLSearchParams(location.search);
-// ---- Paid recommendations pop-up (SparkLoop "Signup Flow"), built 2026-12-02. The code is further down, above send(). ----
-// SPARKLOOP_ID is the publication ID from SparkLoop → Settings → Script (it looks like pub_1a2b3c…; it is public, not a secret).
-// "" = switched off: none of the pop-up code loads or runs, and the page behaves exactly as before.
-const SPARKLOOP_ID = "";
+// ---- Paid recommendations pop-up (beehiiv's Recommendations Widget), built 2026-12-09. The code is further down, above send(). ----
+// It replaced the SparkLoop version planned on 2 Dec (SparkLoop declined the application; that page is kept in versions/).
+// RECS_ON false = switched off: none of the pop-up code loads or runs.
+// BEEHIIV_PUB is the publication ID in beehiiv's own widget script (Website > Settings > Recommendations). It is public, not a secret.
+const RECS_ON = true;
+const BEEHIIV_PUB = "803dd314-871f-405f-95c5-eb72ccbac17e";
 const RECS_FOR_EXISTING = false; // false = new sign-ups only. An email already on our list just gets its guide.
-// SparkLoop's own links put a tag in the address that its script reads when it starts: its install check (SLVerifyInstall),
-// its test and debug modes, and partner links (someone recommending us). On those visits the address is left alone and the
-// script loads with the page. slTest = the three that are us checking the set-up.
-const slTest = Boolean(SPARKLOOP_ID) && ["SLVerifyInstall", "test_mode", "debug"].some((k) => q.has(k));
-const slLink = slTest || (Boolean(SPARKLOOP_ID) && ["partner_mode", "rh_ref", "rh_partner", "sl_campaign", "subscriber_id"].some((k) => q.has(k)));
-const SL_CHECK_EMAIL = "signup@sparkloop.co"; // the address SparkLoop's install check tells you to type into the form
 const utm = {utm_source: q.get("utm_source") || "kit", utm_medium: q.get("utm_medium") || "", utm_campaign: q.get("utm_campaign") || KIT};
 // Tidy address bar (2026-11-15, Kieran: the URL looked cluttered): the tracking tags are read above, then dropped from the
 // address so people see plan.signalservice.ai/<kit>. A reload in the same tab still counts the sign-up under its source.
 try {
   if (q.get("utm_source")) sessionStorage.setItem("utm_" + KIT, JSON.stringify(utm));
   else { const kept = JSON.parse(sessionStorage.getItem("utm_" + KIT) || "null"); if (kept) Object.assign(utm, kept); }
-  if (location.search && history.replaceState && !slLink) history.replaceState(null, "", location.pathname + location.hash);
+  if (location.search && history.replaceState) history.replaceState(null, "", location.pathname + location.hash);
 } catch (e) {}
 
 // The library (optional). The Worker's page builder only knows the shape every kit shares (1 prompt, 3 follow-ups, a 5-point list), so a kit
@@ -354,50 +350,38 @@ function warn(kind){
   err.append(document.createElement("br"), pick(label, keepMine));
   err.style.display = "block";
 }
-// ---- Paid recommendations pop-up (SparkLoop "Signup Flow"), built 2026-12-02 ----
-// What it does: someone gives their email, the guide unlocks, and SparkLoop's pop-up of recommended newsletters opens on this
-// same page straight away (Kieran, 2 Dec: "they get their guide, and literally it pops up straight away"). The guide is already
-// open behind it, so closing the pop-up costs the reader nothing.
-// Switch and settings: SPARKLOOP_ID near the top of this script. Local test: python3 test_recs_popup.py.
-// Full write-up and the dashboard settings that go with it: 01 Process/Comment Keyword Funnel.md, "Recommendations pop-up".
-let recsAsked = false, recsReady = false;
+// ---- Paid recommendations pop-up (beehiiv's Recommendations Widget), built 2026-12-09 ----
+// What it does: someone gives their email, the sign-up succeeds, and beehiiv's pop-up of recommended newsletters opens on this
+// same page straight away (Kieran, 2 Dec: "they get their guide, and literally it pops up straight away"). Closing it costs the
+// reader nothing: the guide (or the "it's in your inbox" screen) is already there behind it.
+// How: beehiiv's script, then window.beehiiv.showRecommendations(email) (its "Manual" trigger). The email is handed over, so the
+// reader is not asked for it again. beehiiv decides what shows: with no active recommendations in beehiiv (Monetize > Paid
+// recommendations) its script answers "nothing to show" and the reader sees no pop-up at all.
+// Switch: RECS_ON near the top of this script. Local test: python3 test_recs_popup.py.
+// Full write-up: 01 Process/Comment Keyword Funnel.md, "beehiiv pop-up on every guide".
+let recsAsked = false;
 function loadRecs(){
-  if (!SPARKLOOP_ID || !RELAY_URL || recsAsked) return;
+  if (!RECS_ON || !RELAY_URL || recsAsked) return;
   recsAsked = true;
-  // SparkLoop reads these settings from window.SL when it starts (checked in its script, 2 Dec 2026).
-  // scan_forms false: it must not watch our form by itself; we tell it about a sign-up only after our own checks pass.
-  // utm_source / utm_campaign: the address bar is tidied on load, so we hand over the real source and the guide's name
-  // ourselves. That is what lets SparkLoop's reports split earnings by guide and by where the reader came from.
-  window.SL = {scan_forms: false, utm_source: utm.utm_source, utm_campaign: KIT};
-  window.sparkloop_delay = 1; // its default is to wait 0.8 s before starting
-  document.addEventListener("sl:ready", () => { recsReady = true; }, {once: true}); // SparkLoop's own "I have started" signal
   const s = document.createElement("script");
   s.async = true;
-  s.src = "https://js.sparkloop.app/embed.js?publication_id=" + encodeURIComponent(SPARKLOOP_ID);
-  s.setAttribute("data-sparkloop", "");
+  s.src = "https://subscribe-forms.beehiiv.com/recommendations.js?_bhpid=" + encodeURIComponent(BEEHIIV_PUB) + "&v=1";
+  s.setAttribute("data-beehiiv-recommendations-widget", ""); // beehiiv's script finds itself by this attribute
   document.head.appendChild(s);
 }
 function openRecs(email){
-  if (!SPARKLOOP_ID || !RELAY_URL) return;
+  if (!RECS_ON || !RELAY_URL) return;
   loadRecs();
-  const began = Date.now(); let done = false, seen = 0;
-  const go = () => {
-    if (done) return;
-    // Until SparkLoop has started, window.SL is only our settings object, so check for its function, not just for SL.
-    const there = window.SL && typeof window.SL.trackSubscriber === "function";
-    if (there && !seen) seen = Date.now();
-    // Normal case: SparkLoop has said it is ready. Safety net: its function has been there 1.5 s with no signal (if they ever rename it).
-    if (there && (recsReady || Date.now() - seen > 1500)) { done = true; try { window.SL.trackSubscriber(email); } catch (e) {} return; }
-    if (Date.now() - began < 12000) setTimeout(go, 100); // keep trying for 12 s, then give up quietly: the guide is open either way
-  };
-  document.addEventListener("sl:ready", go, {once: true}); // open the moment it is ready, with no wait
-  go();
+  try {
+    // beehiiv's script is on the page: ask it now. If its settings are still loading it remembers the request and opens when ready.
+    if (window.beehiiv && typeof window.beehiiv.showRecommendations === "function") window.beehiiv.showRecommendations(email);
+    // Not on the page yet: leave the request where its script looks for one when it starts (checked in its code, 9 Dec 2026).
+    else window.beehiiv = {pendingShow: {email}};
+  } catch (e) {}
 }
-// Start loading SparkLoop when someone taps into the email box, so it is ready by the time the guide unlocks.
+// Start loading beehiiv's script when someone taps into the email box, so it is ready by the time the sign-up succeeds.
 // People who only look at the page, and return visits that skip the email box, never load it.
-// The exception is a visit from one of SparkLoop's own links (see slLink): there its script has to be on the page from the start.
-if (slLink) loadRecs();
-else if (SPARKLOOP_ID) $("email").addEventListener("focus", loadRecs, {once: true});
+if (RECS_ON) $("email").addEventListener("focus", loadRecs, {once: true});
 
 async function send(){
   const email = $("email").value.trim();
@@ -406,7 +390,6 @@ async function send(){
   $("go").disabled = true; $("go").textContent = "Sending…";
   loadRecs(); // if it has not started yet (the box was filled without a tap), load it while the sign-up is on its way
   try {
-    if (slTest && RELAY_URL && email.toLowerCase() === SL_CHECK_EMAIL) { unlock(true, "SparkLoop install check: this address was not added to the list."); openRecs(email); return; }
     if (!RELAY_URL) { await new Promise((r) => setTimeout(r, 500)); if (gated(email)) showInbox(email); else unlock(true, "Preview: nothing was sent. Live, the guide unlocks here."); return; }
     const keep = keepTyped !== "" && keepTyped === email.toLowerCase();
     const res = await fetch(RELAY_URL, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({email, lead_magnet: KIT, ...utm, check: true, ...(keep ? {keep: true} : {})})});
@@ -417,7 +400,7 @@ async function send(){
     else unlock(true, data.existing ? "You're already on the list. Here's your guide." : "Done. Your guide is below. Copy the prompt now so you have it.");
     // The pop-up: new sign-ups only, and not for an address the reader kept after a "fake / temporary inbox" warning
     // (partners only pay for real readers, and junk referrals get a publication paused in the network).
-    if ((RECS_FOR_EXISTING || slTest || !data.existing) && !keep) openRecs(email);
+    if ((RECS_FOR_EXISTING || !data.existing) && !keep) openRecs(email);
   } catch (err) {
     $("go").disabled = false; $("go").textContent = "Claim my guide";
     if (err.message === "typo" && err.suggestion) askTypo(err.suggestion);
