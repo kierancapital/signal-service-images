@@ -130,8 +130,16 @@ details.code pre{margin:0;background:var(--ink);color:#F3F0E8;font-family:var(--
       <p>We just emailed it to <b id="inbox-email"></b>. Open the email and tap the button inside to unlock your guide.</p>
       <a class="btn" id="open-mail" href="#" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none;margin-bottom:18px">Open Gmail</a>
       <p class="note" id="mail-hint" style="display:none">Didn't open? Go to your email app and search "Signal Service".</p>
-      <p class="note"><b>Not there?</b> Look in Spam or Promotions. Open our email and tap "Not spam" (or drag it to Primary), so your guide and everything after it reaches you.</p>
+      <p class="note" id="inbox-note"><b>Not there?</b> Look in Spam or Promotions. Open our email and tap "Not spam" (or drag it to Primary), so your guide and everything after it reaches you.</p>
       <p class="small" id="inbox-wait">It can take a minute to arrive.</p>
+      <!-- 2026-12-14 (Kieran: "force themselves to go find that email"): no "open it here" link any more. After INBOX_WAIT_MS this
+           help shows instead. Every way through is an email: search Spam, fix a typo, or email us and get every guide back. -->
+      <div class="note" id="inbox-help" hidden>
+        <p><b>Can't find it?</b></p>
+        <p>1. Search your email for <b>Signal Service</b>, including Spam and Promotions. If it's in Spam, tap "Not spam".</p>
+        <p>2. Typo in your email? <a href="#" id="inbox-retry">Use a different email</a>.</p>
+        <p>3. Still nothing? <a href="#" id="inbox-ask" target="_blank" rel="noopener">Email us</a> and we'll send you every guide, yours included, straight back.</p>
+      </div>
     </div>
   </section>
 
@@ -280,7 +288,8 @@ if (store.get("kit_" + KIT) === "1") unlock(false, "");
 // Why: Gmail hid our emails from almost every Gmail sign-up (2.7% ever opened, against 25% elsewhere), because the guide showed on
 // the page and nobody needed the email. With this on, a NEW Gmail sign-up is sent to their inbox: the guide opens from the
 // button in our welcome email (its link ends ?k=<subscriber id>). Finding, opening and clicking that email is what tells Gmail we're wanted.
-// Nobody can lose their guide: after INBOX_WAIT_MS a link appears that opens it right here.
+// 2026-12-14: the guide no longer opens on the page for a gated sign-up (Kieran). After INBOX_WAIT_MS a help box appears:
+// search Spam, fix a typo, or email us (the Worker answers "I'm a real person" mail with every guide). Nobody is stuck.
 // INBOX_GATE: "off" = the guide opens on the page for everyone (as before) · "gmail" = Gmail addresses get the inbox screen · "all" = everyone does.
 // Only switch it on once the live welcome email's guide link ends in ?k=… (otherwise the email leads back to the email box).
 const INBOX_GATE = "all";
@@ -315,12 +324,21 @@ function showInbox(email){
   } else { btn.style.display = "none"; $("mail-hint").textContent = 'Open your email app and search "Signal Service".'; $("mail-hint").style.display = "block"; }
   $("inbox").hidden = false;
   $("inbox").scrollIntoView({behavior: "smooth", block: "start"});
-  setTimeout(() => {
-    const w = $("inbox-wait"), a = document.createElement("a");
-    a.href = "#"; a.textContent = "Open my guide here instead.";
-    a.addEventListener("click", (e) => { e.preventDefault(); $("inbox").hidden = true; unlock(true, "Here's your guide. It's in your email too, so you always have it."); });
-    w.textContent = "Can't find the email? "; w.append(a);
-  }, INBOX_WAIT_MS);
+  const ask = $("inbox-ask"), dom = (email.split("@")[1] || "").toLowerCase(), phone = /iPhone|iPad|iPod|Android/.test(navigator.userAgent);
+  const subj = "I'm a real person", body = "Hey Kieran, I'm a real person. I couldn't find my guide email. Can you send me the guides?";
+  // The subject must match mailWantsGuides in the Worker (/real\s+person/), which answers with the every-guide email.
+  ask.href = (/^(gmail|googlemail)\.com$/.test(dom) && !phone)
+    ? "https://mail.google.com/mail/?authuser=" + encodeURIComponent(email) + "&view=cm&fs=1&to=" + encodeURIComponent(SENDER) + "&su=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body)
+    : "mailto:" + SENDER + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body);
+  if (!/^https:/.test(ask.href)) ask.removeAttribute("target");
+  $("inbox-retry").onclick = (e) => {
+    e.preventDefault(); $("inbox").hidden = true; $("inbox-help").hidden = true;
+    const g = $("gate").closest("section"); g.hidden = false;
+    $("go").disabled = false; $("go").textContent = "Claim my guide";
+    g.scrollIntoView({behavior: "smooth", block: "start"}); $("email").focus();
+  };
+  clearTimeout(showInbox.timer); $("inbox-wait").hidden = false; $("inbox-note").hidden = false; $("inbox-help").hidden = true;
+  showInbox.timer = setTimeout(() => { $("inbox-wait").hidden = true; $("inbox-note").hidden = true; $("inbox-help").hidden = false; }, INBOX_WAIT_MS);
 }
 // Arriving from the button in our email (?k=<subscriber id>, read before the address bar was tidied): straight to the guide.
 if (/^[\w-]{8,}$/.test(q.get("k") || "")) unlock(false, "Here's your guide. Copy the prompt now so you have it.");
