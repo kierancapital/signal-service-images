@@ -40,6 +40,16 @@
     "tags": "animation animated explainer video science what if moon education teach claude cartoon motion graphics"
   },
   {
+    "slug": "transclipper",
+    "date": "2026-12-16 19:30",
+    "title": "See exactly why any TikTok went viral, inside Claude",
+    "line": "TransClipper plugs into Claude: paste a TikTok link, get the transcript, the hook breakdown and a script like it. Sponsored.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/f440c7ff53fef9903619e714659912d94225f90b/reels/2026-12-16/transclipper-cover.jpg",
+    "tags": "transclipper tiktok viral transcript hook script connector claude creator content",
+    "url": "https://transclipper.ai/mcp?utm_source=signalservice&utm_medium=tiktok&utm_campaign=sponsored_video",
+    "pin_until": "2026-12-23 19:30"
+  },
+  {
     "slug": "hustle",
     "date": "2026-12-16 14:30",
     "title": "Find the side hustle you're already qualified for",
