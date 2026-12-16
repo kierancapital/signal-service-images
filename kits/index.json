@@ -24,20 +24,20 @@
     "tags": "website web design 3d landing page small business claude three.js design shop brand scroll animation"
   },
   {
+    "slug": "sign",
+    "date": "2026-12-17 19:30",
+    "title": "Send contracts to sign without paying per seat",
+    "line": "A free, open source e-signature app on your own account: send a contract, they sign on their phone.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/478e05b9218adc5abf7ce710308c674e41ea8171/reels/2026-12-16/sign-cover.jpg",
+    "tags": "esignature e-signature docusign contract sign pdf open source vercel github small business freelance"
+  },
+  {
     "slug": "animate",
     "date": "2026-12-17 14:30",
     "title": "Turn any idea into an animated explainer",
     "line": "One free prompt: ask Claude a what-if question and it draws an animated explainer in the chat.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/70e4e2dcb94ea1358bf621a6541419250cc91745/reels/2026-12-17/animate-cover.jpg",
     "tags": "animation animated explainer video science what if moon education teach claude cartoon motion graphics"
-  },
-  {
-    "slug": "sign",
-    "date": "2026-12-16 19:30",
-    "title": "Send contracts to sign without paying per seat",
-    "line": "A free, open source e-signature app on your own account: send a contract, they sign on their phone.",
-    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/478e05b9218adc5abf7ce710308c674e41ea8171/reels/2026-12-16/sign-cover.jpg",
-    "tags": "esignature e-signature docusign contract sign pdf open source vercel github small business freelance"
   },
   {
     "slug": "hustle",
