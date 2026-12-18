@@ -1,0 +1,114 @@
+{
+  "slug": "hidden",
+  "keyword": "HIDDEN",
+  "name": "Company hiring page jobs guide",
+  "checked": "16 Dec 2026",
+  "description": "The job search prompt from the reel: tell Claude your job and your city and it searches the hiring systems that companies run their own careers pages on, opens each posting, and lists the live ones with the pay and the direct link.",
+  "page": {
+    "title": "Find jobs straight from company hiring pages",
+    "mark": "The hiring page search",
+    "sub": "One free prompt from the reel. Thousands of companies run their careers pages on the same few hiring systems (Greenhouse, Lever, Ashby and Workable). Put your job title, your city and your years of experience in the brackets and Claude searches those pages directly, opens each posting, leaves out the ones that have closed and ranks the rest by how well they fit you, with the pay where the page shows it and the direct link.",
+    "prompt_how": "Paste this into a Claude chat. Change the three parts in square brackets. Claude searches the web by itself.",
+    "prompt_note": "We ran it as two messages. This version folds the second message into the first, so this exact wording has not been run as one message by us. It no longer asks for jobs from the last 14 days, because most of these pages show no posting date.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a marketing coordinator in Austin",
+    "results": [
+      {
+        "name": "11 openings at 10 companies that fit",
+        "ok": true
+      },
+      {
+        "name": "Highest pay shown: $105,000 a year",
+        "ok": true
+      },
+      {
+        "name": "9 closed postings sorted out, and 12 pages it could not load left uncounted",
+        "ok": true
+      },
+      {
+        "name": "The top two postings opened by us: both live, and the pay matched",
+        "ok": true
+      },
+      {
+        "name": "The other postings opened by us (a third we tried had closed), and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked as a made-up **marketing coordinator with 3 years of experience** in Austin, Texas, or remote in the US. It took two messages. The first asked only for jobs posted in the last 14 days, and Claude could confirm **none**, because most of these pages never show a posting date. The second dropped the date rule and searched wider. In under 2 minutes Claude listed **11 openings at 10 companies**, with pay up to **$105,000 a year**. It also sorted out **9 postings that had closed** and 9 that didn't fit, and it did not count 12 pages it couldn't load. We opened the top two ourselves. **Pigment** (event marketing coordinator, remote US) was live at **$90,000 to $105,000 a year**, and **Topstep** was live at $33.65 to $40.87 an hour. Both matched. Then we opened a third, the other $105,000 posting, and it had **already closed**, so the honest count is 10 at most. Claude had warned that some pages were saved copies from weeks earlier. **Not checked:** the other eight postings, and whether these jobs are also on job boards. We didn't check that, so we don't claim they are hidden.",
+    "tip": "**The tip:** open each posting before you apply. One of our 11 had closed by the time we looked.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Find me the jobs that never make it to LinkedIn. My role: [your job title]. Where: [your city, or remote in your country]. My experience: [years]. Search company career pages hosted directly on the hiring systems (job-boards.greenhouse.io, boards.greenhouse.io, jobs.lever.co, jobs.ashbyhq.com, apply.workable.com). Rules: only list jobs you actually found on one of those pages and opened yourself, never guess, and leave out any page that has closed. For each one give the company, the job title, the location, the date posted if the page shows it, the pay if the page shows it, and the direct link. Rank them by how well they fit my experience. End with three numbers: how many live openings, how many different companies, and the highest pay shown.",
+  "followups": [
+    {
+      "label": "Search wider",
+      "prompt": "Thanks. Keep the same rules and search those five hiring systems again, wider this time (more companies, include Ashby and Workable), and list every live opening that fits me, with the same details. End with three numbers: how many live openings, how many different companies, and the highest pay shown.",
+      "note": "Our second message was close to this, and it is the one that found our 11."
+    },
+    {
+      "label": "Check one posting",
+      "prompt": "Open [link to the posting] and tell me if it is still open. Quote the pay, the location and the experience it asks for, word for word from the page.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Fit my resume",
+      "prompt": "Here is my resume: [paste your resume]. For [company and role], tell me which three things to move to the top, using only what is true on my resume.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your job title, your city or remote in your country, and your years of experience."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "It searches the hiring systems by itself. Each of our messages took 2 to 3 minutes."
+    },
+    {
+      "title": "Read the three numbers",
+      "detail": "Live openings, companies and the highest pay shown, at the end of the reply."
+    },
+    {
+      "title": "Open every posting",
+      "detail": "Check it is still open and that the pay matches before you spend time on it."
+    },
+    {
+      "title": "Apply on the company's page",
+      "detail": "The direct link goes to the company's own hiring page."
+    }
+  ],
+  "safety": [
+    "**Open every posting first.** One of our 11 had closed, and Claude said some pages were saved copies from weeks earlier.",
+    "**There are no posting dates.** Most of these pages don't show when a job went up, so the prompt can't tell you how new a job is.",
+    "**We don't claim these jobs are hidden.** Companies may post them on job boards too. What you get is the direct link to the company's own page."
+  ],
+  "email": {
+    "tested": "We asked Claude for marketing coordinator jobs straight from company hiring pages. It found 11 openings at 10 companies, with pay up to $105,000 a year. The prompt is on your guide page: plan.signalservice.ai/hidden",
+    "safety": "One of the 11 had closed when we opened it, so check each page before you apply.",
+    "question": "what job are you searching for?"
+  },
+  "dm": {
+    "keyword": "HIDDEN",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free job search prompt: tell Claude your job and your city and it reads company hiring pages for you, one by one.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/hidden?utm_source=instagram&utm_medium=autodm&utm_campaign=hidden"
+  },
+  "hub": {
+    "date": "2026-12-27 14:30",
+    "title": "Find jobs straight from company hiring pages",
+    "line": "One free prompt: Claude searches company hiring pages directly and lists the live jobs with the pay.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/972ce8cd77cce85617a9aaa2db6f82d7bba3f2ed/reels/2026-12-27/hidden-cover.jpg",
+    "tags": "jobs job search hiring careers page greenhouse lever ashby workable apply marketing coordinator remote claude resume"
+  }
+}
