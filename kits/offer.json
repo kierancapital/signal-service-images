@@ -1,0 +1,114 @@
+{
+  "slug": "offer",
+  "keyword": "OFFER",
+  "name": "Job offer check guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: give Claude the job, the city and your offer, and it opens salary sites and live postings, builds a fair range for your experience, shows where your offer lands, and writes a polite counter-offer email asking for one number.",
+  "page": {
+    "title": "Check your job offer against what the job really pays",
+    "mark": "The offer check",
+    "sub": "One free prompt from the reel. Put the job, the city, your years of experience and your offer in the brackets. Claude opens at least four salary sources, shows what each one says in a table, builds a fair range for your experience (low, middle, high), tells you where your offer sits and the gap in dollars, and says which sources it couldn't open. It finishes with a short counter-offer email that asks for one specific number. Salary sites disagree, so the range is Claude's best estimate.",
+    "prompt_how": "Paste this into a Claude chat. Change the four parts in square brackets. Claude searches the web by itself.",
+    "prompt_note": "The email is a draft. Read it, change it to sound like you, and send it yourself.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a $72,000 offer in Atlanta",
+    "results": [
+      {
+        "name": "7 salary sources opened, in 102 seconds",
+        "ok": true
+      },
+      {
+        "name": "Claude's fair range: $82,000 to $110,000, with $95,000 in the middle",
+        "ok": true
+      },
+      {
+        "name": "Our $72,000 offer: below the bottom of the range, and $23,000 under the middle",
+        "ok": true
+      },
+      {
+        "name": "A counter-offer email asking for $90,000",
+        "ok": true
+      },
+      {
+        "name": "Five of the seven sources (one blocked us), sending the email, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked as a made-up **marketing manager in Atlanta** with 5 years of experience and an offer of **$72,000**, with no bonus. In **102 seconds** Claude opened **seven sources**. They disagreed a lot, from about $81,000 on one salary site to about $121,000 on another. Claude left out the official government figure because what it could read was older and covers every level up to top executives. Its fair range for 5 years of experience was **$82,000 to $110,000, with $95,000 in the middle**. The offer was \"below the bottom of this range\", and the gap was **$23,000 below the middle of the range**, \"or about 32%.\" It said to ask for **$90,000** and wrote a short, polite email that backs the number with the data and says we would accept at that figure. Its fallback was a sign-on bonus or a pay review after six months. We opened two of the sources ourselves, Indeed (average base $88,820) and Built In (average base $88,130), and both matched. A third site blocked us with a human check, so the highest figure in the email was not checked by us. **To be clear:** the $95,000 middle is Claude's own judgment from sources that disagree. Call it Claude's fair range, not the market rate. We sent nothing.",
+    "tip": "**The tip:** open the sources the email quotes before you send it, so you can stand behind every number.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I just got a job offer and I need to know if it's fair. Role: [job title]. City: [city, state]. Experience: [years] years. Offer: [base salary, bonus, benefits]. Search the web right now for what this role really pays in this city, using at least four sources you can actually open (for example the US Bureau of Labor Statistics, salary sites like Glassdoor, Indeed, Salary.com or Payscale, and live job postings that show a pay range). Start with a table: each source, the number it shows, what it measures (median, range or posted pay) and its date. Then give me: the fair range for my experience (low, middle, high), where my offer sits, and the gap in dollars between my offer and the middle of the range. Say plainly which sources you could not open. Finish with a short, polite counter-offer email I can send to the hiring manager that asks for one specific number, backs it with the data, and keeps the offer safe.",
+  "followups": [
+    {
+      "label": "Only numbers I can check",
+      "prompt": "Rewrite the email using only the sources I can open myself: [the sources you checked]. Keep the same ask if those numbers still support it.",
+      "note": "One of the sources in our email was blocked when we tried to open it. Not tried by us yet."
+    },
+    {
+      "label": "If they say no",
+      "prompt": "They said they can't move on base pay. Write a short reply that asks for [a sign-on bonus or a pay review after six months] instead.",
+      "note": "Claude suggested both fallbacks in our run. Not tried by us yet."
+    },
+    {
+      "label": "Practice the call",
+      "prompt": "Play the hiring manager on a call about my counter-offer. Push back the way a real one would, one line at a time, and wait for my answers.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Job title, city and state, years of experience, and the full offer."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours opened seven sources in under 2 minutes."
+    },
+    {
+      "title": "Read the sources table",
+      "detail": "See how much the sources disagree before you trust the middle."
+    },
+    {
+      "title": "Open the sources yourself",
+      "detail": "Check the numbers the email quotes."
+    },
+    {
+      "title": "Edit the email and send it yourself",
+      "detail": "Make it sound like you. Nothing is sent for you."
+    }
+  ],
+  "safety": [
+    "**It is Claude's fair range, not the market rate.** Salary sites disagree, and the middle is its best estimate.",
+    "**Negotiating is your call.** An employer can say no. This is information to help you decide, not career or legal advice.",
+    "**Check the numbers before you quote them.** We could open only two of the seven sources ourselves."
+  ],
+  "email": {
+    "tested": "We gave Claude a $72,000 offer for a marketing manager in Atlanta. It opened seven sources, said the offer was $23,000 under the middle of its fair range, and wrote the email asking for $90,000. The prompt is on your guide page: plan.signalservice.ai/offer",
+    "safety": "Salary sites disagree, so the range is Claude's best estimate.",
+    "question": "what job is your offer for?"
+  },
+  "dm": {
+    "keyword": "OFFER",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: give Claude the job, the city and your offer, and it checks what the job really pays and drafts your counter-offer email.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/offer?utm_source=instagram&utm_medium=autodm&utm_campaign=offer"
+  },
+  "hub": {
+    "date": "2026-12-22 14:30",
+    "title": "Check your job offer against what the job really pays",
+    "line": "One free prompt checks your job offer against salary sources and drafts a counter-offer email.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/566ff566ab4e7611fdaf2280311cc716e91579d2/reels/2026-12-22/offer-cover.jpg",
+    "tags": "job offer salary negotiation counter offer pay raise lowball marketing manager glassdoor indeed career claude negotiate"
+  }
+}
