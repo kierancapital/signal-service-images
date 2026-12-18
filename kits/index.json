@@ -40,6 +40,14 @@
     "tags": "job fit score resume apply job search postings accountant requirements skills career cover letter claude hiring"
   },
   {
+    "slug": "grad",
+    "date": "2026-12-20 19:30",
+    "title": "Find a Master's degree that pays you",
+    "line": "One free prompt: Claude finds Master's programs that cover tuition and pay a monthly stipend.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/10c193f88f0c1a9c980a46875e4b99b65729ea68/reels/2026-12-20/grad-cover.jpg",
+    "tags": "masters master's degree scholarship fully funded stipend study abroad erasmus mundus kaust graduate school europe tuition free claude"
+  },
+  {
     "slug": "intern",
     "date": "2026-12-20 14:30",
     "title": "Find internships posted this week",
