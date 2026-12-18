@@ -1,0 +1,114 @@
+{
+  "slug": "deploy",
+  "keyword": "DEPLOY",
+  "name": "Forward deployed engineer plan guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: forward deployed engineer is an AI job that LinkedIn's own report says grew 42 times since 2023. The prompt has Claude explain the job, find live postings with pay, and build you an 8 week training plan from free official courses.",
+  "page": {
+    "title": "Plan free training for the AI job that grew 42 times",
+    "mark": "The 8 week plan",
+    "sub": "One free prompt from the reel. A forward deployed engineer works inside a customer's company and gets AI actually running in their systems. Put your background in the brackets and Claude explains the job, finds live US postings that show the pay, looks for a published source on how fast the role is growing, and builds an 8 week plan from free courses by the AI labs and cloud companies, matched to what you already know. The free courses are where you start. These jobs ask for experienced engineers.",
+    "prompt_how": "Paste this into a Claude chat. Change the background in square brackets near the end to your own. Claude searches the web by itself.",
+    "prompt_note": "The background in the brackets is the made-up one we tested with. Replace all of it with yours.",
+    "tested_label": "what we checked",
+    "tested_title": "We opened the sources ourselves",
+    "results": [
+      {
+        "name": "LinkedIn's own report, opened by us: 42 times growth since 2023",
+        "ok": true
+      },
+      {
+        "name": "Middle advertised pay: $195,000 (a recruiting firm's count of 924 postings)",
+        "ok": true
+      },
+      {
+        "name": "Two live postings opened by us: OpenAI at $185K to $300K, Palantir at $135,000 to $200,000",
+        "ok": true
+      },
+      {
+        "name": "Claude's 8 week plan from free courses: 41.25 hours",
+        "ok": true
+      },
+      {
+        "name": "Six of its eight postings (a third one we opened had closed), most course pages, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "**The facts.** We opened LinkedIn's Labor Market Report from January 2026. Its chart of AI jobs created since 2023 says \"Forward-Deployed Engineer: 42x growth\". The same chart shows the honest other side: only about **9,000** of these jobs were created worldwide, against 177,000 AI engineer jobs. So it is fast growth from a small start. The **$195,000** is the middle advertised salary in a recruiting firm's count of 924 postings, and the middle half of them between $160,000 and $215,000. It is a firm's blog, not a government figure. **The prompt.** We asked as a made-up technical support engineer with 3 years at a software company, basic Python and SQL, and no machine learning. About **4 minutes** and 29 pages later Claude explained the job, listed **8 postings with pay** and built the plan. We opened two of the postings ourselves and both were live: **OpenAI** at $185K to $300K plus equity, and **Palantir** in Chicago at $135,000 to $200,000 a year. A third we tried had **closed**, and Claude had warned that most of its pages were saved copies. **The plan:** 8 weeks and **41.25 hours** of free courses from Amazon Web Services, Google, Anthropic's Claude Academy and OpenAI Academy, ending in a small project of your own. Claude Academy's home page says its courses are free, and we opened that. **Not checked:** the other course pages and six of the postings. **Be honest with yourself:** the postings ask for years of engineering experience, so 41 hours of courses won't get a beginner one of these jobs. The plan is a start.",
+    "tip": "**The tip:** do the project in the last week. The postings ask for things you have built, and courses alone don't show that.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I want to become a forward deployed engineer. Search the web now and do four things. 1) Explain the job in three plain sentences. 2) Find 8 live forward deployed engineer job postings in the US (or remote in the US) that show the pay on the page. For each: company, title, location, the pay range exactly as the page shows it, and the link. Only use postings you opened today. Then give the median of the pay midpoints. 3) Is it really one of the fastest-growing AI jobs? Find the published source (a job-site report or data study), quote the exact line with its number, the date, and the link. If you can't find one, say so. 4) Build me an 8-week training plan using only FREE official courses (from the AI labs and cloud companies themselves), with the link, the hours, and whether the page says it's free, matched to my background: [3 years as a technical support engineer at a SaaS company in Dallas, basic Python and SQL, good with customers, no machine learning experience]. End with the numbers: postings found, the median pay, the highest pay, and the total course hours.",
+  "followups": [
+    {
+      "label": "Check the postings",
+      "prompt": "Open each posting again right now and tell me which are still open. For the open ones, quote the experience they ask for, word for word.",
+      "note": "One of ours had closed when we opened it. Not tried by us yet."
+    },
+    {
+      "label": "Closer to my level",
+      "prompt": "Which roles one step below forward deployed engineer could I get with my background today? Find 5 live postings that show the pay, and say what each asks for.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "My final project",
+      "prompt": "Design the week 8 project around my current job: [your job]. Tell me what to build, what to show, and how to write it up on my resume once it is done.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in your background",
+      "detail": "Years, your current job, what you already know, and what you have never done."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours took about 4 minutes and read 29 pages."
+    },
+    {
+      "title": "Open the postings",
+      "detail": "Check they are still open, and read the experience they ask for."
+    },
+    {
+      "title": "Check each course is free",
+      "detail": "Open the course page before you start. Some need a free sign-in."
+    },
+    {
+      "title": "Do one course a week",
+      "detail": "And build the project at the end, so you have something to show."
+    }
+  ],
+  "safety": [
+    "**The courses don't get you the job.** These postings ask for experienced engineers. The free training is where you start, not where you finish.",
+    "**The pay is advertised pay.** $195,000 is the middle of one firm's count of postings. It isn't a promise of what you would earn.",
+    "**Open every posting and course page.** One posting we tried had closed, and we opened only one of the course sites ourselves."
+  ],
+  "email": {
+    "tested": "LinkedIn's own report says the forward deployed engineer role grew 42 times since 2023, and the middle advertised pay is $195,000. Claude built an 8 week plan from free courses, about 41 hours. The prompt is on your guide page: plan.signalservice.ai/deploy",
+    "safety": "These jobs want experienced engineers, so the free courses are where you start, not where you finish.",
+    "question": "what's your background today?"
+  },
+  "dm": {
+    "keyword": "DEPLOY",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: Claude explains the forward deployed engineer job, finds live postings with pay, and builds you an 8 week plan from free courses.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/deploy?utm_source=instagram&utm_medium=autodm&utm_campaign=deploy"
+  },
+  "hub": {
+    "date": "2026-12-26 14:30",
+    "title": "Plan free training for the AI job that grew 42 times",
+    "line": "One free prompt plans 8 weeks of free official AI courses toward a forward deployed engineer job.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/1b3ea8a09426721deb2de34892486055b4fb4bd1/reels/2026-12-26/deploy-cover.jpg",
+    "tags": "forward deployed engineer fde ai job ai career training free courses openai palantir anthropic google aws salary engineer claude"
+  }
+}
