@@ -24,6 +24,14 @@
     "tags": "wifi wi-fi router home network devices who is on my wifi internet phone laptop claude code security"
   },
   {
+    "slug": "connect",
+    "date": "2026-12-27 19:30",
+    "title": "Connect Claude's free plan to the apps you already use",
+    "line": "How to add a connector on Claude's free plan, and five we picked from the directory (not run by us).",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/282830ec988b4e5d1ff4fa82712c017eab1fff63/reels/2026-12-27/connect-cover.jpg",
+    "tags": "claude connectors plugins free plan apps google sheets slack canva figma integrations connect tools mcp directory"
+  },
+  {
     "slug": "hidden",
     "date": "2026-12-27 14:30",
     "title": "Find jobs straight from company hiring pages",
