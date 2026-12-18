@@ -1,0 +1,114 @@
+{
+  "slug": "team",
+  "keyword": "TEAM",
+  "name": "Marketing team prompt guide",
+  "checked": "16 Dec 2026",
+  "description": "The marketing prompt from the reel: tell Claude about your business and it works as five people in one chat, a strategist, a copywriter, a designer, an ads buyer and an analyst, and hands back a finished week of marketing built around one offer.",
+  "page": {
+    "title": "Make Claude your whole marketing team for a week",
+    "mark": "The five person team",
+    "sub": "One free prompt from the reel. Describe your business in the brackets and Claude plays five roles, one after another, each building on the last. The strategist picks the customer, the offer and the goal. The copywriter writes 5 posts, 3 emails and a flyer. The designer writes a brief for every picture. The ads buyer writes 3 ads and splits the budget. The analyst tells you which numbers to watch. The designer writes briefs, not pictures, and nothing goes out until you post it.",
+    "prompt_how": "Paste this into a Claude chat. Change the part in square brackets.",
+    "prompt_note": "The more exact you are about prices and open slots, the more exact the goal and the budget come out.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a mobile dog groomer in Phoenix",
+    "results": [
+      {
+        "name": "27 finished pieces from one message, in about 2 minutes",
+        "ok": true
+      },
+      {
+        "name": "5 posts, 3 emails, 3 ads, a flyer and 12 design briefs",
+        "ok": true
+      },
+      {
+        "name": "A week of ads planned on $210, with the sums shown",
+        "ok": true
+      },
+      {
+        "name": "A clear line for a win: 15 of 18 slots filled at $35 or less a booking",
+        "ok": true
+      },
+      {
+        "name": "Posting anything, running an ad, real bookings, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We described a made-up **mobile dog groomer in a van in Phoenix**: a full groom at $95, 6 dogs a day, 3 open slots a day to fill. About **2 minutes** later Claude handed back **27 pieces**. The strategist chose one customer (busy households with family coming for the holidays) and one offer, a holiday groom at $95 with a free bandana and a free nail trim for a second dog. The goal was in numbers: fill **15 of 18** open slots, worth $1,425, on $210 of ads. The copywriter wrote **5 Instagram posts, 3 emails and a flyer**, plus a reply script for messages. The designer wrote **12 briefs** with brand colors and a font. The ads buyer wrote **3 ads** at $15, $10 and $5 a day, which is **$210 for the week**. The analyst gave 3 numbers to track, what counts as a win (15 of 18 at $35 or less a booking) and what to change if an ad does badly. **Read this part:** the 12 design pieces are written briefs. Claude made no pictures. It also wrote a customer quote for one post and warned us itself: \"a made-up testimonial can't be posted as real\". It assumed the dates and had no booking link, so its posts point to messages. **Not checked:** nothing was posted and no ad was run. The bookings are a target, not a result, and running the ads would cost the $210.",
+    "tip": "**The tip:** give it your real booking link and real customer quotes afterward, and ask it to swap them in.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Be my whole marketing team for one week. My business: [what you sell, where, your prices, and how many open slots or orders you need to fill]. Work as five people, one after the other, each building on the last one's work, and label each section with the role: 1) Strategist: the one customer to go after, the one offer, and the goal in numbers for the week. 2) Copywriter: 5 finished Instagram posts with captions, 3 finished emails to past customers, and one flyer text, all ready to paste. 3) Designer: a brief for every visual (what's in the photo, the words on it, colors). 4) Ads buyer: 3 finished Facebook and Instagram ads (headline, text, audience, daily budget in dollars) and the total spend for the week. 5) Analyst: the 3 numbers to track, what counts as a win, and what to change if an ad does badly. End with a count of every finished piece you handed me and the total ad budget. Everything finished, nothing left as a template.",
+  "followups": [
+    {
+      "label": "Put in my real details",
+      "prompt": "Here are my real booking link, phone number and two real customer quotes: [paste them]. Put them into the posts, emails and ads, and take out any quote you made up.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "A smaller budget",
+      "prompt": "Redo the ads buyer and analyst sections for a total ad budget of [amount] for the week. Keep the offer and the posts the same.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Next week",
+      "prompt": "Here is what happened this week: [bookings, messages, ad spend]. Be the analyst first, then plan next week from those numbers.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Describe your business",
+      "detail": "What you sell, where, your prices, and how many slots or orders you need to fill."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours came back in about 2 minutes."
+    },
+    {
+      "title": "Read the strategist first",
+      "detail": "One customer, one offer and a goal in numbers. Change it if it is wrong."
+    },
+    {
+      "title": "Replace anything made up",
+      "detail": "Swap in your real dates, link and customer quotes."
+    },
+    {
+      "title": "Post and track it yourself",
+      "detail": "Use the three numbers the analyst gives you."
+    }
+  ],
+  "safety": [
+    "**Never post a made-up review.** Claude wrote a sample customer quote in ours and warned us about it. Only use real quotes from real customers.",
+    "**The designer writes briefs, not pictures.** You still need to take the photos or make the graphics.",
+    "**Ads cost money, and the goal is a target.** Nothing is posted or spent until you do it, and nobody can promise the bookings."
+  ],
+  "email": {
+    "tested": "We asked Claude to be a whole marketing team for a mobile dog groomer. Two minutes later it handed back 27 pieces: 5 posts, 3 emails, 3 ads, a flyer and 12 design briefs, on a $210 ad budget. The prompt is on your guide page: plan.signalservice.ai/team",
+    "safety": "The designer writes briefs, not pictures, and nothing goes out until you post it.",
+    "question": "what business are you marketing?"
+  },
+  "dm": {
+    "keyword": "TEAM",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free marketing prompt: tell Claude about your business and it works as five people, from the strategy to the ads.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/team?utm_source=instagram&utm_medium=autodm&utm_campaign=team"
+  },
+  "hub": {
+    "date": "2026-12-31 14:30",
+    "title": "Make Claude your whole marketing team for a week",
+    "line": "One free prompt makes Claude a five person marketing team and hands back a finished week.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/bc45be315e67f29293d7172833c1e64e13af2b9c/reels/2026-12-31/team-cover.jpg",
+    "tags": "marketing small business instagram posts emails facebook ads campaign strategy copywriter local business claude social media"
+  }
+}
