@@ -1,0 +1,114 @@
+{
+  "slug": "map",
+  "keyword": "MAP",
+  "name": "Book mind map code guide",
+  "checked": "16 Dec 2026",
+  "description": "The code from the reel: paste one prompt into ChatGPT and it learns /mindmap. Type the code and the name of a famous book, and it draws the whole book as a mind map with the big ideas, the takeaways and one action to try.",
+  "page": {
+    "title": "Turn any famous book into a mind map with one code",
+    "mark": "The /mindmap code",
+    "sub": "One free prompt for ChatGPT from the reel. Paste it once and ChatGPT learns a code for that chat. Then type /mindmap and a book title, and it draws the book as a real diagram: the title in the center, 5 to 7 main branches for the big ideas, and short takeaways and actions under each, plus one line with the single most useful idea. It works from what ChatGPT already knows about the book, so stick to well-known books.",
+    "prompt_how": "Paste this into a ChatGPT chat. There is nothing to fill in. When it replies \"Ready\", type /mindmap and a book title.",
+    "prompt_note": "The code comes from this prompt. It is not built into ChatGPT, and it lasts for the chat you paste it into.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on Atomic Habits",
+    "results": [
+      {
+        "name": "The whole book drawn in under 10 seconds",
+        "ok": true
+      },
+      {
+        "name": "6 big ideas and 24 takeaways, each branch in its own color",
+        "ok": true
+      },
+      {
+        "name": "A real diagram, not a list",
+        "ok": true
+      },
+      {
+        "name": "An example and an action for each of the four laws",
+        "ok": true
+      },
+      {
+        "name": "A less famous book, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We pasted the prompt into a temporary ChatGPT chat on the **free plan**, got \"Ready\", and typed /mindmap Atomic Habits by James Clear. In **under 10 seconds** ChatGPT drew a colored diagram: the title in the center, **6 branches** and **24 takeaways**, four under each branch. The branches were Identity First, Four Laws, Small Improvements, Habit Environment, Habit Tracking and Breaking Bad Habits, and they match the book's real ideas. Under the map it added a card with an example and an action for each of the four laws, such as starting with two push-ups, and one line with the book's big idea. **The catch:** it drew the map as one very wide strip, so the labels are small on a phone until you zoom in. It is a picture in the chat, not a file. **Not checked:** a less famous book. The map comes from what ChatGPT remembers about the book, not from reading it, so it may be thin or wrong for books it knows less well.",
+    "tip": "**The tip:** on a phone, tap the map and zoom in. Ours came out as one wide strip.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "From now on in this chat, when I type /mindmap followed by a book title, turn that book into a visual mind map. Put the book title in the center, 5 to 7 main branches for its big ideas, and 2 to 4 short sub-branches under each with the key takeaways, examples and one action I can take. Draw it as a real diagram I can see, not just a list (use a visual or a Mermaid mindmap), then give one line: the single most useful idea in the book. Keep every label under 6 words. Reply \"Ready\" if you understand.",
+  "followups": [
+    {
+      "label": "Map a book",
+      "prompt": "/mindmap [book title] by [author]",
+      "note": "This is what we typed, with Atomic Habits by James Clear."
+    },
+    {
+      "label": "Make it fit a phone",
+      "prompt": "Draw the same map again as a tall picture that fits a phone screen, with the branches stacked top to bottom.",
+      "note": "Ours came out too wide to read without zooming. Not tried by us yet."
+    },
+    {
+      "label": "Go deeper on one branch",
+      "prompt": "Take the branch [branch name] and draw it as its own mind map, with more detail and one action for each point.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Open ChatGPT",
+      "detail": "The free plan worked for us."
+    },
+    {
+      "title": "Paste the prompt once",
+      "detail": "It replies \"Ready\"."
+    },
+    {
+      "title": "Type the code and a book",
+      "detail": "/mindmap, then the title and the author."
+    },
+    {
+      "title": "Zoom in",
+      "detail": "The map can come out wide, so enlarge it to read the labels."
+    },
+    {
+      "title": "Paste the prompt again next time",
+      "detail": "The code only lasts for that one chat."
+    }
+  ],
+  "safety": [
+    "**Stick to well-known books.** It works from what ChatGPT already knows, and we only tested one famous book.",
+    "**It is a summary.** A map of a book is a quick overview. Check anything important against the book itself.",
+    "**The code lasts for one chat.** Paste the prompt again in a new chat."
+  ],
+  "email": {
+    "tested": "We typed /mindmap and Atomic Habits into ChatGPT. In under 10 seconds it drew the whole book: 6 big ideas and 24 takeaways, each branch in its own color. The code is on your guide page: plan.signalservice.ai/map",
+    "safety": "It works from what ChatGPT already knows, so stick to well-known books.",
+    "question": "which book are you mapping first?"
+  },
+  "dm": {
+    "keyword": "MAP",
+    "replies": [
+      "Sent! Check your DMs for the code.",
+      "Done, the code is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free code: paste one prompt into ChatGPT, then type /mindmap and any famous book, and it draws the whole book on one page.\nTap below.",
+    "button": "Get the code",
+    "link": "https://plan.signalservice.ai/map?utm_source=instagram&utm_medium=autodm&utm_campaign=map"
+  },
+  "hub": {
+    "date": "2026-12-25 19:30",
+    "title": "Turn any famous book into a mind map with one code",
+    "line": "One free ChatGPT prompt adds a /mindmap code that draws any famous book as a mind map.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/71e713de04d268e2a10cf333218e182ac21b0b15/reels/2026-12-25/map-cover.jpg",
+    "tags": "mind map mindmap book summary chatgpt atomic habits reading study notes learn visual code books"
+  }
+}
