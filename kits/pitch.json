@@ -1,0 +1,114 @@
+{
+  "slug": "pitch",
+  "keyword": "PITCH",
+  "name": "Investor pitch test guide",
+  "checked": "16 Dec 2026",
+  "description": "The pitch prompt from the reel: give Claude your one-line pitch and it plays a room of 100 simulated investors who each take a meeting or pass, lists their top objections, rewrites the pitch and plays it to the same room again.",
+  "page": {
+    "title": "Pitch your startup to 100 simulated investors",
+    "mark": "The investor room",
+    "sub": "One free prompt from the reel. Put your startup, your stage, your ask and your one-line pitch in the brackets. Claude fills a room with 100 angels, seed funds and former operators who each decide in 30 seconds: take a meeting or pass. You get the count, the top three objections in their own words, the question they ask most and a rewritten pitch, which it then plays to the same 100. The investors are simulated.",
+    "prompt_how": "Paste this into a Claude chat. Change the four parts in square brackets.",
+    "prompt_note": "Be honest about your stage. The room reacts to what you tell it.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on \"Uber for car repair\"",
+    "results": [
+      {
+        "name": "A room of 100: 45 angels, 35 seed funds and 20 former operators",
+        "ok": true
+      },
+      {
+        "name": "First pitch: 14 of 100 took a meeting",
+        "ok": true
+      },
+      {
+        "name": "58 raised the same objection: \"Uber for X\" is a 2014 pitch",
+        "ok": true
+      },
+      {
+        "name": "After one rewritten sentence: 30 of 100",
+        "ok": true
+      },
+      {
+        "name": "Real investors, a second run, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We pitched a made-up app that sends a vetted mechanic to your driveway, before any revenue, with 2 founders and 400 people on a waitlist, asking for $500,000. The pitch was one line: it is Uber for car repair. Claude answered in **26 seconds**. **14 of 100 took a meeting** (8 angels, 2 seed funds, 4 operators). **58** raised the same objection, that \"'Uber for X' is a 2014 pitch\" and others have done this for years. **41** said that after the first job the customer just texts the mechanic directly. **37** said \"400 waitlist signups isn't demand. Has anyone paid you?\" The question asked most, by 29: \"What do you actually make on one job after paying the mechanic?\" Claude rewrote the pitch to say what the app does, where, and at what price, and played it to the same room: **30 of 100 took a meeting**. 18 changed to yes and 2 changed to no. **Read this part:** the rewrite included a fixed price and an 85% split for mechanics that Claude made up, and it said so: \"Only use it if the fixed pricing and the 85% split are real. I made those up\". It also said: \"A better sentence won't fix having no revenue.\" **To be clear:** the investors are simulated. Claude said they are judgment calls based on how investors typically behave, not survey data. We ran it once.",
+    "tip": "**The tip:** read the most asked question first. It is the one to have an answer for before a real meeting.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my investor room. My startup: [what it does, in one line, and where]. Stage: [revenue or pre-revenue, team size, any traction]. Asking: [amount]. My one-line pitch: [your pitch]. Simulate 100 realistic investors (a real mix of angels, seed funds and former operators; tell me how many of each). Each one hears my pitch and decides in 30 seconds: take a meeting or pass. Then give me: 1) how many take a meeting, by type, 2) the top 3 objections with how many raised each, in their own words, 3) the question they asked most and how many asked it, 4) a rewritten one-line pitch that answers the top objection. Then re-test: play the rewritten pitch to the same 100 investors and tell me how many take a meeting now and who changed their mind. Use real numbers and keep it short.",
+  "followups": [
+    {
+      "label": "Only true claims",
+      "prompt": "Rewrite the pitch again using only these facts, which are all true: [your real numbers and terms]. Then play it to the same 100 investors and count.",
+      "note": "Our rewrite included terms Claude made up, so this is the fix. Not tried by us yet."
+    },
+    {
+      "label": "Answer the top question",
+      "prompt": "Help me answer the question they asked most. Here are my real numbers: [your numbers]. Write a 30 second answer, then tell me how the room reacts.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "The second objection",
+      "prompt": "Now rewrite the pitch to answer the second objection too, in one or two sentences, using only what I have told you. Play it to the same room again.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "What you do and where, your stage, how much you are asking for, and your one-line pitch."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours answered in 26 seconds, with the re-test included."
+    },
+    {
+      "title": "Read the objections",
+      "detail": "The top three, in their own words, with how many raised each."
+    },
+    {
+      "title": "Check the rewrite",
+      "detail": "Take out anything Claude made up. Only pitch what is true."
+    },
+    {
+      "title": "Fix what is behind the objection",
+      "detail": "A better sentence helps. Real customers help more."
+    }
+  ],
+  "safety": [
+    "**The investors are simulated.** Claude plays them. A real room may react differently.",
+    "**Check the rewrite for made-up facts.** Ours included a price and a split that Claude invented, and it told us so. Never pitch a number that isn't real.",
+    "**This doesn't raise money.** It is practice for the objections. It is not advice on your raise and it promises nothing."
+  ],
+  "email": {
+    "tested": "We pitched \"Uber for car repair\" to 100 simulated investors. 14 took a meeting, and 58 said \"Uber for X\" is a 2014 pitch. After Claude rewrote one sentence, 30 said yes. The prompt is on your guide page: plan.signalservice.ai/pitch",
+    "safety": "The investors are simulated, and a better sentence won't fix having no revenue.",
+    "question": "what's your one-line pitch?"
+  },
+  "dm": {
+    "keyword": "PITCH",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free pitch prompt: give Claude your one-line pitch and it plays it to a room of 100 simulated investors, then rewrites it.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/pitch?utm_source=instagram&utm_medium=autodm&utm_campaign=pitch"
+  },
+  "hub": {
+    "date": "2026-12-29 14:30",
+    "title": "Pitch your startup to 100 simulated investors",
+    "line": "One free prompt pitches your startup to 100 simulated investors and lists every objection.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ddfeed16fce8f15ca742f318d664c224ff754b3f/reels/2026-12-29/pitch-cover.jpg",
+    "tags": "startup pitch investors fundraising angel seed founder business idea objections practice claude venture capital"
+  }
+}
