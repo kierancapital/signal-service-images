@@ -1,0 +1,114 @@
+{
+  "slug": "router",
+  "keyword": "ROUTER",
+  "name": "Wi-Fi device count guide",
+  "checked": "16 Dec 2026",
+  "description": "The Wi-Fi prompt from the reel: paste it into Claude Code and it asks your own computer which devices it can see on your home network, counts them, marks the router, and flags the phones and laptops that hide their maker. It needs a paid Claude plan.",
+  "page": {
+    "title": "See every device on your own Wi-Fi",
+    "mark": "The device count",
+    "sub": "One free prompt from the reel, for Claude Code. It runs two read-only commands that are already built into your Mac or Windows PC, counts every device your computer can see on your home network, marks which one is the router, and labels each device as known or unknown against the list of things you own. Nothing is installed and no setting is changed. Claude Code needs a paid Claude plan (Pro or above). Use it only on your own network.",
+    "prompt_how": "Open Claude Code (the Code tab in the Claude desktop app, or the claude command in a terminal) and paste this. List your own devices in the square brackets first.",
+    "prompt_note": "The normal Claude chat can't do this, because it can't run commands on your computer.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran the commands ourselves, at home",
+    "results": [
+      {
+        "name": "12 other devices found on a home network, in under a second",
+        "ok": true
+      },
+      {
+        "name": "1 of them was the router",
+        "ok": true
+      },
+      {
+        "name": "7 of the 12 were hiding their maker behind a private address",
+        "ok": true
+      },
+      {
+        "name": "The rule: a second character of 2, 6, A or E means a private address",
+        "ok": true
+      },
+      {
+        "name": "The prompt pasted into a fresh Claude Code session, maker names, Windows, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We ran the exact read-only commands the prompt asks for (ipconfig getifaddr and arp -a) with Claude on a Mac at home. They finished in **under 1 second**. After taking out the lines that aren't devices, there were **12 other devices** on the network, and **one was the router**. **7 of the 12 were hiding who made them.** That is normal. iPhones, iPads, Macs, Android phones and Windows PCs use a private, made-up hardware address by default, and you can spot one from a single character: if the second character of the address is 2, 6, A or E, the device made it up. So those 7 are almost certainly phones, tablets and laptops. **What it can't do:** it can't name every device. More than half of ours came back as \"a phone or laptop, maker hidden\", and for the rest Claude couldn't name the maker from memory with confidence, so we list none. It only sees devices your computer has talked to recently, so a sleeping device can be missing. It can't see device names, and it can't tell you who a device belongs to. **Not checked:** we didn't paste this prompt into a fresh Claude Code session (the commands it asks for are the ones we ran), we didn't look up makers on the web, and we didn't try Windows.",
+    "tip": "**The tip:** turn your phone's Wi-Fi off, run it again, and see which line disappears. That one is your phone.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Find every device on my home Wi-Fi right now. Only run read-only commands: on a Mac use \"ipconfig getifaddr en0\" (or en1) and \"arp -a\"; on Windows use \"ipconfig\" and \"arp -a\". Do not install anything and do not change any setting. Then give me: 1) the total number of devices, not counting broadcast or multicast lines; 2) a table with one row per device: its IP, which one is the router, and the likely maker from the first three bytes of its address (look each prefix up if you are not sure, and say so if you still can't tell); 3) mark any address whose second character is 2, 6, A or E as \"private address: probably a phone, tablet or laptop\". My own devices are: [list them, e.g. 2 iPhones, 1 MacBook, 1 smart TV, 1 Echo]. Label each row KNOWN or UNKNOWN by matching it to my list, and finish with the one thing I should do about any UNKNOWN device (for example: check the router's device page, then change the Wi-Fi password).",
+  "followups": [
+    {
+      "label": "Find my phone in the list",
+      "prompt": "I just turned Wi-Fi off on [one of my devices]. Run the same read-only commands again and tell me which device disappeared from the list.",
+      "note": "This is the check from the reel. Not tried by us yet."
+    },
+    {
+      "label": "Look up the makers",
+      "prompt": "For each device that is not using a private address, search the web for the maker of the first three bytes and tell me how sure you are. Say plainly if you still can't tell.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "A summary with no addresses",
+      "prompt": "Give me the same result as a short summary with no addresses in it: how many devices, how many are probably phones, tablets or laptops, which one is the router, and how many are still unknown.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Have a paid Claude plan",
+      "detail": "Claude Code comes with Pro or above."
+    },
+    {
+      "title": "List your own devices",
+      "detail": "Phones, laptops, TVs, speakers, anything that uses your Wi-Fi."
+    },
+    {
+      "title": "Paste it into Claude Code",
+      "detail": "On your own computer, on your own home Wi-Fi."
+    },
+    {
+      "title": "Read the count",
+      "detail": "How many devices, which is the router, and which rows are unknown."
+    },
+    {
+      "title": "Match the unknown ones",
+      "detail": "Turn a device's Wi-Fi off and run it again to see which row it was."
+    }
+  ],
+  "safety": [
+    "**Your own network only.** Run this on Wi-Fi you own or manage. It is not for anyone else's network.",
+    "**Keep the list to yourself.** The table shows addresses from your own network. Don't post it or share it.",
+    "**An unknown device is usually yours.** Phones and laptops hide their maker on purpose. If one stays unknown after you check, look at your router's own device page, then change your Wi-Fi password."
+  ],
+  "email": {
+    "tested": "We ran the commands at home and in under a second found 12 devices on the Wi-Fi. One was the router, and 7 were hiding who made them, which is normal for phones and laptops. The prompt is on your guide page: plan.signalservice.ai/router",
+    "safety": "It needs Claude Code on a paid plan, it only sees devices that are awake, and it can't tell you who a device belongs to.",
+    "question": "how many devices do you think are on your Wi-Fi?"
+  },
+  "dm": {
+    "keyword": "ROUTER",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free Wi-Fi prompt: paste it into Claude Code and it counts every device it can see on your own network. It needs a paid Claude plan.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/router?utm_source=instagram&utm_medium=autodm&utm_campaign=router"
+  },
+  "hub": {
+    "date": "2026-12-28 19:30",
+    "title": "See every device on your own Wi-Fi",
+    "line": "One free prompt for Claude Code counts every device it can see on your own Wi-Fi.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/fc72ea369b71fb719b4dd3a15212612d8bfc94a5/reels/2026-12-28/router-cover.jpg",
+    "tags": "wifi wi-fi router home network devices who is on my wifi internet phone laptop claude code security"
+  }
+}
