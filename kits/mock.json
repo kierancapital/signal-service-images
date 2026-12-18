@@ -1,0 +1,114 @@
+{
+  "slug": "mock",
+  "keyword": "MOCK",
+  "name": "Mock interview prompt guide",
+  "checked": "16 Dec 2026",
+  "description": "The interview prompt from the reel: paste a job ad and Claude becomes the hiring manager for that job, asks five questions built from the ad, scores each of your answers out of 10, rewrites them in your own voice and gives a verdict: hire or no hire.",
+  "page": {
+    "title": "Practice your interview with a tough hiring manager",
+    "mark": "The mock interview",
+    "sub": "One free prompt from the reel. Paste the full job ad where the brackets are. Claude plays the manager who is hiring for that job and picks the 5 questions that manager would really ask. You answer, and it scores each answer out of 10 against what the ad asks for, says in one line what cost you points, and writes a better version in your own voice without inventing experience. It ends with HIRE or NO HIRE, a total out of 50 and the one answer to fix first. The score is Claude's opinion, so use it to practice.",
+    "prompt_how": "Paste this into a Claude chat with the full job ad in the square brackets. It lists five questions. Answer all five in your next message.",
+    "prompt_note": "We tested it on a nursing job, which is why it asks for one clinical scenario. For another kind of job, change those words to a real situation from your job (we haven't run it with that change). For one question at a time, delete the sentence that starts \"To save time\" and add: Ask one question at a time and wait for my answer. We didn't run that version either.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, as a nurse going for a charge nurse job",
+    "results": [
+      {
+        "name": "5 questions built from the job ad, in under 30 seconds",
+        "ok": true
+      },
+      {
+        "name": "Every answer scored out of 10, with what cost the points",
+        "ok": true
+      },
+      {
+        "name": "The verdict: NO HIRE, 23 out of 50",
+        "ok": true
+      },
+      {
+        "name": "The one answer to fix first, rewritten in her own words",
+        "ok": true
+      },
+      {
+        "name": "One question at a time, a real job ad, the clinical points checked by a nurse, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We wrote a made-up job ad for a **night charge nurse** on a hospital medical-surgical unit, and played a nurse with about 4 years of experience who answers the way most people do: a bit vague, with a lot of \"we\". Claude came back with **5 questions in under 30 seconds**: giving out assignments when short staffed, a patient getting worse at 3 a.m., a conflict with a colleague, supporting a new graduate and an angry family member. It said up front that vague or made-up answers would lose points. We sent all five answers in one message, and the scorecard came back in under 60 seconds: **5, 3, 4, 6 and 5 out of 10**. The verdict was **NO HIRE, 23 out of 50**, because \"you came across as a good staff nurse rather than a charge nurse.\" The one answer to fix was the patient scenario, where one sentence about waiting to see if things got worse would, in Claude's words, probably lose the job. Each answer got a better version in the nurse's own voice. Where a fact was missing it left brackets to fill in, and it invented no experience. **Not checked:** the back and forth with one question at a time, and a real job ad (ours was invented). The scores are Claude's opinion, and a second run may score a little differently. **This is interview practice.** The clinical points in our run read as sensible, but no nurse checked them, and none of it is medical advice.",
+    "tip": "**The tip:** answer the way you really would, out loud first. The score only helps if the answers are yours.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Interview me like the hiring manager for this job. Read the job ad below and pick the 5 questions this manager would really ask (at least two behavioral, one clinical scenario). Score each of my answers out of 10 against what the ad asks for, say in one line what cost me points, and write the better version of my answer in my own voice (do not invent experience I didn't mention). At the end give a verdict, HIRE or NO HIRE, the total out of 50, and the one answer I must fix before the real interview. Be as tough as a real manager, not a cheerleader. To save time: list the 5 questions now, numbered, and I will answer all five in my next message. JOB AD: [paste the full job ad]",
+  "followups": [
+    {
+      "label": "Send your answers",
+      "prompt": "1. [your answer]\n2. [your answer]\n3. [your answer]\n4. [your answer]\n5. [your answer]",
+      "note": "We sent all five answers in one message, like this. The scorecard came back in under 60 seconds."
+    },
+    {
+      "label": "Try the weak one again",
+      "prompt": "Ask me the question I scored lowest on again, in different words. Score my new answer the same way.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "A second round",
+      "prompt": "Give me 5 new questions from the same job ad that you have not asked yet, and score my answers the same way.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Copy the full job ad",
+      "detail": "The whole thing, with the requirements. The questions come from it."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "With the ad in the brackets. Claude lists five questions."
+    },
+    {
+      "title": "Answer all five",
+      "detail": "In one message, the way you would really say it."
+    },
+    {
+      "title": "Read what cost you points",
+      "detail": "One line for each answer, and a better version in your own voice."
+    },
+    {
+      "title": "Fix the one it names",
+      "detail": "Fill any brackets with true details, then practice that answer out loud."
+    }
+  ],
+  "safety": [
+    "**The score is Claude's opinion.** A real hiring manager may see it differently. Use it to practice, not to panic.",
+    "**It is interview practice, not professional advice.** If a question is about medical, legal or safety decisions, check the right answer with your own training and your employer's rules.",
+    "**Only true experience.** The better versions leave brackets where a fact is missing. Fill them with real examples, and never claim something you didn't do."
+  ],
+  "email": {
+    "tested": "We played a nurse going for a charge nurse job. Claude asked five questions from the job ad, scored every answer, and said NO HIRE, 23 out of 50. Then it showed the one answer to fix. The prompt is on your guide page: plan.signalservice.ai/mock",
+    "safety": "The score is Claude's opinion, so use it to practice, not to panic.",
+    "question": "what job are you interviewing for?"
+  },
+  "dm": {
+    "keyword": "MOCK",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free interview prompt: paste a job ad into Claude and it interviews you like the hiring manager, then scores every answer.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/mock?utm_source=instagram&utm_medium=autodm&utm_campaign=mock"
+  },
+  "hub": {
+    "date": "2026-12-28 14:30",
+    "title": "Practice your interview with a tough hiring manager",
+    "line": "One free prompt: Claude interviews you from the real job ad, scores each answer and gives a verdict.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6321a8bed8effac51efd725fffb6099e39995a0d/reels/2026-12-28/mock-cover.jpg",
+    "tags": "interview mock interview job interview questions hiring manager practice answers nurse career job search claude prep"
+  }
+}
