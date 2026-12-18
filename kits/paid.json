@@ -1,0 +1,114 @@
+{
+  "slug": "paid",
+  "keyword": "PAID",
+  "name": "Claude Corps application guide",
+  "checked": "16 Dec 2026",
+  "description": "The application prompt from the reel: Claude Corps is a 12 month paid fellowship funded by Anthropic, with an $85,000 salary and no education requirement. The prompt has Claude check if you are eligible, find the real essay questions and draft your answers from your own background.",
+  "page": {
+    "title": "Apply for Claude Corps, the $85,000 paid year",
+    "mark": "The application helper",
+    "sub": "One free prompt from the reel. Claude Corps is a paid year working with AI inside a nonprofit, funded by Anthropic, the company behind Claude. Put your background in the brackets and Claude opens the official page, quotes the salary, who can apply and the deadline, tells you if you look eligible, finds the questions the application asks and drafts your answers using only your real details. It ends with your three weakest points and how to fix each one. The fellowship is for people who can already work in the US.",
+    "prompt_how": "Paste this into a Claude chat. Change the background in square brackets at the end. Claude searches the web by itself.",
+    "prompt_note": "Leave the [ADD] rule in. It makes Claude mark a gap for you to fill and stops it from inventing details.",
+    "tested_label": "what we checked",
+    "tested_title": "We opened the official page ourselves",
+    "results": [
+      {
+        "name": "The official page: $85,000 salary, 12 months, no education requirement",
+        "ok": true
+      },
+      {
+        "name": "The program's deadline for this round: February 28, 2027",
+        "ok": true
+      },
+      {
+        "name": "Claude found the 2 real essay questions on the form and drafted both answers",
+        "ok": true
+      },
+      {
+        "name": "Claude's facts checked by us against the pages: all correct",
+        "ok": true
+      },
+      {
+        "name": "Applying, the two free courses opened by us, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "**The facts, from Anthropic's own page.** Claude Corps is \"a fully funded, 12-month paid fellowship with an $85,000 salary that places early-career talent inside mission-driven nonprofits.\" It is open to \"anyone 18 or older who is at the start of their career and authorized to work in the US without employer sponsorship. There is no education requirement.\" The page says **the deadline for this round (Cohort 3) is February 28, 2027**, and that applications are reviewed as they arrive. That is the program's own deadline. The application says Cohort 3 starts in late August 2027. Before you apply you must finish **two free courses, AI Fluency and Claude 101**, and upload the certificates. You also need to have built something (an automation, a spreadsheet tracker or an AI project all count) and to have community, nonprofit or volunteer experience. The work is full time and in person at a nonprofit host, such as a food bank or the YMCA, and you must be willing to relocate within the US. The employer is a partner called CodePath, and the fellowship is fully funded by Anthropic. Benefits include medical, dental, vision and a 401(k). **Then the prompt.** We asked as a made-up 23 year old grocery shift lead in Columbus, Ohio, who volunteers at a food bank. In about **75 seconds** Claude gave the same facts, said \"You very likely are\" eligible, and listed three things to confirm. It found the **two real essay questions** on the live form, each 350 words or less: something you did for a community that nobody asked you to do, and a specific time you used AI to get something real done. It drafted both from our sample's facts, wrote [ADD] where it needed more, and invented nothing. Its three weakest points started with \"The no-show result has no scale or proof.\" Claude also saw an earlier January 31, 2027 date on an older copy of the posting and said to aim for that to be safe. **Not checked:** we didn't apply or submit anything, and we didn't open the two free courses.",
+    "tip": "**The tip:** start the two free courses first. You have to upload both certificates with your application.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I want to apply to Anthropic's Claude Corps fellowship. First, search and open the official page (anthropic.com/claude-corps/fellow) and tell me, quoting the page: the salary, how long it lasts, who can apply, and the deadline. Then tell me if I'm eligible based on my background below, and find the questions the application actually asks. Draft my answer to each one in my own plain voice, under 150 words each, using only real details from my background (never invent anything; write [ADD] where you need a detail from me). End with the 3 weakest points in my application and exactly how to fix each one. My background: [your age, city, education, current job, how you use AI tools day to day, one thing you did for a community and the result].",
+  "followups": [
+    {
+      "label": "Fill the gaps",
+      "prompt": "Here are the details for every [ADD]: [your details]. Rewrite both answers with them. Use only what I gave you and keep each one under the word limit on the form.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Fix my weakest point",
+      "prompt": "Take the first weak point you listed. Tell me exactly what to gather or write this week to fix it.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the form again",
+      "prompt": "Open the application form again and list everything it asks me to upload or confirm, quoting the form, so I miss nothing.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Read the official page",
+      "detail": "anthropic.com/claude-corps/fellow has the salary, who can apply and the deadline."
+    },
+    {
+      "title": "Start the two free courses",
+      "detail": "AI Fluency and Claude 101. The certificates go in with your application."
+    },
+    {
+      "title": "Fill in your background",
+      "detail": "Age, city, education, job, how you use AI, and one thing you did for a community."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "It checks if you look eligible and drafts both essay answers."
+    },
+    {
+      "title": "Fill every [ADD] yourself",
+      "detail": "Then rewrite the answers in your own words and apply on the official form."
+    }
+  ],
+  "safety": [
+    "**It is for people who can already work in the US.** You need US work authorization without employer sponsorship, and you must be willing to relocate within the US.",
+    "**Applying doesn't mean you get in.** It is a fellowship you apply for, and nobody can promise you a place. Anthropic funds it, the employer is its partner, CodePath, and the work is inside a nonprofit host.",
+    "**Only true details.** Fill each [ADD] with something real. Don't let any tool invent experience for you."
+  ],
+  "email": {
+    "tested": "Claude Corps is a 12 month paid fellowship funded by Anthropic: an $85,000 salary and no education requirement. We checked the official page, and Claude found the two real essay questions and drafted both answers. The prompt is on your guide page: plan.signalservice.ai/paid",
+    "safety": "It is for people who can already work in the US, and you finish two free courses first.",
+    "question": "what would you put in your application?"
+  },
+  "dm": {
+    "keyword": "PAID",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free application prompt: Claude checks if you look eligible for Claude Corps, finds the real essay questions and drafts your answers from your own background.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/paid?utm_source=instagram&utm_medium=autodm&utm_campaign=paid"
+  },
+  "hub": {
+    "date": "2026-12-19 19:30",
+    "title": "Apply for Claude Corps, the $85,000 paid year",
+    "line": "One free prompt drafts your application for Claude Corps, the $85,000 paid year funded by Anthropic.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6c57d422f8b09d1770469006266dff40861b05bd/reels/2026-12-19/paid-cover.jpg",
+    "tags": "claude corps anthropic fellowship paid year nonprofit no degree early career job application essay ai jobs codepath"
+  }
+}
