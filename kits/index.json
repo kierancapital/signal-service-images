@@ -16,6 +16,14 @@
     "tags": "marketing small business instagram posts emails facebook ads campaign strategy copywriter local business claude social media"
   },
   {
+    "slug": "pitch",
+    "date": "2026-12-29 14:30",
+    "title": "Pitch your startup to 100 simulated investors",
+    "line": "One free prompt pitches your startup to 100 simulated investors and lists every objection.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ddfeed16fce8f15ca742f318d664c224ff754b3f/reels/2026-12-29/pitch-cover.jpg",
+    "tags": "startup pitch investors fundraising angel seed founder business idea objections practice claude venture capital"
+  },
+  {
     "slug": "router",
     "date": "2026-12-28 19:30",
     "title": "See every device on your own Wi-Fi",
