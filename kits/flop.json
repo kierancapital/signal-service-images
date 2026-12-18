@@ -1,0 +1,114 @@
+{
+  "slug": "flop",
+  "keyword": "FLOP",
+  "name": "Reels stats analysis guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: copy your own Reels stats out of Instagram, paste them into Claude, and it splits your hits from your flops, shows what separates them with the exact numbers, gives you three rules for your next Reel and tells you what to stop making.",
+  "page": {
+    "title": "Find out why your Reels flop, from your own numbers",
+    "mark": "The Reels analyst",
+    "sub": "One free prompt from the reel. Paste a table of your own Reels with their views, saves and watch time. Using only those numbers, Claude draws the line between hits and flops, tells you what the hits have that the flops don't, gives exactly three rules for your next Reel with a number behind each one, names what to stop making, and rates how sure it is. Claude can't watch your videos. It only sees the numbers.",
+    "prompt_how": "Copy your own Reels stats out of Instagram, paste them where the square brackets are, and send it in a Claude chat.",
+    "prompt_note": "You need a professional (creator or business) account to see these numbers, which is free. We didn't open Business Suite to confirm the export steps in the brackets, so yours may look a little different.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on our own 57 Reels",
+    "results": [
+      {
+        "name": "57 Reels and 931,906 views read in about 2 minutes",
+        "ok": true
+      },
+      {
+        "name": "6 Reels made 88% of all the views",
+        "ok": true
+      },
+      {
+        "name": "Hits got 3.4 times more saves per 1,000 views than flops",
+        "ok": true
+      },
+      {
+        "name": "All 7 Reels that 70% or more of viewers skipped finished under 1,000 views",
+        "ok": true
+      },
+      {
+        "name": "Claude's topic groups redone by us, the export steps, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We pasted the real stats for **our own 57 Reels** into Claude. About **2 minutes** later it opened with: \"Six Reels carry this account. They made 88% of all views (821,458 of 931,906) and 91% of all follows\". It drew its lines at 40,000 views for a hit (6 Reels) and under 1,000 for a flop (19 Reels), with 32 in the middle. **Saves were the dividing line:** hits got **44.9 saves per 1,000 views** and flops got **13.3**. Hits also won more follows per 1,000 views (3.80 against 1.61) and held people for 10 seconds against 5. **Comments didn't separate anything**, because we ask for a comment on every Reel. Its three rules for us: promise one concrete result, build the Reel around something people save, and put the payoff in the first line, because \"All 7 Reels with skip at or above 70% finished under 1,000 views.\" It also told us what to stop making, including reposts on the same day and near copies of our hits. It rated its own confidence at 6, 7 and 5 out of 10, and said that with only 6 hits it can't prove why they worked. We recomputed the headline numbers from our table and they were right. **Not checked:** the topic groups are Claude's own sorting, and we didn't redo those. It can't see the videos, where the views came from or the moment people leave.",
+    "tip": "**The tip:** include saves and skip rate in your table. Those were the two numbers that separated our hits from our flops.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Here is every Reel I have posted, with its views, saves and watch time:\n\n[paste your Reels table: hook, views, likes, comments, saves, follows, average watch time, skip rate. Instagram app: Professional dashboard → Content you shared, or Meta Business Suite → Insights → Content → Export]\n\nAct as a short-form video analyst. Using only the numbers in this table: 1) split my Reels into hits and flops and say exactly where you drew the line; 2) tell me what separates the hits from the flops, quoting the exact numbers; 3) give me exactly three rules for my next Reel, each backed by a number from the table; 4) tell me what to stop making, naming the Reels that prove it; 5) rate your confidence in each rule out of 10 and say what this data cannot tell you.",
+  "followups": [
+    {
+      "label": "Check my next idea",
+      "prompt": "Here is my next Reel idea and its first line: [your idea]. Check it against your three rules and tell me what to change before I film it.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Five ideas from my hits",
+      "prompt": "Using only the hits in my table, give me 5 new Reel ideas that follow all three rules, each with its first line.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Update the rules",
+      "prompt": "Here are my newest Reels with their numbers: [paste the new rows]. Do your three rules still hold? Tell me what changed.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Get your own numbers",
+      "detail": "From your Instagram professional dashboard or Meta Business Suite."
+    },
+    {
+      "title": "Make one row per Reel",
+      "detail": "First line, views, likes, comments, saves, follows, watch time and skip rate."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Under the first line of the prompt. Ours took about 2 minutes."
+    },
+    {
+      "title": "Read the three rules",
+      "detail": "Each one comes with a number from your own table."
+    },
+    {
+      "title": "Check how sure it is",
+      "detail": "It rates each rule out of 10. Fewer Reels means weaker rules."
+    }
+  ],
+  "safety": [
+    "**Use your own stats.** Paste numbers from your own account, or one you manage with permission.",
+    "**Claude can't watch your videos.** It only sees the numbers, so its reasons are about topics, saves and skips.",
+    "**Small numbers, soft rules.** With a handful of hits it can't prove why they worked. Ours rated its own rules 5 to 7 out of 10."
+  ],
+  "email": {
+    "tested": "We pasted the stats for our own 57 Reels into Claude. It found that 6 Reels made 88% of our views, and that our hits got more than 3 times the saves of our flops. The prompt is on your guide page: plan.signalservice.ai/flop",
+    "safety": "Claude can't watch your videos. It only sees the numbers.",
+    "question": "how many Reels have you posted so far?"
+  },
+  "dm": {
+    "keyword": "FLOP",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste your own Reels stats into Claude and it tells you what your hits have that your flops don't.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/flop?utm_source=instagram&utm_medium=autodm&utm_campaign=flop"
+  },
+  "hub": {
+    "date": "2026-12-30 19:30",
+    "title": "Find out why your Reels flop, from your own numbers",
+    "line": "One free prompt reads your own Reels stats and gives three rules for your next Reel.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/9a7afcb199ffb9ba0b41273a93a83d85a879b077/reels/2026-12-30/flop-cover.jpg",
+    "tags": "instagram reels views flop analytics insights saves skip rate creator content growth short form video claude stats"
+  }
+}
