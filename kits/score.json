@@ -1,0 +1,114 @@
+{
+  "slug": "score",
+  "keyword": "SCORE",
+  "name": "Job fit score guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: paste your resume and Claude finds live job postings, reads what each one really requires and scores your fit out of 100, with the one thing you are missing and a true line to add for each job.",
+  "page": {
+    "title": "Score any job out of 100 before you apply",
+    "mark": "The fit score",
+    "sub": "One free prompt from the reel. Paste your resume and your city in the brackets. Claude finds 8 live postings that fit, opens each one, and scores you out of 100 against what the posting asks for: must-have skills, years, certifications, software, location and pay. For each job you get the score, the one missing thing that costs you the most points, and one line to add to your resume or cover letter, only if it is true. The score is Claude's judgment.",
+    "prompt_how": "Paste this into a Claude chat. Change the two parts in square brackets: where you want to work, and your resume. Claude searches the web by itself.",
+    "prompt_note": "Take your name, phone number and address off your resume before you paste it. Claude doesn't need them to score you.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a junior accountant in Denver",
+    "results": [
+      {
+        "name": "8 live postings opened and scored in about 2 minutes",
+        "ok": true
+      },
+      {
+        "name": "Top score: 90, for a job paying $80,000 to $85,000 a year",
+        "ok": true
+      },
+      {
+        "name": "Lowest score: 58, because of one must-have that was not on the resume",
+        "ok": true
+      },
+      {
+        "name": "The top two postings opened by us: both live, and the details matched",
+        "ok": true
+      },
+      {
+        "name": "The other six postings, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We pasted a made-up resume: a **junior accountant in Denver** with 2 years as a staff accountant. About **2 minutes** later Claude had opened **8 live postings** and scored each one. It showed its weights: must-have skills 40, years of experience 20, software 15, location 10, degree and certifications 10, pay 5. The top job scored **90**: an entry-level staff accountant role paying **$80,000 to $85,000 a year**. The missing thing there was small, a typing speed the posting asks for. The lowest scored **58**, because the posting requires sales and use tax experience and the resume has none. Every job came with a line to add, built only from the resume, and Claude left out 3 postings it couldn't confirm were open. We opened the top two ourselves. Both were live, and the pay and the requirements matched. **Not checked:** the other six. All 8 came from one job board, not from company pages. Claude said the scores are its own judgment against each posting. They are not the company's, and they are not a score from any hiring software.",
+    "tip": "**The tip:** read the missing thing before the score. If it is a must-have you don't have, skip that job and save the application.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Score jobs for me out of 100 before I apply. Search the web now and find 8 live job postings that fit my resume below, in [your city, or remote in your country]. Only use postings you actually opened today (skip any that say closed), and give the link for each. Score each job out of 100 for how well I fit it, using what the posting asks for: must-have skills, years of experience, certifications, software, location and pay. For each job give: company, title, location, pay if shown, the score, the one thing I am missing that costs me the most points, and one line I should add to my resume or cover letter for that job (only if it is true from my resume). Rank them from highest score to lowest and end with a one-line summary: the top score, the bottom score, and the job I should apply to first. My resume: [paste your resume]",
+  "followups": [
+    {
+      "label": "Score one job I found",
+      "prompt": "Score this posting for me the same way: [paste the job posting or its link]. Give the score, the one thing I am missing and one true line to add.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Close the gap",
+      "prompt": "For the job that scored highest, tell me what I could do in the next 30 days about the thing I am missing. Be honest if it can't be fixed that fast.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Search again",
+      "prompt": "Find 8 more live postings that fit my resume and score them the same way. Leave out the ones you already listed.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Take your contact details off",
+      "detail": "Remove your name, phone and address from the resume text."
+    },
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your city or remote in your country, and your resume."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours opened 8 postings in about 2 minutes."
+    },
+    {
+      "title": "Read what you are missing",
+      "detail": "For each job, the one thing that costs you the most points."
+    },
+    {
+      "title": "Open the posting, then apply",
+      "detail": "Check it is still open and the pay matches, starting with the top score."
+    }
+  ],
+  "safety": [
+    "**The score is Claude's judgment.** It is not the company's score, and it can't tell you if you will get the job.",
+    "**Only add lines that are true.** The prompt tells Claude to use only what is on your resume. Don't add a skill you don't have.",
+    "**Open each posting yourself.** We opened only the top two of our eight."
+  ],
+  "email": {
+    "tested": "We pasted a junior accountant's resume into Claude. It scored 8 live jobs in about 2 minutes: 90 out of 100 at the top, for a job paying from $80,000, and 58 at the bottom. The prompt is on your guide page: plan.signalservice.ai/score",
+    "safety": "The score is Claude's judgment, and it isn't the company's.",
+    "question": "what job are you scoring first?"
+  },
+  "dm": {
+    "keyword": "SCORE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste your resume into Claude and it scores live jobs out of 100 before you apply, and names what you are missing.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/score?utm_source=instagram&utm_medium=autodm&utm_campaign=score"
+  },
+  "hub": {
+    "date": "2026-12-24 14:30",
+    "title": "Score any job out of 100 before you apply",
+    "line": "One free prompt scores live jobs out of 100 against your resume and names what you are missing.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/8215ae34a87ecabeb75bb32b03d575783e9a30e6/reels/2026-12-24/score-cover.jpg",
+    "tags": "job fit score resume apply job search postings accountant requirements skills career cover letter claude hiring"
+  }
+}
