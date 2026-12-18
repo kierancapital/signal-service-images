@@ -1,5 +1,13 @@
 [
   {
+    "slug": "hidden",
+    "date": "2026-12-27 14:30",
+    "title": "Find jobs straight from company hiring pages",
+    "line": "One free prompt: Claude searches company hiring pages directly and lists the live jobs with the pay.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/972ce8cd77cce85617a9aaa2db6f82d7bba3f2ed/reels/2026-12-27/hidden-cover.jpg",
+    "tags": "jobs job search hiring careers page greenhouse lever ashby workable apply marketing coordinator remote claude resume"
+  },
+  {
     "slug": "intern",
     "date": "2026-12-20 14:30",
     "title": "Find internships posted this week",
