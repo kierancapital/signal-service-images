@@ -1,0 +1,114 @@
+{
+  "slug": "remote",
+  "keyword": "REMOTE",
+  "name": "Remote jobs anywhere guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: tell Claude your job and your country and it searches remote job boards and company pages, reads each posting to see who can really apply, and keeps only the ones that say they hire from your country or anywhere in the world.",
+  "page": {
+    "title": "Find remote jobs that hire from any country",
+    "mark": "The worldwide job filter",
+    "sub": "One free prompt from the reel. Put your job, your skills and your country in the brackets. Claude searches remote job boards and company career pages, opens each posting, and only keeps a job if the posting itself says it hires from your country, your region or anywhere in the world. It quotes that line, shows the pay as the posting gives it, and tells you which postings it could not open or that showed no pay. A lot of job boards stamp \"worldwide\" on jobs that aren't, and this is built to catch those.",
+    "prompt_how": "Paste this into a Claude chat. Change the parts in square brackets. Your country goes in twice, and your region once. Claude searches the web by itself.",
+    "prompt_note": "Most of the jobs we found didn't show their pay. Read each posting before you apply.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a support specialist outside the US",
+    "results": [
+      {
+        "name": "7 jobs at 7 companies that say they are open to anywhere in the world",
+        "ok": true
+      },
+      {
+        "name": "3 of the 7 showed pay in dollars, one at $15 to $20 an hour",
+        "ok": true
+      },
+      {
+        "name": "3 thrown out: listed as remote, but hiring only in certain places or languages",
+        "ok": true
+      },
+      {
+        "name": "The top two opened by us: both live",
+        "ok": true
+      },
+      {
+        "name": "A posting that names your country or dollars in the company's own words, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked as a made-up **customer support specialist outside the US** with 3 years of experience. After **3 minutes 49 seconds** and 35 pages, Claude wrote: \"I found 7 postings from 7 companies that meet your test, but only 3 show pay in US dollars.\" One of the three was a talent support role at **$15 to $20 an hour**. It **threw out 3 jobs** that were listed as remote but hired only in certain regions, in one country, or needed another language. It also warned that the \"anywhere in the world\" box on one big job board is unreliable, with two examples where it was wrong, and it listed the pages it couldn't open. We opened its top two ourselves. Both were live. **Here is the honest part.** For the $15 to $20 job, the \"anywhere in the world\" line was the job board's own label. The job description itself only said the location is remote, and we didn't open it on the company's own site. The second job's own page said \"Remote · Global\" but gave no pay figure. So none of what we opened names the country we asked about, or says US dollars, in the company's own words. **Not checked:** the other five. One listing showed a much higher monthly figure, but its details sit behind a sign-up we didn't do, so we don't quote it.",
+    "tip": "**The tip:** before you apply, find the same job on the company's own careers page and check where they hire and what they pay.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Find me remote jobs that hire from my country and pay in US dollars. Me: [your job], [years] years' experience ([your main tools and skills]), [languages], can work [time zones]. Country: [your country]. Search the web right now for remote openings posted in the last 30 days, on company career pages and remote job boards (for example We Work Remotely, Remote OK, Remotive, Himalayas, Working Nomads, Greenhouse, Lever and Ashby pages). Only keep a job if the posting itself says it hires from [your country], [your region] or anywhere in the world, and quote that exact sentence. Start with a table: company, job title, pay as the posting shows it (in dollars), the exact line about where they hire, the date posted, and the link. Then tell me: how many jobs you found, how many companies, the highest pay shown, and which postings you could not open or that did not show pay. Finally, rank the top 3 for me and tell me the one thing to put at the top of my application for each.",
+  "followups": [
+    {
+      "label": "Check one job at the source",
+      "prompt": "Find [company and job title] on the company's own careers page. Quote where they hire and the pay, word for word, or tell me plainly if the page doesn't say.",
+      "note": "This is the check we would do first. Not tried by us yet."
+    },
+    {
+      "label": "Only jobs that show pay",
+      "prompt": "Search again and only keep jobs where the posting itself shows the pay in US dollars. Quote the pay line for each.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Is this company real?",
+      "prompt": "Before I apply to [company], tell me what you can find about it from its own site and public sources, and list any warning signs.",
+      "note": "Claude told us to check one of the companies in our run. Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your job, years, skills, languages, time zones, your country and your region."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours took almost 4 minutes and read 35 pages."
+    },
+    {
+      "title": "Read the quoted line",
+      "detail": "For each job, the exact sentence about where they hire."
+    },
+    {
+      "title": "Open the company's own page",
+      "detail": "Check where they hire and the pay there, not only on a job board."
+    },
+    {
+      "title": "Apply to the ones that hold up",
+      "detail": "Lead with the one thing Claude suggests for each."
+    }
+  ],
+  "safety": [
+    "**\"Worldwide\" on a job board isn't proof.** Check the company's own page. In our run the label came from the board, not the company.",
+    "**Most didn't show pay.** Only 3 of our 7 showed pay in dollars. Ask about pay and how you would be paid before you go far.",
+    "**Never pay to apply.** Be careful with listings that hide the details behind a sign-up, and check the company is real first."
+  ],
+  "email": {
+    "tested": "We asked Claude for remote support jobs open to someone outside the US. It found 7 that say they hire from anywhere in the world, 3 showing pay in dollars, and threw out 3 that only looked worldwide. The prompt is on your guide page: plan.signalservice.ai/remote",
+    "safety": "Most of them didn't show their pay, so read the posting on the company's own page before you apply.",
+    "question": "what job do you do, and where are you based?"
+  },
+  "dm": {
+    "keyword": "REMOTE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: tell Claude your job and your country and it finds remote jobs that really are open to you, and throws out the ones that aren't.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/remote?utm_source=instagram&utm_medium=autodm&utm_campaign=remote"
+  },
+  "hub": {
+    "date": "2026-12-29 19:30",
+    "title": "Find remote jobs that hire from any country",
+    "line": "One free prompt finds remote jobs that say they hire from your country or anywhere in the world.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/896298013a256d813d05c9c0aa5b1f69feed9866/reels/2026-12-29/remote-cover.jpg",
+    "tags": "remote jobs work from home worldwide anywhere global hire customer support dollars job search claude"
+  }
+}
