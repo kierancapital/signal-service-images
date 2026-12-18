@@ -1,0 +1,114 @@
+{
+  "slug": "grad",
+  "keyword": "GRAD",
+  "name": "Paid Master's finder guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: tell Claude what you studied and where you are from, and it searches for Master's programs and scholarships that cover tuition and pay a monthly stipend, checks each against its official page, and lists the stipend and the deadline.",
+  "page": {
+    "title": "Find a Master's degree that pays you",
+    "mark": "The funded Master's finder",
+    "sub": "One free prompt from the reel. Put your degree, your country and the subject you want in the brackets. Claude searches for fully funded Master's programs and scholarships that pay tuition and money to live on every month, are open to students from your country and still have a deadline ahead. It opens each official page, quotes the stipend as the page states it, and lists separately anything it could not confirm. These are scholarships you compete for.",
+    "prompt_how": "Paste this into a Claude chat. Change the parts in square brackets. Claude searches the web by itself.",
+    "prompt_note": "Deadlines and amounts change every round. Check each one on the official page before you plan around it.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a computer science graduate",
+    "results": [
+      {
+        "name": "6 funded Master's programs with a deadline still ahead",
+        "ok": true
+      },
+      {
+        "name": "5 in Europe, and 4 of those pay €1,400 a month for up to 24 months with the fee covered",
+        "ok": true
+      },
+      {
+        "name": "1 in Saudi Arabia: $20,000 a year, plus tuition and housing",
+        "ok": true
+      },
+      {
+        "name": "The top two opened by us: both matched the official page",
+        "ok": true
+      },
+      {
+        "name": "The other four pages opened by us, one deadline seen only in a search result, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked as a made-up **computer science graduate** who wants a Master's in computer science, AI or data science. About **3 minutes 10 seconds** later, after reading 15 pages, Claude listed **6 programs** it had checked against their official pages. **Five are in Europe.** Four of those are Erasmus Mundus programs that waive the fee and pay **€1,400 a month for up to 24 months** (about $1,570 by Claude's conversion). For one of the four, the program's own page didn't show the amount and Claude said so. The fifth, in Hungary, pays far less (about $138 a month) plus a free dorm or housing money. **One is in Saudi Arabia:** the KAUST Fellowship, a stipend \"worth USD $20,000 per year for M.S. students\", plus full tuition, housing and health insurance. **The programs' own deadlines for this round**, as Claude listed them: KAUST January 3, 2027, then January 5, January 12, January 15, and two on February 2, 2027. Later rounds will have new dates. Claude also listed what it left out and why, including one whose deadline had passed the day before. We opened the top two ourselves. KAUST's funding page matched, word for word, and adds that the whole package is \"worth between $70k and $80k per year\". The Erasmus page matched too: the fee is covered and it pays \"1400€/month\" for at most 24 months, with a January 5, 2027 deadline and no late applications. **Not checked:** the other four pages. We saw the KAUST deadline only in a search result, not on the page itself. The dollar conversions are Claude's.",
+    "tip": "**The tip:** apply to more than one. Some of these programs cap how many students they take from the same country.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I'm a [your degree and subject] graduate from [your country] ([degree, year, grade]) and I want a Master's in [subject]. Find me fully funded Master's programs or scholarships (not PhDs) that pay tuition AND a monthly living stipend, are open to students from [your country], and still have a deadline ahead of today. Search the web and open each official page. For each one give: the name, the university or funder and the country, what it covers, the monthly stipend exactly as the page states it plus roughly in US dollars, the next deadline, any limits on who can apply, and the official link. Only include ones where you opened the official page and it confirms the funding. Rank them by monthly stipend, then give a table and tell me how many programs and how many countries you found, the highest monthly stipend, and the nearest deadline. List anything you could not confirm separately.",
+  "followups": [
+    {
+      "label": "Check one program",
+      "prompt": "Open the official page for [program] and quote, word for word, what the scholarship covers, the monthly amount, who can apply, the deadline and what the application needs.",
+      "note": "Read the page yourself too. Not tried by us yet."
+    },
+    {
+      "label": "What I need to apply",
+      "prompt": "For the three programs you ranked highest, list every document and test each application needs, such as an English test, and how long each usually takes to get.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Next round",
+      "prompt": "Which of these programs open again later this year or next year? Give the expected dates from the official pages, and mark any date that is not confirmed.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "Your degree and subject, your country, your year and grade, and the subject you want."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours took about 3 minutes and read 15 pages."
+    },
+    {
+      "title": "Open every official link",
+      "detail": "Check the stipend, who can apply and the deadline on the page itself."
+    },
+    {
+      "title": "Read the limits",
+      "detail": "Some cap students per country, and some need an English test taken in person."
+    },
+    {
+      "title": "Apply to more than one",
+      "detail": "These are competitive scholarships, and deadlines come fast."
+    }
+  ],
+  "safety": [
+    "**These are scholarships you compete for.** Finding a funded program doesn't mean you get the place or the money.",
+    "**Check every deadline and amount on the official page.** They change each round, and we opened only two of the six ourselves.",
+    "**Read who can apply.** Some programs limit how many scholarships go to one nationality, and applications may need tests such as TOEFL or IELTS."
+  ],
+  "email": {
+    "tested": "We asked Claude for a Master's that pays, for a computer science graduate. It found 6 still open: five in Europe, four of them paying €1,400 a month, and one in Saudi Arabia paying $20,000 a year with housing. The prompt is on your guide page: plan.signalservice.ai/grad",
+    "safety": "These are scholarships you compete for, so apply to more than one and check each deadline on the official page.",
+    "question": "what would you do a Master's in?"
+  },
+  "dm": {
+    "keyword": "GRAD",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: tell Claude what you studied and it finds Master's programs that cover tuition and pay you every month.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/grad?utm_source=instagram&utm_medium=autodm&utm_campaign=grad"
+  },
+  "hub": {
+    "date": "2026-12-20 19:30",
+    "title": "Find a Master's degree that pays you",
+    "line": "One free prompt: Claude finds Master's programs that cover tuition and pay a monthly stipend.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/10c193f88f0c1a9c980a46875e4b99b65729ea68/reels/2026-12-20/grad-cover.jpg",
+    "tags": "masters master's degree scholarship fully funded stipend study abroad erasmus mundus kaust graduate school europe tuition free claude"
+  }
+}
