@@ -1,0 +1,114 @@
+{
+  "slug": "price",
+  "keyword": "PRICE",
+  "name": "Price test prompt guide",
+  "checked": "16 Dec 2026",
+  "description": "The pricing prompt from the reel: tell Claude what you sell and three prices, and it plays 100 simulated buyers who each decide to buy or walk at every price, then shows the best price and why people walked away.",
+  "page": {
+    "title": "Test your price on 100 simulated buyers",
+    "mark": "The pricing lab",
+    "sub": "One free prompt from the reel. Put what you sell and three prices in the brackets. Claude builds 100 made-up buyers of different types, shows each of them the offer at each price, and gives you a table of how many buy, the best price, the top three reasons people walk away, and one change that could win more buyers. The buyers are simulated, so treat it as a first check before you test on real people.",
+    "prompt_how": "Paste this into a Claude chat. Change the two parts in square brackets.",
+    "prompt_note": "The buyer types in the brackets are only examples. In our run we swapped them for dog owner types.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a dog treat box",
+    "results": [
+      {
+        "name": "100 simulated buyers of 6 types, in about 23 seconds",
+        "ok": true
+      },
+      {
+        "name": "51 bought at $19, 33 at $29 and 18 at $39",
+        "ok": true
+      },
+      {
+        "name": "$29 won: almost the same revenue as $19, and about 57% more profit",
+        "ok": true
+      },
+      {
+        "name": "Top reason to walk away: 24 said Costco is cheaper",
+        "ok": true
+      },
+      {
+        "name": "Real buyers, a second run, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked about a made-up **home-baked dog treat box**, 4 bags a month, at **$19, $29 and $39**. Claude answered in about **23 seconds**, and its first line was \"This is a simulated test, not real market data.\" It built **100 buyers**: 22 budget, 20 health-focused, 17 busy, 15 premium, 14 skeptics and 12 gift buyers. **51 bought at $19, 33 at $29 and 18 at $39.** Monthly revenue came to $969, $957 and $702. Its pick was **$29**: almost the same revenue as $19 with 18 fewer boxes to bake, and **about 57% more profit**. At $29, 67 walked away. **24** said \"I can get a big bag of treats at Costco for ten bucks.\" **18** didn't want another subscription they'd forget to cancel. **15** wanted to see the ingredients and know the kitchen is legit. Its one change: a $15 first box with one-click skip or cancel, which it guessed would win about 9 more buyers. It ended by telling us to check with real people on a pre-order page. **To be clear:** the buyers are invented by Claude. The profit numbers rest on a cost of $12 a box that Claude assumed by itself. We ran it once, and the numbers would change on another run.",
+    "tip": "**The tip:** give Claude your real cost for one unit. Our profit numbers used a cost it guessed.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my pricing lab. My product: [what you sell, in one line]. Prices to test: [price 1, price 2 and price 3]. Simulate 100 realistic potential buyers who fit this market, a real mix of types (for example budget buyers, premium buyers, gift buyers, skeptics), and tell me how many of each type. Show every one of them the offer at each price and have each decide: buy or walk. Then give me: 1) a table with how many buy at each price and the monthly revenue at each price, 2) the best price and why in one line, 3) the top 3 reasons people walk away, with how many said each, in their own words, 4) one change that would get more people to buy at the best price, and how many more you think it would win. Use real numbers and keep it short.",
+  "followups": [
+    {
+      "label": "Use my real cost",
+      "prompt": "My real cost to make and deliver one is [your cost]. Redo the table with the profit at each price, and tell me if the best price changes.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Test the change",
+      "prompt": "Now make this change to the offer: [your change]. Show it to the same 100 buyers at [best price] and tell me how many buy now and who changed their mind.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Test it on real people",
+      "prompt": "Write me a simple two week plan to test [best price] on real people, and tell me what result would prove this simulation wrong.",
+      "note": "Claude suggested a real test at the end of our run. Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "What you sell in one line, and three prices you are thinking about."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours answered in about 23 seconds."
+    },
+    {
+      "title": "Read the table",
+      "detail": "How many buy at each price, and the revenue at each price."
+    },
+    {
+      "title": "Read why people walked",
+      "detail": "The top three reasons, in their own words, and how many said each."
+    },
+    {
+      "title": "Test the winner on real people",
+      "detail": "A pre-order page or a small offer to real customers is the real test."
+    }
+  ],
+  "safety": [
+    "**The buyers are simulated.** Claude invents them. It is a fast first check and it does not replace real customers.",
+    "**Check the cost it assumed.** Our profit numbers rest on a cost per box that Claude guessed. Give it your real one.",
+    "**Run it again and the numbers move.** We ran it once. Use it to see the pattern, then test for real."
+  ],
+  "email": {
+    "tested": "We tested a dog treat box at $19, $29 and $39 on 100 simulated buyers. 51 bought at $19 and 33 at $29, but $29 still won, with about 57% more profit. The prompt is on your guide page: plan.signalservice.ai/price",
+    "safety": "The buyers are simulated, so test the winning price on real people.",
+    "question": "what are you pricing?"
+  },
+  "dm": {
+    "keyword": "PRICE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free pricing prompt: tell Claude what you sell and three prices, and it tests them on 100 simulated buyers.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/price?utm_source=instagram&utm_medium=autodm&utm_campaign=price"
+  },
+  "hub": {
+    "date": "2026-12-21 14:30",
+    "title": "Test your price on 100 simulated buyers",
+    "line": "One free prompt tests three prices on 100 simulated buyers and shows why people walk away.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/3a71aa4684fd3fe7199a43b4867f9496fe16349e/reels/2026-12-21/price-cover.jpg",
+    "tags": "price pricing small business product subscription customers test simulate buyers profit revenue claude founder shop"
+  }
+}
