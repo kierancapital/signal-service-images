@@ -1,0 +1,114 @@
+{
+  "slug": "product",
+  "keyword": "PRODUCT",
+  "name": "Digital product finder guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: give Claude one topic and it searches Etsy and other template shops for digital products with real proof of sales, finds what buyers say is missing, and builds a working first version of your own right in the chat.",
+  "page": {
+    "title": "Find a digital product that's already selling, then build your own",
+    "mark": "The product finder",
+    "sub": "One free prompt from the reel. Put your topic in the brackets. Claude searches template shops for products that show proof of sales, lists each with the shop, the price and the proof as shown, ranks the top five, and looks for the gap: what buyers say is missing. Then it builds a working first version as a page you can use in the chat, and suggests a price. It is a first version. You still finish it and list it yourself, and nothing here promises sales.",
+    "prompt_how": "Paste this into a Claude chat. Change the topic in square brackets. Claude searches the web by itself.",
+    "prompt_note": "We added the last line, \"I'm in the US, use dollars.\" Without it our first build came out in pounds, and it took a second message to fix. We haven't run the prompt with that line already in it.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on budgeting for couples",
+    "results": [
+      {
+        "name": "9 Etsy listings with proof of sales found",
+        "ok": true
+      },
+      {
+        "name": "The top one opened by us: 199 reviews, from a shop with 85,200 sales",
+        "ok": true
+      },
+      {
+        "name": "A working budget tool with 4 ways to split the bills, about 2.5 minutes in",
+        "ok": true
+      },
+      {
+        "name": "The sums in the tool redone by us: all correct",
+        "ok": true
+      },
+      {
+        "name": "Listing or selling anything, the free plan, and the prompt with the dollar line already in it",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We gave it one topic, **budgeting for couples**. About **2.5 minutes** later Claude had a ranked list and a working tool. It found **9 Etsy listings with proof**. The top one was a couples budget spreadsheet with a Bestseller badge. Claude read saved copies of the pages from a couple of months earlier, so its counts were a little low. We opened the top listing ourselves and it was live: **199 reviews, averaging 4.8, from a shop with 85,200 sales**. The second matched too. Claude was plain about what it couldn't open (several other template shops), and that Etsy shows sales for a whole shop, not for one product, so it ranked by review counts. **The gap:** no tool guaranteed each partner a minimum of spending money, and none showed the ways to split bills side by side. Claude admitted the reviews were nearly all 5 stars, so this gap is pieced together from small signals. **The build:** a couples budget tool with two incomes, a list of shared bills, a slider for a personal money floor and **four split methods side by side**, with a box that says who owes whom. We redid its sums and they were all correct. Its first build was in pounds, and a second message rebuilt it in dollars in about 34 seconds. It suggested a full price of about $19. **Not checked:** nothing was listed or sold, and we didn't check Etsy's fees. What it built is a web page, and buyers on Etsy mostly buy spreadsheet files. Claude said itself that turning it into spreadsheet formulas is the next step.",
+    "tip": "**The tip:** open the top listings yourself before you build. The proof of sales is the whole point, and Claude's copies can be weeks old.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Find me a digital product that's already selling, then build it. My interest: [your topic]. Step 1: search the web right now for digital products in this niche that show real proof of sales (templates, planners, spreadsheets on Etsy, Gumroad, Creative Market, Notion or Canva template shops, or similar). For each one give the product name, the shop, the price, the proof of sales exactly as shown (number of sales, reviews or \"bestseller\"), and the link. Tell me plainly which sites you could and couldn't open. Step 2: rank the top 5 by proof of sales, then tell me the gap: what buyers' reviews say is missing. Step 3: pick the best opportunity and build a working first version of it right here as an interactive web page I can use (not a description), including the missing feature, with sample numbers filled in. Step 4: suggest a price, based on what the top sellers charge. I'm in the US, use dollars.",
+  "followups": [
+    {
+      "label": "Rebuild it in dollars",
+      "prompt": "Great. I'm in the US: please rebuild the same tool in US dollars with an American sample couple and American bills (rent, utilities, car payment, phone plan and so on), and give the price in dollars.",
+      "note": "This is the second message we sent, written for our couples budget tool. It took about 34 seconds."
+    },
+    {
+      "label": "Get the code",
+      "prompt": "Please paste the complete code of that US tool as one standalone HTML file in a single code block, exactly as it runs above, so I can open it in a browser.",
+      "note": "This is the third message we sent. It pasted the whole page in under 40 seconds."
+    },
+    {
+      "label": "Make it a spreadsheet",
+      "prompt": "Turn this tool into Google Sheets formulas, tab by tab, so I can build it as a spreadsheet template.",
+      "note": "Claude said this is the next step before listing. Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick one topic",
+      "detail": "Something people already buy templates for, like budgeting for couples."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours took about 2.5 minutes for the research and the first build."
+    },
+    {
+      "title": "Open the top listings",
+      "detail": "Check the reviews and shop sales on the live pages yourself."
+    },
+    {
+      "title": "Try the first version",
+      "detail": "Use it in the chat and ask for changes in plain words."
+    },
+    {
+      "title": "Finish it and list it yourself",
+      "detail": "Make it your own design, in the format buyers expect."
+    }
+  ],
+  "safety": [
+    "**No promise of sales.** Proof that others sell doesn't mean yours will. Selling on a marketplace also has fees, which we didn't check.",
+    "**Make your own version.** Use the research to find a gap. Don't copy another seller's design, name or wording.",
+    "**It is a first version.** Ours was a web page in the chat. You still have to finish it, test it and list it."
+  ],
+  "email": {
+    "tested": "We gave Claude one topic, budgeting for couples. It found 9 Etsy listings with proof of sales, and about two and a half minutes in we had a working budget tool with four ways to split the bills. The prompt is on your guide page: plan.signalservice.ai/product",
+    "safety": "It's a first version, so you still have to finish it and list it yourself.",
+    "question": "what topic would you build a product for?"
+  },
+  "dm": {
+    "keyword": "PRODUCT",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: give Claude one topic and it finds digital products that already sell, then builds a first version of your own.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/product?utm_source=instagram&utm_medium=autodm&utm_campaign=product"
+  },
+  "hub": {
+    "date": "2026-12-26 19:30",
+    "title": "Find a digital product that's already selling, then build your own",
+    "line": "One free prompt finds digital products with proof of sales, then builds a first version of yours.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/dc4511a57a94ebdbcdbb6f6e1d5cda7862b4bcf5/reels/2026-12-26/product-cover.jpg",
+    "tags": "digital product etsy template spreadsheet planner side business sell online gumroad notion canva budget claude build"
+  }
+}
