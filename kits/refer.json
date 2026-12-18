@@ -1,0 +1,114 @@
+{
+  "slug": "refer",
+  "keyword": "REFER",
+  "name": "Ways into a company guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: name the company you want to work for and Claude searches its blog, talks, open source code and community groups for every public way a stranger can get noticed, then writes a short first message for each one.",
+  "page": {
+    "title": "Find every public way into the company you want",
+    "mark": "The way in finder",
+    "sub": "One free prompt from the reel. Put the company, the job you want and your background in the brackets. Claude searches for every public route in: careers pages, the company's blog, talks its team gave, open source projects, official events and community groups. For each one it gives the link and writes a short message you could send or post there, and none of them asks for a referral. It finds the door. You still have to knock.",
+    "prompt_how": "Paste this into a Claude chat. Change the three parts in square brackets. Claude searches the web by itself.",
+    "prompt_note": "Keep the rules in the middle. They tell Claude to use public pages only and never to look up private people or guess an email.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, for a data analyst who wants to work at Duolingo",
+    "results": [
+      {
+        "name": "13 public ways in, each with a ready message",
+        "ok": true
+      },
+      {
+        "name": "12 of the 13 links opened by Claude",
+        "ok": true
+      },
+      {
+        "name": "It spotted the job title to search for: data scientist, not data analyst",
+        "ok": true
+      },
+      {
+        "name": "Its top two opened by us: the blog post and the 1,711 member meetup both matched",
+        "ok": true
+      },
+      {
+        "name": "Whether any of it leads to a referral, the pay figure it quoted, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked as a made-up **data analyst with 4 years of experience** in Pittsburgh who uses Duolingo every day and wants a product analytics job there. About **3 minutes 10 seconds** later Claude had **13 public routes**, and it had opened **12 of the 13** links itself. Its first point was a surprise: Duolingo doesn't seem to hire under the title \"Data Analyst\". Product analytics sits under \"Data Scientist\", so that is the title to search. The routes included the careers page, blog posts about how the company measures growth and runs experiments, an open source project that asks for contributions, public research datasets, the company's own conference, a conference talk, two podcast interviews and two local data meetups. Each route came with a message of **48 to 71 words**, written around our sample's background, and **none asked for a referral**. Its pick to try first was **a Python data meetup in Duolingo's home city, with about 1,700 members and an open call for talks**: give a talk there, because \"referrals usually come from people who've seen your work.\" We opened the blog post and the meetup page ourselves and both matched (the meetup showed 1,711 members). **Not checked:** whether any of this gets you a referral. It finds public ways in and writes the first message. We also didn't check the pay figure it quoted, or whether the company has open jobs right now. One of the 13 was a page Claude couldn't open.",
+    "tip": "**The tip:** start with the route where you can show your work, like a talk, a small project or a useful post. That was Claude's first pick too.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Help me get a referral at a company, the honest way. Target company: [company]. The job I want: [job]. My background: [years, current job, tools, one or two things you built or improved, and any real link to the company]. Search the web now and find every PUBLIC route into the company that a stranger can use: its careers and referral or talent pages, its engineering and data blog, talks its team gave at conferences, its open-source projects, its official events and community groups, and alumni or industry groups where its people show up. Rules: do not look up private people or their contact details, and never guess an email. Only use what the company or the person published themselves, and give the link for each route. For each route write the short message I would send or post there (under 80 words, specific to my background, never asking for a referral in the first message). End with a count: how many routes you found, how many have a link you opened, and which one route I should try first and why.",
+  "followups": [
+    {
+      "label": "Plan the first one",
+      "prompt": "Take the route you told me to try first and give me a plan for the next two weeks: what to make, where to post or send it, and what to say.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the open jobs",
+      "prompt": "Open the company's careers page now and list the open roles that fit me, under whatever job title they use. Leave out any that have closed, and give the link for each.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Another company",
+      "prompt": "Do the same for [second company], with the same rules.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill in the brackets",
+      "detail": "The company, the job you want, and your background with one or two things you built."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours took about 3 minutes and read 19 pages."
+    },
+    {
+      "title": "Read the count",
+      "detail": "How many routes, how many links it opened, and which to try first."
+    },
+    {
+      "title": "Open the links yourself",
+      "detail": "Check each page is real and still current before you use it."
+    },
+    {
+      "title": "Send the first message",
+      "detail": "In your own words. Show your work first, and ask for nothing."
+    }
+  ],
+  "safety": [
+    "**It doesn't get you a referral.** It finds public ways in and writes a first message. The rest is you.",
+    "**Public pages only.** The prompt tells Claude not to look up private people or guess an email. Keep that rule in, and don't message people who haven't published a way to reach them.",
+    "**Be honest in every message.** Only say what is true about your work, and never pretend to know someone."
+  ],
+  "email": {
+    "tested": "We asked Claude how a stranger gets noticed at Duolingo. It found 13 public ways in and wrote a short message for each, none asking for a referral. The prompt is on your guide page: plan.signalservice.ai/refer",
+    "safety": "Claude finds the door. You still have to knock, and nobody can promise a referral.",
+    "question": "which company do you want to work for?"
+  },
+  "dm": {
+    "keyword": "REFER",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: name the company you want to work for and Claude finds every public way in, with a short message for each one.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/refer?utm_source=instagram&utm_medium=autodm&utm_campaign=refer"
+  },
+  "hub": {
+    "date": "2026-12-30 14:30",
+    "title": "Find every public way into the company you want",
+    "line": "One free prompt finds every public way into a company and writes a first message for each.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/763ffe7047d00ae66f33a8e29df4ae78346869d2/reels/2026-12-30/refer-cover.jpg",
+    "tags": "referral job search networking company careers get noticed duolingo data analyst hiring message outreach claude career"
+  }
+}
