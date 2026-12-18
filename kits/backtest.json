@@ -1,0 +1,114 @@
+{
+  "slug": "backtest",
+  "keyword": "BACKTEST",
+  "name": "Backtest prompt guide",
+  "checked": "16 Dec 2026",
+  "description": "The backtest prompt from the reel: paste it into Claude Code with a trading rule in plain English, and it downloads ten years of real prices, replays the rule one day at a time and compares it with doing nothing. It needs a paid Claude plan. Paper only, not financial advice.",
+  "page": {
+    "title": "Test a trading rule on ten years of real prices",
+    "mark": "The backtest",
+    "sub": "One free prompt from the reel, for Claude Code. You write a rule in plain English. Claude downloads ten years of real daily prices, replays your rule one day at a time, and shows you how $10,000 would have done against simply holding. It is a test on paper: nothing is bought or sold, and no account is connected. Claude Code needs a paid Claude plan (Pro or above). This is for learning, not financial advice.",
+    "prompt_how": "Open Claude Code (the Code tab in the Claude desktop app, or the claude command in a terminal) and paste this. Put your own rule and period in the square brackets first.",
+    "prompt_note": "The normal Claude chat couldn't do this when we tried: it can't download a price file or run code, and it refused to guess the numbers.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran one famous rule ourselves",
+    "results": [
+      {
+        "name": "10 years of real daily prices for the S&P 500 fund, 2,512 trading days",
+        "ok": true
+      },
+      {
+        "name": "The 200-day rule: $10,000 became $23,739, with 61 trades",
+        "ok": true
+      },
+      {
+        "name": "Doing nothing: $10,000 became $36,011",
+        "ok": true
+      },
+      {
+        "name": "Worst drop: 20.5% for the rule, 33.7% for doing nothing",
+        "ok": true
+      },
+      {
+        "name": "Trading costs, tax, interest on cash, other rules and other periods",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked Claude Code to test a famous rule: own the S&P 500 fund only when its price is above its 200-day average, and sit in cash when it is below. Over ten years, **$10,000 became $23,739** with the rule, after **61 trades**. Simply holding the fund turned the same $10,000 into **$36,011**. The famous rule finished about **$12,000 behind**. It did win one thing: its **worst drop was 20.5%**, against **33.7%** for holding. **What the test leaves out:** cash earned nothing in our test (in real life it would have earned some interest, which helps the rule), and we counted no trading costs and no tax (which hurt it). We tested one rule on one fund over one ten-year period, so it says nothing about other rules or other years.",
+    "tip": "**The tip:** always ask for the comparison with doing nothing. A rule that makes money can still lose to simply holding.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Backtest a trading rule for me on paper. I am not trading anything, I just want to learn. The rule: [your rule in plain English, e.g. own the S&P 500 fund (SPY) only when it closes above its 200-day average, otherwise hold cash]. Period: [the last 10 years]. Download real daily prices yourself (dividend-adjusted), tell me exactly where they came from, and stop and say so if you can't get real prices. Do not make any number up. Write and run the code yourself. Act on each signal the NEXT trading day so the test can't peek ahead, and let cash earn 0%. Then show me a table comparing my rule with simply buying and holding: the final value of $10,000, the yearly return, the worst drop from a peak, and how many trades my rule made. Finish with three plain sentences: which one won, what the test leaves out (costs, tax, interest on cash), and why ten years of the past can't promise the next ten. Install nothing without asking me first.",
+  "followups": [
+    {
+      "label": "Add costs and interest",
+      "prompt": "Run it again with a cost of [0.05%] on every trade and cash earning [3%] a year. Show the old and new results side by side.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Try a different period",
+      "prompt": "Run the same rule on [the 10 years before that] and tell me if the winner changed.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Explain the losing years",
+      "prompt": "Show me the three years where my rule did worst against holding, and explain in plain English what happened in each.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Have a paid Claude plan",
+      "detail": "Claude Code comes with Pro or above."
+    },
+    {
+      "title": "Write your rule in one sentence",
+      "detail": "When to own it, and when to sit in cash."
+    },
+    {
+      "title": "Paste it into Claude Code",
+      "detail": "Let it download the prices and run the test."
+    },
+    {
+      "title": "Read the table",
+      "detail": "Final value, worst drop and trades, against doing nothing."
+    },
+    {
+      "title": "Ask what it leaves out",
+      "detail": "Costs, tax and interest on cash all change the result."
+    }
+  ],
+  "safety": [
+    "**Paper only.** This tests a rule on old prices. Nothing is bought or sold and no account is connected.",
+    "**Not financial advice.** We are not advisers, and a backtest is not a recommendation to buy or sell anything.",
+    "**The past is not the future.** A rule that won or lost over the last ten years can do the opposite over the next ten."
+  ],
+  "email": {
+    "tested": "We tested a famous rule on ten years of real prices. $10,000 became $23,739 with the rule and $36,011 by doing nothing. The prompt is on your guide page: plan.signalservice.ai/backtest",
+    "safety": "It needs Claude Code on a paid plan. It is a test on paper, the past doesn't predict the future, and it is not financial advice.",
+    "question": "which rule would you test first?"
+  },
+  "dm": {
+    "keyword": "BACKTEST",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free backtest prompt: paste it into Claude Code with your rule and it tests it on ten years of real prices, on paper. It needs a paid Claude plan.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/backtest?utm_source=instagram&utm_medium=autodm&utm_campaign=backtest"
+  },
+  "hub": {
+    "date": "2027-01-01 19:30",
+    "title": "Test a trading rule on ten years of real prices",
+    "line": "One free prompt for Claude Code tests a trading rule on ten years of real prices, on paper.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/b749f6da4b6751eb944a784c1bfbf74eafe73373/reels/2027-01-01/backtest-cover.jpg",
+    "tags": "backtest trading strategy stocks investing s&p 500 moving average rule test claude code paper"
+  }
+}
