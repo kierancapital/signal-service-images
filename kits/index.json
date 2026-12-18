@@ -16,6 +16,14 @@
     "tags": "linkedin profile headline recruiters job search career resume hiring manager about section claude jobs"
   },
   {
+    "slug": "score",
+    "date": "2026-12-24 14:30",
+    "title": "Score any job out of 100 before you apply",
+    "line": "One free prompt scores live jobs out of 100 against your resume and names what you are missing.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/8215ae34a87ecabeb75bb32b03d575783e9a30e6/reels/2026-12-24/score-cover.jpg",
+    "tags": "job fit score resume apply job search postings accountant requirements skills career cover letter claude hiring"
+  },
+  {
     "slug": "intern",
     "date": "2026-12-20 14:30",
     "title": "Find internships posted this week",
