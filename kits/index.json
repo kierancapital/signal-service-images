@@ -8,6 +8,14 @@
     "tags": "jobs job search hiring careers page greenhouse lever ashby workable apply marketing coordinator remote claude resume"
   },
   {
+    "slug": "profile",
+    "date": "2026-12-25 14:30",
+    "title": "Test your LinkedIn profile on 100 simulated recruiters",
+    "line": "One free prompt tests your LinkedIn profile on 100 simulated recruiters and rewrites your headline.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/aee52fd1e59ab3a202f92cd989ba34581c12709e/reels/2026-12-25/profile-cover.jpg",
+    "tags": "linkedin profile headline recruiters job search career resume hiring manager about section claude jobs"
+  },
+  {
     "slug": "intern",
     "date": "2026-12-20 14:30",
     "title": "Find internships posted this week",
