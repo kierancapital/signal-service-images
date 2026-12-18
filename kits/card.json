@@ -1,0 +1,114 @@
+{
+  "slug": "card",
+  "keyword": "CARD",
+  "name": "Pokémon card value guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: type out your old Pokémon cards with the set and the condition, and Claude looks up recent sold prices for each one, adds up the collection, and tells you which cards are worth grading and which are not.",
+  "page": {
+    "title": "Find out what your old Pokémon cards are worth",
+    "mark": "The card appraiser",
+    "sub": "One free prompt from the reel. List your cards in the brackets, with the set and the condition. Claude searches for recent sold prices (completed sales, not asking prices), gives a table with a price range, the source and the date for each card, totals the collection as low, middle and high, and names the three cards most worth sending for grading and the ones that aren't. The prices are estimates from recent sales, and your card's real condition decides the rest.",
+    "prompt_how": "Paste this into a Claude chat. Change the two parts in square brackets: your list of cards, and how many there are. Claude searches the web by itself.",
+    "prompt_note": "Be honest about condition. Near mint, lightly played and played sell for very different prices.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a sample list of 12 well-known cards",
+    "results": [
+      {
+        "name": "12 sample cards priced in about 2 minutes",
+        "ok": true
+      },
+      {
+        "name": "The lot: about $5,200, in a range of $4,400 to $6,000",
+        "ok": true
+      },
+      {
+        "name": "One card alone, an Umbreon, at $1,500 to $2,050",
+        "ok": true
+      },
+      {
+        "name": "The top two cards opened by us: the sales Claude quoted were on the page",
+        "ok": true
+      },
+      {
+        "name": "The other 10 card pages, the grading fees, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We typed a **sample list of 12 well-known cards**. It is a made-up collection, and we don't own these cards. About **2 minutes** later, after reading 13 pages, Claude priced the lot at **about $5,200**, within a range of **$4,400 to $6,000**. We added up its low and high columns and both were correct. About 60% of the value sat in two cards: an **Umbreon VMAX alternate art at $1,500 to $2,050** and a lightly played Shining Charizard at $1,100 to $1,500. The cheapest was a Base Set Pikachu at $5 to $10. **Grading:** its best bet was a near mint Lugia, about $500 raw, where a graded copy had sold for $1,162.50. It said **don't grade the played Base Set Charizard**, because a graded copy in that kind of shape had sold for less than a raw one. It listed grading fees of about $20 to $80 a card. **Where the prices came from:** every price came from PriceCharting, which lists completed sales with dates. Claude said it couldn't open eBay's own sold search or TCGplayer's sales history. We opened the top two card pages ourselves, and the sales Claude quoted were there. **But the sales are noisy.** For the Umbreon, recent sales on that page ran from $1,000 to $2,500, and the page's own headline price was a little below Claude's low end. So the ranges are reasonable, and they are also Claude's judgment. **Not checked:** the other 10 pages and the grading fees. Claude ended by saying its figures aren't financial advice.",
+    "tip": "**The tip:** add the card number if you know it (it is printed on the card). It helps Claude find the exact version.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "You are my Pokémon card appraiser. Here are my cards, with set and condition: [list each card: name, set, card number if you know it, holo or not, condition (near mint, lightly played, played)]. Search the web right now for RECENT SOLD prices (completed sales, not asking prices) for each card in that condition, using sites like PriceCharting, TCGplayer and eBay sold listings. Start with one table: card, condition, recent sold price or range in US dollars, the source you used and the date of those sales. If you could not open a source, say so for that card. Then give me the total value of the [number] cards (low, middle, high), the 3 cards most worth sending for grading with their raw value vs likely graded value and the grading fee, and which cards are not worth grading.",
+  "followups": [
+    {
+      "label": "Check one card",
+      "prompt": "For [card], show me the five most recent sold prices you can find, each with its date, condition and source link.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Is grading worth it?",
+      "prompt": "For [card], show the math: the raw price, the grading fee, and what it sells for at each likely grade. At which grade do I lose money?",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "More cards",
+      "prompt": "Here are more of my cards: [list them]. Add them to the table and update the total.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "List your cards",
+      "detail": "Name, set, card number if you know it, holo or not, and the condition."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "Ours took about 2 minutes for 12 cards."
+    },
+    {
+      "title": "Read the table",
+      "detail": "A price range, the source and the date of the sales for each card."
+    },
+    {
+      "title": "Open the source for your top cards",
+      "detail": "Look at the recent sold prices yourself. They vary a lot."
+    },
+    {
+      "title": "Think before you grade",
+      "detail": "Grading costs money for every card, and a low grade can sell for less than a raw card."
+    }
+  ],
+  "safety": [
+    "**These are estimates.** The ranges come from recent sales, which vary a lot, and Claude's match to your card's condition is its own judgment.",
+    "**Condition decides the price.** Your \"near mint\" is a guess until a grading company says so.",
+    "**It isn't a valuation or financial advice.** Check recent sold prices yourself before you sell, buy or pay for grading."
+  ],
+  "email": {
+    "tested": "We gave Claude a sample list of 12 well-known Pokémon cards. Two minutes later it priced the lot at about $5,200 from recent sales, with one Umbreon at around $1,500 or more. The prompt is on your guide page: plan.signalservice.ai/card",
+    "safety": "These are price ranges from recent sales, and your card's condition decides the rest.",
+    "question": "which card do you think is your most valuable?"
+  },
+  "dm": {
+    "keyword": "CARD",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: type out your old Pokémon cards and Claude looks up what each one recently sold for and which are worth grading.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/card?utm_source=instagram&utm_medium=autodm&utm_campaign=card"
+  },
+  "hub": {
+    "date": "2026-12-23 19:30",
+    "title": "Find out what your old Pokémon cards are worth",
+    "line": "One free prompt looks up recent sold prices for your Pokémon cards and totals the collection.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/138d2dfd07771d67cdbe4792d63933c746a6f3c5/reels/2026-12-23/card-cover.jpg",
+    "tags": "pokemon pokémon cards card value worth price collection charizard umbreon grading psa tcg sell cards claude"
+  }
+}
