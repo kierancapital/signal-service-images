@@ -1,0 +1,114 @@
+{
+  "slug": "cancel",
+  "keyword": "CANCEL",
+  "name": "Forgotten subscriptions guide",
+  "checked": "16 Dec 2026",
+  "description": "The prompt from the reel: paste a few months of your bank statement and Claude lists every subscription that keeps charging you, what each costs a year, which ones quietly went up in price, which started as a free trial, and where to cancel each one.",
+  "page": {
+    "title": "Find every subscription you forgot you're paying for",
+    "mark": "The subscription finder",
+    "sub": "One free prompt from the reel. Paste a few months of transactions where the brackets are. Claude lists every subscription and membership that charges you again and again, with its plain name, how it shows on your statement, the cost a month and a year, and a flag if the price went up or a free trial turned into a charge. Then it gives your totals, the three you are most likely to have forgotten, and where to go to cancel each one. Take your name and account number out before you paste.",
+    "prompt_how": "Paste this into a Claude chat. Put the number of months in the first brackets and paste your transactions in the second.",
+    "prompt_note": "Before you paste a real statement, delete your name, your address and your full account number. Claude only needs the dates, the descriptions and the amounts.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a sample statement",
+    "results": [
+      {
+        "name": "11 of 11 hidden subscriptions found, in 35 seconds",
+        "ok": true
+      },
+      {
+        "name": "The totals exact to the cent: $150.86 a month, $1,810.32 a year",
+        "ok": true
+      },
+      {
+        "name": "Both price rises caught: Netflix and Hulu",
+        "ok": true
+      },
+      {
+        "name": "A free trial that turned into a $12.99 charge caught",
+        "ok": true
+      },
+      {
+        "name": "A real, messy statement, the cancel steps opened by us, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We wrote a **sample three month statement**: 99 lines from a made-up bank, with **11 subscriptions hidden** among groceries, gas, rent, bills and store orders. We knew the right answer before we started. In **35 seconds** Claude found **all 11**, with nothing missed and nothing extra: **$150.86 a month, or $1,810.32 a year**, exact to the cent. It caught **both price rises** (Netflix from $15.49 to $17.99 and Hulu from $9.99 to $11.99) and the **free trial** that charged $0.00 one month and $12.99 the next. It decoded the odd names: \"PF CLUB FEES\" is Planet Fitness, and it said \"APPLE.COM/BILL\" was likely storage or an app. It left out rent, power, phone and insurance, as the prompt asks. It also noticed that two of the subscriptions both include music, so we were paying twice. Its three most likely forgotten were the trial, the $2.99 Apple charge and a $4 news subscription, and it gave cancel steps for all 11. **Not checked:** our statement was invented and tidy, with one clear line for each charge. Real statements are messier. A subscription that charges once a year won't show up in three months, and Claude said so itself. We didn't open the cancel pages it pointed to.",
+    "tip": "**The tip:** paste at least three months. A price rise or a trial that turned into a charge only shows when Claude can compare one month with the next.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Find every subscription I forgot I'm paying for. Below is my bank statement for the last [number] months. List every subscription or membership that charges me again and again (leave out rent, utilities, phone and insurance). For each one give: the plain-English name, how it shows on the statement, what it costs a month now, what it costs a year, and a flag if the price went up (old price to new price) or if it started as a free trial and turned into a charge. Then give me: how many subscriptions you found, my total per month and per year, the 3 I'm most likely to have forgotten, and exactly where to go to cancel each one. My statement: [paste your statement or transactions here]",
+  "followups": [
+    {
+      "label": "How to cancel one",
+      "prompt": "Give me the exact steps to cancel [subscription], and anything I should do first, like using up credits or avoiding an early cancel fee.",
+      "note": "Claude gave cancel steps for all 11 in our run. We didn't open them. Not tried by us yet."
+    },
+    {
+      "label": "Find the yearly ones",
+      "prompt": "Here are 12 months of transactions: [paste them]. Find the subscriptions that only charge once a year.",
+      "note": "Three months can't show a yearly charge. Not tried by us yet."
+    },
+    {
+      "label": "Keep or cancel",
+      "prompt": "Go through my subscriptions one at a time. Ask me one question about each, then tell me my new monthly total for the ones I keep.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Get three months of transactions",
+      "detail": "Copy them from your bank's site or app as text."
+    },
+    {
+      "title": "Remove your details",
+      "detail": "Delete your name, address and full account number."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "An incognito chat is a good idea for bank data. Ours answered in 35 seconds."
+    },
+    {
+      "title": "Read the flags",
+      "detail": "Price rises, and free trials that turned into charges."
+    },
+    {
+      "title": "Cancel on the real site",
+      "detail": "Use each company's own site or app. Claude can't cancel anything for you."
+    }
+  ],
+  "safety": [
+    "**Take your details out first.** Delete your name, address and full account number before you paste, and use an incognito chat.",
+    "**Check the list against your statement.** Ours was a tidy sample. On a real one it can miss a charge, and it can't see yearly charges in three months.",
+    "**Claude can't cancel for you.** It tells you where to go. Check the steps on each company's own site, and watch for early cancel fees."
+  ],
+  "email": {
+    "tested": "We pasted a 99 line sample bank statement into Claude with 11 subscriptions hidden inside. It found all 11 in 35 seconds, $1,810 a year, and caught two price rises and a free trial that had started charging. The prompt is on your guide page: plan.signalservice.ai/cancel",
+    "safety": "We used a sample statement, so delete your name and account number before you paste yours.",
+    "question": "how many subscriptions do you think you have?"
+  },
+  "dm": {
+    "keyword": "CANCEL",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste a few months of your bank statement into Claude and it finds every subscription you're still paying for.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/cancel?utm_source=instagram&utm_medium=autodm&utm_campaign=cancel"
+  },
+  "hub": {
+    "date": "2026-12-22 19:30",
+    "title": "Find every subscription you forgot you're paying for",
+    "line": "One free prompt finds every subscription in your bank statement, and the ones that went up in price.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/536ddf44a544fe211f153c800eff5c5d203ecad1/reels/2026-12-22/cancel-cover.jpg",
+    "tags": "subscriptions cancel bank statement save money budget netflix hulu free trial recurring charges personal finance claude"
+  }
+}
