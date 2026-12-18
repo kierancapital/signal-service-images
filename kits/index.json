@@ -40,6 +40,14 @@
     "tags": "referral job search networking company careers get noticed duolingo data analyst hiring message outreach claude career"
   },
   {
+    "slug": "remote",
+    "date": "2026-12-29 19:30",
+    "title": "Find remote jobs that hire from any country",
+    "line": "One free prompt finds remote jobs that say they hire from your country or anywhere in the world.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/896298013a256d813d05c9c0aa5b1f69feed9866/reels/2026-12-29/remote-cover.jpg",
+    "tags": "remote jobs work from home worldwide anywhere global hire customer support dollars job search claude"
+  },
+  {
     "slug": "pitch",
     "date": "2026-12-29 14:30",
     "title": "Pitch your startup to 100 simulated investors",
