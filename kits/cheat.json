@@ -1,0 +1,114 @@
+{
+  "slug": "cheat",
+  "keyword": "CHEAT",
+  "name": "ChatGPT work codes guide",
+  "checked": "16 Dec 2026",
+  "description": "The work codes from the reel: paste one prompt into ChatGPT and it learns five short codes for work. /tldr sums up a long email, /reply writes the answer, /meeting sorts messy notes, /boss makes a message calm and professional, and /excel writes the formula.",
+  "page": {
+    "title": "Give ChatGPT five cheat codes for work",
+    "mark": "The work codes",
+    "sub": "One free prompt for ChatGPT from the reel. Paste it once and ChatGPT learns five codes for that chat: /tldr, /reply, /meeting, /boss and /excel. After that you start a message with a code and paste your text. The codes come from this prompt. They are not a hidden ChatGPT feature, and they last for the chat you paste it into.",
+    "prompt_how": "Paste this into a ChatGPT chat. There is nothing to fill in. When it replies \"Codes ready\", start a message with a code.",
+    "prompt_note": "You can put several codes in one message. It answers each one in order.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran all five ourselves, on the free plan",
+    "results": [
+      {
+        "name": "5 codes set up by one prompt, in about 8 seconds",
+        "ok": true
+      },
+      {
+        "name": "/tldr: a long email as 3 bullets, plus what to do and by when",
+        "ok": true
+      },
+      {
+        "name": "/meeting: messy notes sorted into decisions, a table of who does what, and open questions",
+        "ok": true
+      },
+      {
+        "name": "/boss made an annoyed message calm, and /excel wrote the formula",
+        "ok": true
+      },
+      {
+        "name": "The formula run in a real spreadsheet, and keeping the codes past one chat",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We pasted the prompt into a temporary ChatGPT chat on the **free plan** and got \"Codes ready\" in about 8 seconds. Then we ran all five codes in two messages, on made-up work text, and each message came back in **under 10 seconds**, so each code took roughly 2 to 3 seconds. **/tldr** turned a long expense policy email into 3 bullets and one line on what to do, and it was accurate. **/reply** wrote a reply of about 70 words to an unhappy customer. It promised a refund on the company's behalf, so check your own policy before you send one like it. **/meeting** turned messy notes into decisions, a table of 4 action items with owners, and 4 open questions. It flagged a vague date instead of guessing, with one small slip: it filed one to-do under decisions. **/boss** took \"I can't get the client deck done by tomorrow because sales still hasn't sent me the numbers\" and opened with \"I'm concerned about meeting tomorrow's deadline, as I'm still waiting on the figures from Sales and have three other priorities due.\" **/excel** wrote one SUMIFS formula to add up a column only where another column says Paid and the date is in one month. We read the formula and it is correct. **Not checked:** we didn't run the formula in a real spreadsheet, and we didn't click send on anything. The codes last for one chat. To keep them longer you could paste the prompt into ChatGPT's custom instructions or a project, which we didn't try.",
+    "tip": "**The tip:** keep the prompt in your notes app. A new chat forgets the codes, so you paste it again each time.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "From now on in this chat you have 5 work codes. When a message starts with a code, do only that job, keep it short, and start the answer with the code in bold. /tldr = summarize the text in 3 bullets, then one line: what I need to do and by when. /reply = write a ready-to-send reply in under 80 words, friendly and professional. /meeting = turn messy notes into decisions, action items (owner and date) and open questions. /boss = rewrite my message to my manager so it sounds calm, confident and solution-focused, under 60 words. /excel = give me the exact Excel formula for what I describe, then one line on where to put it. If a message has several codes, answer each one in order. Reply \"Codes ready\" and list the five codes.",
+  "followups": [
+    {
+      "label": "Sum up a long email",
+      "prompt": "/tldr [paste the email]",
+      "note": "We ran this on a long expense policy email. It gave 3 bullets and what to do."
+    },
+    {
+      "label": "Sort out meeting notes",
+      "prompt": "/meeting [paste your notes]",
+      "note": "We ran this on messy launch notes. It made a table of who does what."
+    },
+    {
+      "label": "Say it calmly",
+      "prompt": "/boss [what you really want to say]",
+      "note": "We ran this on an annoyed message about a late deck. It came out calm and under 60 words."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Open ChatGPT",
+      "detail": "The free plan did all five for us."
+    },
+    {
+      "title": "Paste the prompt once",
+      "detail": "It replies \"Codes ready\" and lists the five codes."
+    },
+    {
+      "title": "Start a message with a code",
+      "detail": "/tldr, /reply, /meeting, /boss or /excel, then your text."
+    },
+    {
+      "title": "Read it before you send it",
+      "detail": "Check names, dates and anything it promises on your behalf."
+    },
+    {
+      "title": "Paste the prompt again next time",
+      "detail": "The codes only last for that one chat."
+    }
+  ],
+  "safety": [
+    "**The codes come from the prompt.** They are not built into ChatGPT, and they last for one chat.",
+    "**Read before you send.** Our /reply promised a refund by itself, and /meeting filed one item in the wrong place. Check the result.",
+    "**Mind what you paste.** Don't paste confidential work documents or other people's personal details into a chat unless your employer allows it."
+  ],
+  "email": {
+    "tested": "We set up five work codes in ChatGPT with one prompt and ran all five on the free plan. Each answered in about 3 seconds, and /boss turned an annoyed message calm and professional. The codes are on your guide page: plan.signalservice.ai/cheat",
+    "safety": "The codes last for one chat, so paste the prompt again next time, and read each result before you send it.",
+    "question": "which code will you use first?"
+  },
+  "dm": {
+    "keyword": "CHEAT",
+    "replies": [
+      "Sent! Check your DMs for the codes.",
+      "Done, the codes are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are the five free work codes for ChatGPT: paste one prompt, then type a short code like /tldr or /boss and it does the job.\nTap below.",
+    "button": "Get the codes",
+    "link": "https://plan.signalservice.ai/cheat?utm_source=instagram&utm_medium=autodm&utm_campaign=cheat"
+  },
+  "hub": {
+    "date": "2026-12-21 19:30",
+    "title": "Give ChatGPT five cheat codes for work",
+    "line": "One free ChatGPT prompt adds five work codes: /tldr, /reply, /meeting, /boss and /excel.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/903a520900ef22a035503210efbdd05327d12e49/reels/2026-12-21/cheat-cover.jpg",
+    "tags": "chatgpt cheat codes work productivity email summary meeting notes excel formula boss reply office job prompt"
+  }
+}
