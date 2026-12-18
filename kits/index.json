@@ -136,6 +136,14 @@
     "tags": "ai badge badges certificate free course resume cv google microsoft amazon aws cisco salesforce openai anthropic learn skills career"
   },
   {
+    "slug": "cancel",
+    "date": "2026-12-22 19:30",
+    "title": "Find every subscription you forgot you're paying for",
+    "line": "One free prompt finds every subscription in your bank statement, and the ones that went up in price.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/536ddf44a544fe211f153c800eff5c5d203ecad1/reels/2026-12-22/cancel-cover.jpg",
+    "tags": "subscriptions cancel bank statement save money budget netflix hulu free trial recurring charges personal finance claude"
+  },
+  {
     "slug": "offer",
     "date": "2026-12-22 14:30",
     "title": "Check your job offer against what the job really pays",
