@@ -1,0 +1,114 @@
+{
+  "slug": "badge",
+  "keyword": "BADGE",
+  "name": "Seven free AI badges guide",
+  "checked": "16 Dec 2026",
+  "description": "The list from the reel: seven free AI courses from Salesforce, Google, OpenAI, Anthropic, Cisco, Microsoft and Amazon that each end in a badge for your resume, plus one prompt that has Claude plan your week, one a day, around your job.",
+  "page": {
+    "title": "Earn seven free AI badges for your resume, one for every day of the week",
+    "mark": "The badge week",
+    "sub": "The free list from the reel, plus one prompt. Seven companies run short online AI courses that end in a badge, and every one is free: Salesforce, Google, OpenAI, Anthropic, Cisco, Microsoft and Amazon Web Services. The prompt has Claude plan your week. Tell it your job and it picks a course from each company, one a day, opens each official page, and writes the resume line for each badge. A badge shows you finished a course. It is not a certification.",
+    "prompt_how": "Paste this into a Claude chat. Change the job in square brackets. Claude searches the web by itself.",
+    "prompt_note": "Claude picks its own seven, and they may not be the same as ours. Our seven are listed under what we checked.",
+    "tested_label": "what we checked",
+    "tested_title": "We opened all seven pages ourselves",
+    "results": [
+      {
+        "name": "Seven free badges from seven companies, each page opened by us",
+        "ok": true
+      },
+      {
+        "name": "Where the page shows a time: from about 20 minutes (Salesforce) to 6 hours (Cisco)",
+        "ok": true
+      },
+      {
+        "name": "Claude's 7 day plan for a customer service rep, in about two and a half minutes",
+        "ok": true
+      },
+      {
+        "name": "Days 1 and 2 of Claude's plan opened by us: both matched",
+        "ok": true
+      },
+      {
+        "name": "Any course started or finished by us, the IBM course Claude picked, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "**The seven we opened.** **Salesforce** Trailhead: Generative AI Basics, or Agentforce for Service, about **20 minutes** each, with a badge. **Google**: Introduction to Generative AI, **45 minutes**, with a badge. **OpenAI** Academy: AI Foundations, **60 to 75 minutes**, with a badge if you score 80% or higher. **Anthropic** (Claude Academy): AI Fluency: Framework and foundations, **4 hours**, with a completion badge. **Cisco** Networking Academy: Introduction to Modern AI, **6 hours**, marked FREE on the page, with a Cisco badge. **Microsoft** Learn: its training is \"free and available to anyone\" and you get an achievement badge on your profile (one path we opened runs 4 hours 14 minutes). **Amazon** (AWS Educate): Introduction to Generative AI, free, with a training badge when you pass the test at the end (the page didn't show how long it takes). **Then the prompt.** We asked as a made-up customer service rep at a home internet company in Tampa. In about two and a half minutes Claude planned **seven badges from seven companies**, about 21 hours by its own count, with a resume line for each and a line on why it helps in that job. We opened its day 1 and day 2 pages (OpenAI and Salesforce) and both matched. **What went wrong:** its day 7 pick was an IBM course whose link sent us to IBM's general catalog, and we couldn't find the course, so we left IBM off our list. Its Anthropic link was an old one that forwards to Claude Academy. It didn't pick Amazon. **Not checked:** we didn't start or finish any course, and we haven't earned any of these badges. The Google and Salesforce course pages don't say free themselves. That comes from each company's own home or help page.",
+    "tip": "**The tip:** if Claude picks a course you can't open, swap in one from our seven.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I work as a [your job]. Build me a 7-day plan to earn one free AI badge or certificate a day that I can put on my resume. Search the web and open each official course page. Only use courses where the official page says they are free and give a badge, certificate or completion badge, and that take about a day or less. No two from the same company. Pick the ones most useful for my job. For each day give: the course name, who issues it, the link, how long the page says it takes, what you get at the end, and one line on how it helps in my job. Then give me a table with the total hours, and the exact resume line to add for each badge. Leave out anything that costs money or that you could not open, and tell me what you left out and why.",
+  "followups": [
+    {
+      "label": "Swap one course",
+      "prompt": "Replace day [number] with a different free course from a company that is not already in my plan. Open its official page first and quote the line that says it is free and what I get at the end.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Double check the plan",
+      "prompt": "For each course in my plan, open the official page again and tell me: is the link still live, does the page say it is free, and what exactly do I get at the end? Mark any you could not open.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "My resume section",
+      "prompt": "Write the section for my resume with these badges under the heading Professional Development & Badges. Only include the ones I tell you I finished: [list them].",
+      "note": "Claude suggested that heading in our run. Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Put your job in the brackets",
+      "detail": "Claude picks the course from each company that fits your work."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "It opens the official pages and plans one course a day."
+    },
+    {
+      "title": "Open each course page",
+      "detail": "Check it is free and what you get at the end before you start."
+    },
+    {
+      "title": "Make the free accounts",
+      "detail": "Each site needs a free sign-up. OpenAI Academy needs a ChatGPT account."
+    },
+    {
+      "title": "Add each badge when you finish",
+      "detail": "Use the resume line Claude wrote, under a badges or professional development heading."
+    }
+  ],
+  "safety": [
+    "**A badge is not a certification.** It shows you finished a short course. OpenAI says in writing that its badges are not certifications, so list them as badges.",
+    "**Free, with a free account.** We saw no payment on any page we opened, but each site needs a sign-up.",
+    "**We haven't taken the courses.** We opened the pages to check they are free and what you get. We didn't start or finish one."
+  ],
+  "email": {
+    "tested": "We opened seven free AI courses that each end in a badge, from Salesforce, Google, OpenAI, Anthropic, Cisco, Microsoft and Amazon. Then Claude planned the week around one job in under three minutes. The list and the prompt are on your guide page: plan.signalservice.ai/badge",
+    "safety": "A badge shows you finished a course. It isn't a certification.",
+    "question": "which badge are you starting with?"
+  },
+  "dm": {
+    "keyword": "BADGE",
+    "replies": [
+      "Sent! Check your DMs for the list.",
+      "Done, the list is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free list: seven AI badges for your resume, plus the prompt that has Claude plan your week around your job.\nTap below.",
+    "button": "Get the list",
+    "link": "https://plan.signalservice.ai/badge?utm_source=instagram&utm_medium=autodm&utm_campaign=badge"
+  },
+  "hub": {
+    "date": "2026-12-23 14:30",
+    "title": "Earn seven free AI badges for your resume, one for every day of the week",
+    "line": "Seven free AI badges from seven companies, and one prompt that plans your week, one a day.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/08298a7c81614723924e0c63a4251fe37613eb4d/reels/2026-12-23/badge-cover.jpg",
+    "tags": "ai badge badges certificate free course resume cv google microsoft amazon aws cisco salesforce openai anthropic learn skills career"
+  }
+}
