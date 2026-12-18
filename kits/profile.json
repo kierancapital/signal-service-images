@@ -1,0 +1,114 @@
+{
+  "slug": "profile",
+  "keyword": "PROFILE",
+  "name": "LinkedIn profile test guide",
+  "checked": "16 Dec 2026",
+  "description": "The profile prompt from the reel: paste your LinkedIn profile as text and Claude plays 100 simulated recruiters who each give it 8 seconds, counts who would message you, rewrites your headline and tests it again.",
+  "page": {
+    "title": "Test your LinkedIn profile on 100 simulated recruiters",
+    "mark": "The 8 second test",
+    "sub": "One free prompt from the reel. Paste your profile in as plain text and say which jobs you want. Claude plays 100 recruiters, hiring managers and founders who each give your profile 8 seconds, counts how many would message you and why the rest skip, rewrites your headline and the first two lines of your About, then runs the same 100 again. The recruiters are simulated.",
+    "prompt_how": "Paste this into a Claude chat. Change the two parts in square brackets: the jobs you want, and your profile.",
+    "prompt_note": "Copy your headline, About, experience and skills from your own profile and paste them in as text. Claude doesn't open LinkedIn.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on an ordinary analyst's profile",
+    "results": [
+      {
+        "name": "Before: 21 of 100 simulated recruiters would message",
+        "ok": true
+      },
+      {
+        "name": "The top reason to skip, from 31 of them: no sign of seniority or results",
+        "ok": true
+      },
+      {
+        "name": "After the rewrite: 50 of 100, once you add one real number",
+        "ok": true
+      },
+      {
+        "name": "Both rounds finished in under 60 seconds",
+        "ok": true
+      },
+      {
+        "name": "Real recruiters, and the follow-ups",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We wrote a made-up profile for an **operations analyst in Chicago**, with an ordinary headline (job title, Excel, Team Player) and a generic About. Claude played **30 agency recruiters, 30 in-house recruiters, 25 hiring managers and 15 startup founders**. First round: **21 would message, 79 would skip**. Of the 79, **31** said there was no sign of seniority or results, **22** said the About opens with generic phrases and **14** said the headline reads as junior. One hiring manager's line: \"'Hardworking and detail-oriented' tells me nothing. What did they actually improve?\" Claude rewrote the headline around 7 years in freight and medical supply operations, opened the About with \"I make freight and supply operations run tighter\", and ran the same 100 again: **50 would message**. Both rounds took under 60 seconds. **The catch:** the rewrite leaves a bracket for one real result, and the 50 assumes you fill it in. Claude said: \"Without a number, the total drops to roughly 41 out of 100.\" **To be clear:** this is a simulation. Claude said the counts are its own calls, not real data. We didn't check how real recruiters behave, and nothing was opened or changed on LinkedIn.",
+    "tip": "**The tip:** have one real number ready, like a cost you cut or a time you saved. It was worth about 9 more messages in our run.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Test my LinkedIn profile on 100 fake recruiters. Play 100 different recruiters scrolling LinkedIn, each giving my profile 8 seconds before deciding: message me or skip. Mix them realistically for the jobs I want (agency recruiters, in-house recruiters, hiring managers, startup founders). The jobs I want: [job titles and city or remote]. Then: 1) Count how many of the 100 would message me and how many would skip, split by recruiter type. 2) Give the top three reasons for a skip, with how many recruiters gave each. 3) Rewrite my headline and the first two lines of my About so they pass the 8-second test. 4) Run the same 100 recruiters again on the rewritten profile and count again. End with a before-and-after table. My profile: [paste your headline, About, experience and skills].",
+  "followups": [
+    {
+      "label": "Add my real number",
+      "prompt": "Here is the real result for the bracket in your rewrite: [your number and what it measures]. Put it in, then run the same 100 recruiters again and count.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Rewrite my experience",
+      "prompt": "Rewrite my experience bullet points so each one leads with a result. Only use facts from my profile, and write [ADD] wherever you need a number from me.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Test another job",
+      "prompt": "Run the same test again on my rewritten profile, for these jobs instead: [job titles and city or remote].",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Copy your profile as text",
+      "detail": "Headline, About, experience and skills, from your own profile."
+    },
+    {
+      "title": "Fill in the jobs you want",
+      "detail": "Job titles, and a city or remote."
+    },
+    {
+      "title": "Paste it into Claude",
+      "detail": "It runs both rounds in one reply. Ours took under 60 seconds."
+    },
+    {
+      "title": "Read why they skipped",
+      "detail": "The top three reasons tell you what to fix first."
+    },
+    {
+      "title": "Add your real number",
+      "detail": "Fill the bracket in the rewrite with a true result before you use it."
+    }
+  ],
+  "safety": [
+    "**The recruiters are simulated.** Claude plays them. Real recruiters may react differently.",
+    "**Only true details.** Fill the brackets with real results. Never add a number you can't back up in an interview.",
+    "**You make the changes.** Claude writes the new headline and About. Nothing is changed on LinkedIn until you paste it in yourself."
+  ],
+  "email": {
+    "tested": "We tested an ordinary analyst's profile on 100 simulated recruiters. 21 would message. After Claude rewrote the headline, 50 would. The prompt is on your guide page: plan.signalservice.ai/profile",
+    "safety": "The recruiters are simulated, and the rewrite needs one real number from you.",
+    "question": "what job are you trying to get messages for?"
+  },
+  "dm": {
+    "keyword": "PROFILE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free profile prompt: paste your LinkedIn profile into Claude and it tests it on 100 simulated recruiters, then rewrites your headline.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/profile?utm_source=instagram&utm_medium=autodm&utm_campaign=profile"
+  },
+  "hub": {
+    "date": "2026-12-25 14:30",
+    "title": "Test your LinkedIn profile on 100 simulated recruiters",
+    "line": "One free prompt tests your LinkedIn profile on 100 simulated recruiters and rewrites your headline.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/aee52fd1e59ab3a202f92cd989ba34581c12709e/reels/2026-12-25/profile-cover.jpg",
+    "tags": "linkedin profile headline recruiters job search career resume hiring manager about section claude jobs"
+  }
+}
