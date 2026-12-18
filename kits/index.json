@@ -120,6 +120,14 @@
     "tags": "job fit score resume apply job search postings accountant requirements skills career cover letter claude hiring"
   },
   {
+    "slug": "card",
+    "date": "2026-12-23 19:30",
+    "title": "Find out what your old Pokémon cards are worth",
+    "line": "One free prompt looks up recent sold prices for your Pokémon cards and totals the collection.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/138d2dfd07771d67cdbe4792d63933c746a6f3c5/reels/2026-12-23/card-cover.jpg",
+    "tags": "pokemon pokémon cards card value worth price collection charizard umbreon grading psa tcg sell cards claude"
+  },
+  {
     "slug": "badge",
     "date": "2026-12-23 14:30",
     "title": "Earn seven free AI badges for your resume, one for every day of the week",
