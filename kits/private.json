@@ -1,0 +1,114 @@
+{
+  "slug": "private",
+  "keyword": "PRIVATE",
+  "name": "ChatGPT privacy codes guide",
+  "checked": "16 Dec 2026",
+  "description": "The privacy guide from the reel: where the switch is that stops ChatGPT using your chats for training, plus one prompt that gives ChatGPT five privacy codes, like /scrub, which strips personal details out of any text before you share it.",
+  "page": {
+    "title": "Stop ChatGPT training on your chats, and add 5 privacy codes",
+    "mark": "The privacy codes",
+    "sub": "Two things from the reel, both free. First, the switch: in ChatGPT, open Settings, then Data controls, and turn off \"Improve the model for everyone\". Second, one prompt for ChatGPT that sets up five codes: /scrub, /fake, /policy, /footprint and /optout. The codes come from the prompt. They are not a hidden ChatGPT feature, and they last for the chat you paste it into.",
+    "prompt_how": "Flip the switch first: Settings, then Data controls, then turn off \"Improve the model for everyone\". Then paste this into a ChatGPT chat. There is nothing to fill in.",
+    "prompt_note": "ChatGPT replies \"Codes ready\". After that, start a message with a code.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran all five codes ourselves, on the free plan",
+    "results": [
+      {
+        "name": "The training switch: under Settings, Data controls, and it was on in the free account we looked at",
+        "ok": true
+      },
+      {
+        "name": "/scrub removed 7 of 7 personal details from a sample medical letter",
+        "ok": true
+      },
+      {
+        "name": "/optout listed 5 data broker sites with steps to get removed",
+        "ok": true
+      },
+      {
+        "name": "/fake, /policy and /footprint each did their job",
+        "ok": true
+      },
+      {
+        "name": "The removal steps checked on each broker's own site, and other account types",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "**The switch.** In the free account we looked at, Settings, then Data controls, shows \"Improve the model for everyone\", described as \"Control whether your chats are used for model training\". It was **on**, and as far as we know nobody had ever changed it. We only looked. We didn't change any setting. **The codes.** We pasted the prompt into a temporary chat on the free plan and got \"Codes ready\" in a few seconds. **/scrub** on a made-up medical letter caught **7 of 7** personal details (name, date of birth, insurance ID, employer, phone, email and address), swapped each for a tag like [INSURANCE MEMBER ID], and listed what it removed. **/fake** made a table of clearly fake sign-up details and warned not to use them for identity checks, payments or anything legal. **/policy** read a made-up privacy policy and pulled out what it collects, who it shares with, that it keeps data up to 7 years, and the one setting to change. Those three came back in under 10 seconds. **/footprint** gave a 5 step checklist to see what is public about you. **/optout** searched the web and listed **5 data broker sites** (Whitepages, Spokeo, BeenVerified, PeopleFinders and Radaris) with removal steps and a tick-box tracker, in about 26 seconds. **Not checked:** we didn't test the removal steps on each broker's site, and those change often. We didn't confirm the default setting for every kind of account, and work accounts differ. ChatGPT's temporary chat screen says \"we may keep a copy of this chat for up to 30 days.\"",
+    "tip": "**The tip:** use /scrub before you paste a letter, an email or a screenshot's text anywhere public. It lists what it took out, so you can check nothing was missed.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "From now on in this chat you have 5 privacy codes. When a message starts with a code, do only that job, keep it short, and start the answer with the code in bold. /scrub = rewrite the text I paste with every personal detail (names, emails, phone numbers, addresses, account or ID numbers, dates of birth, employer) replaced by placeholders like [NAME], then list what you removed. /fake = invent realistic fake details I can use instead of my real ones for sign-ups (name, burner email idea, US phone format, address format), clearly marked as fake. /policy = read the privacy policy text I paste and give me: what they collect, who they share or sell it to, how long they keep it, and the one setting I should change, in plain English. /footprint = give me a step-by-step checklist to see what's public about me online (searches to run, sites to check), without searching for me yourself. /optout = list the main US data broker sites and the exact steps to request removal from each. If a message has several codes, answer each one in order. Reply \"Codes ready\" and list the five codes.",
+  "followups": [
+    {
+      "label": "Scrub a text",
+      "prompt": "/scrub [paste the text you want to share]",
+      "note": "We ran this on a made-up medical letter. It removed 7 of 7 details."
+    },
+    {
+      "label": "Read a privacy policy",
+      "prompt": "/policy [paste the privacy policy text]",
+      "note": "We ran this on a made-up policy. It answered in under 10 seconds."
+    },
+    {
+      "label": "Get off data broker sites",
+      "prompt": "/optout Start with the 5 that matter most.",
+      "note": "This is the message we sent. It listed five sites with steps."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Flip the switch",
+      "detail": "Settings, then Data controls, then turn off \"Improve the model for everyone\"."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "Into a ChatGPT chat. It replies \"Codes ready\"."
+    },
+    {
+      "title": "Start a message with a code",
+      "detail": "For example /scrub, then the text you want cleaned."
+    },
+    {
+      "title": "Check what it removed",
+      "detail": "/scrub lists every detail it took out. Read the result before you share it."
+    },
+    {
+      "title": "Paste the prompt again next time",
+      "detail": "The codes only last for that one chat."
+    }
+  ],
+  "safety": [
+    "**What you paste still goes to ChatGPT.** /scrub cleans a text before you share it somewhere else. Even a temporary chat can be kept for up to 30 days.",
+    "**/fake is for small sign-ups only**, like store Wi-Fi or a coupon list. Never use fake details for identity checks, payments or anything legal, and know that some sites' terms don't allow them.",
+    "**Check the removal steps yourself.** Data broker sites change their forms often, and we didn't test the steps on each site."
+  ],
+  "email": {
+    "tested": "We found the switch that controls whether your ChatGPT chats are used for training, and tested five privacy codes on the free plan. /scrub removed 7 of 7 personal details from a sample letter. The codes are on your guide page: plan.signalservice.ai/private",
+    "safety": "The codes come from our prompt and last for one chat. What you paste still goes to ChatGPT.",
+    "question": "which code will you use first?"
+  },
+  "dm": {
+    "keyword": "PRIVATE",
+    "replies": [
+      "Sent! Check your DMs for the codes.",
+      "Done, the codes are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are the five free privacy codes for ChatGPT, plus where to find the switch that stops your chats being used for training.\nTap below.",
+    "button": "Get the codes",
+    "link": "https://plan.signalservice.ai/private?utm_source=instagram&utm_medium=autodm&utm_campaign=private"
+  },
+  "hub": {
+    "date": "2026-12-24 19:30",
+    "title": "Stop ChatGPT training on your chats, and add 5 privacy codes",
+    "line": "The switch that stops ChatGPT training on your chats, and one free prompt with 5 privacy codes.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/9816868a04e340d93b04a87c78e2b118c1170019/reels/2026-12-24/private-cover.jpg",
+    "tags": "chatgpt privacy settings data controls training private codes scrub personal data opt out data brokers security temporary chat"
+  }
+}
