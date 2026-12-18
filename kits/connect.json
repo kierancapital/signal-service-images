@@ -1,0 +1,114 @@
+{
+  "slug": "connect",
+  "keyword": "CONNECT",
+  "name": "Claude connectors guide",
+  "checked": "16 Dec 2026",
+  "description": "The list from the reel: connectors let Claude work inside apps you already use, and Anthropic's pricing page ticks them on the free plan. Here are the steps to add one and the five we picked from the directory. We have not run these five ourselves yet.",
+  "page": {
+    "title": "Connect Claude's free plan to the apps you already use",
+    "mark": "The connector list",
+    "sub": "The list from the reel. Connectors let Claude work inside other apps, like Google Sheets, Slack, Canva and Figma, and Anthropic's own pricing page ticks Connectors on the Free plan. Below are the steps to add one and the five we picked from the directory. To be clear: we looked, and we did not connect or run any of them. Nothing on this page is a result of ours.",
+    "prompt_how": "There is no prompt for this one. In Claude, click Plugins, choose the Connectors filter, pick an app and click Add. The box below is our list of five to look for.",
+    "prompt_note": "A connector is a bridge to that company's own service, so each one needs an account with that company. We didn't check what those services cost.",
+    "tested_label": "what we checked",
+    "tested_title": "What we checked, by looking only",
+    "results": [
+      {
+        "name": "Anthropic's pricing page ticks Connectors on the Free plan",
+        "ok": true
+      },
+      {
+        "name": "The directory: past 2,100 listings and still loading when we stopped counting",
+        "ok": true
+      },
+      {
+        "name": "Where it is now: Plugins, then the Connectors filter, then Add",
+        "ok": true
+      },
+      {
+        "name": "The free plan allows one custom connector (Anthropic's help page)",
+        "ok": true
+      },
+      {
+        "name": "Connecting or running any connector, these five included, and what each service costs",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We looked at the connector directory inside Claude and at Anthropic's public pricing and help pages. **We connected nothing and ran nothing.** The directory now lives under **Plugins**, with filters for All, Connectors and Skills and an Add button. It has sections for most used, trending and new, and 20 categories. The most used list included Google Sheets, Microsoft 365, Canva, Slack, Google Docs, Figma, Google Slides and HubSpot. We scrolled past **2,100 listings** and it was still loading, so we don't have an exact total. About two thirds were tagged as community-built. On Anthropic's pricing page, the row \"Connectors\" has a tick under **Free**. The help page adds that custom connectors are available on every plan and \"Free users are limited to one custom connector.\" **The five we picked** come from the directory's own descriptions only: one cleans background noise out of audio, one compares prices across stores like Amazon, Walmart and Target, two are for search visibility, and one is for YouTube research. They do jobs people often pay a separate tool for. **We can't say they replace a paid app.** We haven't run them, each needs its own account, and we didn't check their prices. At least one of the five sells paid plans of its own.",
+    "tip": "**The tip:** start with a connector for an app you already have an account with. Each one needs its own.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "FIVE CONNECTORS WE PICKED\n(From the directory's own descriptions. We have not run these ourselves yet.)\n\n1. Voice Cleaner (MegaScenes): removes background noise from the speech in an audio or video file.\n2. Shopping by Supraise: shop Amazon, Walmart, Target, Best Buy and more in one place, and compare prices.\n3. Rampify: SEO and AI search visibility, with site audits, keyword research and Search Console insights.\n4. Google Search Console by PaidSync.ai: why pages are not on Google, which searches are losing clicks, and fixes for titles and descriptions.\n5. vidIQ: YouTube keywords, outlier videos, competitors, titles and scripts.\n\nHOW TO ADD ONE\n1. Open Claude and click Plugins.\n2. Choose the Connectors filter.\n3. Find the app and click Add.\n4. Each one needs an account with that company.",
+  "followups": [
+    {
+      "label": "Clean up a recording",
+      "prompt": "Use Voice Cleaner to remove the background noise from this recording: [attach your audio or video file].",
+      "note": "An example of what to ask once it is connected. Not tried by us yet."
+    },
+    {
+      "label": "Compare prices",
+      "prompt": "Use Shopping by Supraise to compare the price of [product] across the stores it covers, and show me the cheapest one with the link.",
+      "note": "An example of what to ask once it is connected. Not tried by us yet."
+    },
+    {
+      "label": "Check my website",
+      "prompt": "Use Rampify to audit [your website] and list the three fixes that matter most.",
+      "note": "An example of what to ask once it is connected. Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Add a connector in five steps",
+  "checklist": [
+    {
+      "title": "Open Claude",
+      "detail": "The free plan has connectors, according to Anthropic's pricing page."
+    },
+    {
+      "title": "Click Plugins",
+      "detail": "The connector directory moved there."
+    },
+    {
+      "title": "Choose the Connectors filter",
+      "detail": "Browse most used, trending, new, or the 20 categories."
+    },
+    {
+      "title": "Pick an app and click Add",
+      "detail": "You need an account with that app's company."
+    },
+    {
+      "title": "Check what it costs",
+      "detail": "Look at that company's own pricing before you rely on it."
+    }
+  ],
+  "safety": [
+    "**We have not run these five.** The list comes from the directory's own descriptions. We connected nothing.",
+    "**Each app needs its own account and may charge.** Connectors are on Claude's free plan. The service behind each one sets its own prices.",
+    "**Only connect apps you trust.** About two thirds of the listings we saw are community-built."
+  ],
+  "email": {
+    "tested": "Anthropic's pricing page ticks Connectors on Claude's free plan, and we scrolled past 2,100 listings in the directory. We picked five and wrote down the steps to add one. We haven't run those five ourselves yet. The list is on your guide page: plan.signalservice.ai/connect",
+    "safety": "Each app still needs its own account, and we haven't run these five ourselves.",
+    "question": "which app would you connect first?"
+  },
+  "dm": {
+    "keyword": "CONNECT",
+    "replies": [
+      "Sent! Check your DMs for the list.",
+      "Done, the list is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's our list: five Claude connectors we picked, and the steps to add one on the free plan. We haven't run these five ourselves yet.\nTap below.",
+    "button": "Get the list",
+    "link": "https://plan.signalservice.ai/connect?utm_source=instagram&utm_medium=autodm&utm_campaign=connect"
+  },
+  "hub": {
+    "date": "2026-12-27 19:30",
+    "title": "Connect Claude's free plan to the apps you already use",
+    "line": "How to add a connector on Claude's free plan, and five we picked from the directory (not run by us).",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/282830ec988b4e5d1ff4fa82712c017eab1fff63/reels/2026-12-27/connect-cover.jpg",
+    "tags": "claude connectors plugins free plan apps google sheets slack canva figma integrations connect tools mcp directory"
+  }
+}
