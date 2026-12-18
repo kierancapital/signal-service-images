@@ -1,5 +1,13 @@
 [
   {
+    "slug": "backtest",
+    "date": "2027-01-01 19:30",
+    "title": "Test a trading rule on ten years of real prices",
+    "line": "One free prompt for Claude Code tests a trading rule on ten years of real prices, on paper.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/b749f6da4b6751eb944a784c1bfbf74eafe73373/reels/2027-01-01/backtest-cover.jpg",
+    "tags": "backtest trading strategy stocks investing s&p 500 moving average rule test claude code paper"
+  },
+  {
     "slug": "team",
     "date": "2026-12-31 14:30",
     "title": "Make Claude your whole marketing team for a week",
