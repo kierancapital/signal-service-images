@@ -98,6 +98,13 @@ details.code pre{margin:0;background:var(--ink);color:#F3F0E8;font-family:var(--
 .copy.light{background:var(--white);color:var(--ink);border:2.5px solid var(--ink);padding:6px 12px}
 .copy.light.done{background:var(--green)}
 [hidden]{display:none!important}
+
+/* beehiiv pop-up: soft dim at once, then the frame fades and rises in when it has loaded (2026-12-20) */
+.recs-box{background:rgba(17,17,17,.14) !important;transition:background .35s ease}
+.recs-box.recs-in{background:transparent !important}
+.recs-frame{opacity:0;transform:scale(.985);transition:opacity .32s ease,transform .38s cubic-bezier(.2,.8,.2,1)}
+.recs-in .recs-frame{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.recs-box,.recs-frame{transition:none}.recs-frame{transform:none}}
 </style>
 </head>
 <body>
@@ -405,6 +412,23 @@ function openRecs(email){
 // Start loading beehiiv's script when someone taps into the email box, so it is ready by the time the sign-up succeeds.
 // People who only look at the page, and return visits that skip the email box, never load it.
 if (RECS_ON) $("email").addEventListener("focus", loadRecs, {once: true});
+// 2026-12-20 (Kieran: "it didn't load that quick, the animation wasn't that great"). beehiiv's script drops a full-screen frame onto
+// this page with no transition, so it sat blank and then snapped in. The frame's CONTENTS are beehiiv's (another site: its label,
+// wording and buttons cannot be changed from here), but the box that holds the frame is on this page. So: the moment it is added the
+// page dims softly (instant feedback), and the pop-up fades in once its frame has actually loaded. Fallback: shown after 2.5 s anyway.
+if (RECS_ON) new MutationObserver((muts, obs) => {
+  const box = document.querySelector('[id^="beehiiv-"][id$="-recommendations"]');
+  if (!box) return;
+  obs.disconnect();
+  const frame = box.querySelector("iframe");
+  if (!frame) return; // beehiiv's older in-page version: leave it alone
+  box.classList.add("recs-box");
+  frame.classList.add("recs-frame");
+  let shown = false;
+  const show = () => { if (shown) return; shown = true; requestAnimationFrame(() => box.classList.add("recs-in")); };
+  frame.addEventListener("load", () => setTimeout(show, 120), {once: true});
+  setTimeout(show, 2500);
+}).observe(document.body, {childList: true});
 
 async function send(){
   const email = $("email").value.trim();
