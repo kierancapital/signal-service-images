@@ -73,6 +73,7 @@ ul.check li.on .box{background:var(--green)}
 ul.check li.on .box:after{content:"";width:12px;height:7px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(-45deg) translate(1px,-1px)}
 ul.check b{display:block;font-weight:800;letter-spacing:-0.01em}
 ul.check small{display:block;color:var(--ink2);font-size:14px}
+ul.check .aff{color:var(--grey);font-size:12px}
 ul.found{list-style:none;display:flex;flex-direction:column;gap:8px;margin:2px 0 12px;padding:0}
 ul.found li{display:flex;align-items:center;gap:10px;font-weight:700}
 ul.found em{font-style:normal;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;border:2px solid var(--ink);border-radius:999px;padding:2px 8px}
@@ -466,6 +467,26 @@ document.querySelectorAll(".copy[data-copy]").forEach((b) => b.addEventListener(
 }));
 document.querySelectorAll("#check li").forEach((li) => li.addEventListener("click", () => li.classList.toggle("on")));
 $("lib-retry").addEventListener("click", (e) => { e.preventDefault(); loadLibrary(); });
+// Affiliate links (2026-12-20, Kieran's OK): the first time a checklist step names one of these tools, the name becomes our
+// tracking link with a small grey "(affiliate link)" beside it (UK ad rules and the programmes' terms need that note).
+// Add a tool here when its programme accepts us; the guides only need to name the tool in a checklist step.
+// Rules and the list of placements: 01 Process/Affiliate Programmes.md.
+const AFFILIATES = {
+  "CapCut": "https://capcutaffiliateprogram.pxf.io/c/8491238/1876054/22474",
+  "Shopify": "https://shopify.pxf.io/c/8491238/1061744/13624",
+};
+Object.entries(AFFILIATES).forEach(([name, url]) => {
+  const walker = document.createTreeWalker($("check"), NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const n = walker.currentNode, i = n.textContent.indexOf(name);
+    if (i < 0 || !n.parentNode.closest("small") || n.parentNode.closest("a, button")) continue;
+    const a = document.createElement("a"); a.href = url; a.textContent = name; a.target = "_blank"; a.rel = "sponsored noopener"; a.style.fontWeight = "700";
+    a.addEventListener("click", (e) => e.stopPropagation());
+    const tag = document.createElement("span"); tag.className = "aff"; tag.textContent = " (affiliate link)";
+    const frag = document.createDocumentFragment(); frag.append(n.textContent.slice(0, i), a, tag, n.textContent.slice(i + name.length));
+    n.replaceWith(frag); break;
+  }
+});
 // Web addresses written in a kit's notes and checklist (e.g. claude.com/claude-in-chrome) become tappable links. Prompts are left alone.
 document.querySelectorAll("#kit .note, #kit #check").forEach((root) => {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nodes = [];
