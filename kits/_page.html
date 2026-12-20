@@ -386,6 +386,11 @@ function loadRecs(){
   s.src = "https://subscribe-forms.beehiiv.com/recommendations.js?_bhpid=" + encodeURIComponent(BEEHIIV_PUB) + "&v=1";
   s.setAttribute("data-beehiiv-recommendations-widget", ""); // beehiiv's script finds itself by this attribute
   document.head.appendChild(s);
+  // 2026-12-20 (Kieran: the pop-up "didn't load that quick"): open the connection to the site beehiiv's pop-up frame comes from
+  // while the reader is still typing, so the frame has less to wait for when the sign-up succeeds. beehiiv's frame itself is not changed.
+  ["https://www.signalservice.ai", "https://subscribe-forms.beehiiv.com"].forEach(h => {
+    const l = document.createElement("link"); l.rel = "preconnect"; l.href = h; document.head.appendChild(l);
+  });
 }
 function openRecs(email){
   if (!RECS_ON || !RELAY_URL) return;
