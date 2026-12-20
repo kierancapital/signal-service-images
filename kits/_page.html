@@ -73,7 +73,8 @@ ul.check li.on .box{background:var(--green)}
 ul.check li.on .box:after{content:"";width:12px;height:7px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(-45deg) translate(1px,-1px)}
 ul.check b{display:block;font-weight:800;letter-spacing:-0.01em}
 ul.check small{display:block;color:var(--ink2);font-size:14px}
-ul.check .aff{color:var(--grey);font-size:12px}
+ul.check .aff{color:var(--grey);font-size:11px;margin-left:1px}
+.aff-note{color:var(--grey);font-size:11px;text-align:right;margin:10px 0 0}
 ul.found{list-style:none;display:flex;flex-direction:column;gap:8px;margin:2px 0 12px;padding:0}
 ul.found li{display:flex;align-items:center;gap:10px;font-weight:700}
 ul.found em{font-style:normal;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;border:2px solid var(--ink);border-radius:999px;padding:2px 8px}
@@ -475,6 +476,7 @@ const AFFILIATES = {
   "CapCut": "https://capcutaffiliateprogram.pxf.io/c/8491238/1876054/22474",
   "Shopify": "https://shopify.pxf.io/c/8491238/1061744/13624",
 };
+let anyAff = false;
 Object.entries(AFFILIATES).forEach(([name, url]) => {
   const walker = document.createTreeWalker($("check"), NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
@@ -482,11 +484,13 @@ Object.entries(AFFILIATES).forEach(([name, url]) => {
     if (i < 0 || !n.parentNode.closest("small") || n.parentNode.closest("a, button")) continue;
     const a = document.createElement("a"); a.href = url; a.textContent = name; a.target = "_blank"; a.rel = "sponsored noopener"; a.style.fontWeight = "700";
     a.addEventListener("click", (e) => e.stopPropagation());
-    const tag = document.createElement("span"); tag.className = "aff"; tag.textContent = " (affiliate link)";
+    const tag = document.createElement("sup"); tag.className = "aff"; tag.textContent = "*"; anyAff = true;
     const frag = document.createDocumentFragment(); frag.append(n.textContent.slice(0, i), a, tag, n.textContent.slice(i + name.length));
     n.replaceWith(frag); break;
   }
 });
+// 2026-12-20 (Kieran): the note is a grey asterisk on the link, explained once in small grey type under the checklist.
+if (anyAff) { const p = document.createElement("p"); p.className = "aff-note"; p.textContent = "* Affiliate link: we may earn a small fee if you buy, at no cost to you."; $("check").after(p); }
 // Web addresses written in a kit's notes and checklist (e.g. claude.com/claude-in-chrome) become tappable links. Prompts are left alone.
 document.querySelectorAll("#kit .note, #kit #check").forEach((root) => {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nodes = [];
