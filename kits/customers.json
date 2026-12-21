@@ -68,7 +68,7 @@
     },
     {
       "title": "Add a mailbox to send from",
-      "detail": "Ideally a separate sending domain on Google Workspace (about $7 a month), warmed up for two weeks before any cold email. Only want the list? It can stop there and export it."
+      "detail": "Ideally a separate domain just for sending (you can buy one on Domain.com), set up on Google Workspace (about $7 a month) and warmed up for two weeks before any cold email. Only want the list? It can stop there and export it."
     },
     {
       "title": "Approve every email",
@@ -102,6 +102,9 @@
     "title": "A Claude agent that finds you customers",
     "line": "Finds businesses that need you, reads their sites, writes each one an email.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/4e553786c56770ad9805a22ec0492daa7511a610/reels/2026-11-18/customers-cover.jpg",
-    "tags": "customers clients leads sales cold email outreach lead generation small business freelancer agency sellbird harvey"
+    "tags": "customers clients leads sales cold email outreach lead generation small business freelancer agency sellbird harvey",
+    "again": [
+      "2026-12-23 22:00"
+    ]
   }
 }
