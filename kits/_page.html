@@ -15,90 +15,195 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-/* Kit page template (v5, 2026-11-11: the optional library section, each item with an optional note; v4, 2026-11-07). The reel look (Kieran, after seeing the newsletter look: "I actually preferred it"):
+/* v7, 2026-12-21. Kieran rejected v6 and v6.1 (rounded shadow cards, then glass and glows) as "AI generated". v7 is built from
+   measurements of signalservice.ai (white page, black Inter, flat #00D97E button) and apple.com (17px body at 1.47, #1D1D1F text,
+   #6E6E73 secondary, 600-weight headlines, flat #F5F5F7 tiles with 28px corners, pill buttons, no borders, no shadows, no glows).
+   Same HTML and layout as v5; only this style block changed. Old looks are in versions/.
+   Kit page template (v5, 2026-11-11: the optional library section, each item with an optional note; v4, 2026-11-07). The reel look (Kieran, after seeing the newsletter look: "I actually preferred it"):
    off-white page, black window bars, Signal green, red only for a mistake. The landing is just the title card with the email box
    ("I just want this CV check box and then email, where should we send it, below"); no prompt teaser, people know it from the reel.
    The Worker fills the {{…}} slots from the kit's JSON. Published as kits/_page.html (publish_kit.py --template), so a design
    change goes live without a Worker deploy. Steps: 01 Process/Comment Keyword Funnel.md. */
-:root{--page:#F3F0E8;--ink:#0A0A0A;--ink2:#2E2C28;--grey:#8F897D;--line:#D6D0C3;--white:#FFFFFF;--green:#00D97E;--red:#E5484D;
-  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+:root{--page:#FFFFFF;--ink:#0A0A0A;--text:#1D1D1F;--ink2:#424245;--grey:#6E6E73;--line:rgba(0,0,0,.09);--tile:#F5F5F7;--white:#FFFFFF;--green:#00D97E;--green-d:#00804A;--red:#D70015;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
-html{color-scheme:light}
-body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+html{color-scheme:light;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.47;letter-spacing:-0.011em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit}
-.wrap{max-width:560px;margin:0 auto;padding:20px 16px 56px}
-.top{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-0.02em;font-size:17px;text-decoration:none;margin:4px 0 22px}
-.top svg{width:30px;height:30px;display:block}
-.win{background:var(--white);border:3px solid var(--ink);border-radius:8px;box-shadow:6px 6px 0 var(--ink);overflow:hidden;margin:0 0 22px}
-.chrome{height:42px;display:flex;align-items:center;gap:7px;padding:0 14px;background:var(--ink);color:var(--white);font-family:var(--mono);font-weight:600;font-size:13px;letter-spacing:0.02em}
-.chrome i{width:11px;height:11px;border:2px solid #9A9A9A;border-radius:2px;display:block}
-.chrome i:first-child{border-color:var(--green);background:var(--green)}
-.chrome span{margin-left:6px}
-.chrome .pill{margin-left:auto}
-.pill{display:inline-block;font-family:var(--mono);font-weight:700;font-size:11px;letter-spacing:0.08em;color:var(--ink);background:var(--white);border:2px solid var(--ink);border-radius:999px;padding:2px 9px;white-space:nowrap}
-.pill.green{background:var(--green)}
-.body{padding:20px 20px 22px}
-h1{font-size:40px;line-height:1.02;letter-spacing:-0.04em;font-weight:900;margin:2px 0 12px}
-h1 mark{background:var(--green);color:var(--ink);padding:0 6px;border-radius:4px}
-h2{font-size:22px;line-height:1.15;letter-spacing:-0.025em;font-weight:800;margin:0 0 10px}
 p{margin:0 0 12px}
-.sub{color:var(--ink2);font-size:17px}
-.prompt{white-space:pre-line;overflow-wrap:anywhere;position:relative;background:var(--page);border:2.5px solid var(--ink);border-radius:6px;padding:14px 14px 14px 16px;font-weight:600;font-size:17px;line-height:1.4;margin:0 0 10px}
-.copy{display:block;margin-top:10px;font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;background:var(--ink);color:var(--white);border:0;border-radius:6px;padding:8px 12px;cursor:pointer}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px 72px}
+.top{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:-0.015em;color:var(--ink);text-decoration:none;padding:16px 4px}
+.top svg{width:30px;height:30px;display:block;border-radius:8px}
+/* Every block is a "win". Straight under .wrap it is the page's opening (the title and the email box, or the inbox screen): centred on white.
+   Inside the opened guide (#kit) it is a flat grey tile. No borders, no shadows. */
+.chrome{display:flex;gap:8px;font-weight:600;font-size:14px;color:var(--grey);margin:0 0 6px}
+.chrome i,.chrome .pill{display:none}
+.chrome span{display:inline-block}
+.chrome span:first-letter{text-transform:uppercase}
+.wrap>.win{text-align:center;padding:36px 4px 28px}
+.wrap>.win .chrome{justify-content:center;font-size:17px;color:var(--ink);margin:0 0 10px}
+.wrap>.win p{max-width:520px;margin-left:auto;margin-right:auto}
+#kit .win{background:var(--tile);border-radius:28px;padding:28px 24px 30px;margin:0 0 12px}
+h1{font-size:36px;line-height:1.08;letter-spacing:-0.028em;font-weight:700;color:var(--ink);margin:0 0 14px}
+h1 mark{background:none;color:inherit;padding:0}
+h2{font-size:26px;line-height:1.14;letter-spacing:-0.022em;font-weight:600;color:var(--ink);margin:0 0 12px}
+.sub{color:var(--grey);font-size:17px;font-weight:500}
+.note{font-size:14px;line-height:1.43;letter-spacing:-0.006em;color:var(--grey);margin:0 0 8px}
+.small{font-size:12px;line-height:1.4;letter-spacing:0;color:var(--grey);margin:14px 0 0}
+.prompt{white-space:pre-line;overflow-wrap:anywhere;position:relative;background:var(--white);border-radius:18px;padding:18px 20px;font-size:16px;line-height:1.5;color:var(--text);margin:16px 0 12px}
+.copy{display:block;margin-top:14px;font:inherit;font-weight:500;font-size:14px;letter-spacing:-0.006em;background:var(--ink);color:var(--white);border:0;border-radius:980px;padding:8px 18px;cursor:pointer;transition:background .2s ease,color .2s ease}
 .copy.done{background:var(--green);color:var(--ink)}
-.note{font-size:14px;color:var(--ink2);margin:0 0 6px}
-#gate{margin:18px 0 0;padding:18px 0 0;border-top:2px solid var(--ink)}
-label.q{display:block;font-weight:800;font-size:18px;letter-spacing:-0.02em;margin:0 0 8px}
-input[type=email]{width:100%;font:inherit;font-size:18px;padding:14px 14px;border:2.5px solid var(--ink);border-radius:8px;background:var(--white);color:var(--ink);outline:none}
-input[type=email]:focus{box-shadow:0 0 0 3px var(--green)}
-.btn{display:block;width:100%;margin:12px 0 0;font:inherit;font-size:18px;font-weight:800;letter-spacing:-0.01em;color:var(--ink);background:var(--green);border:2.5px solid var(--ink);border-radius:8px;padding:14px;box-shadow:4px 4px 0 var(--ink);cursor:pointer}
-.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
-.btn[disabled]{opacity:0.6}
-.small{font-size:13px;color:var(--grey);margin:10px 0 0}
-.err{display:none;color:var(--red);font-weight:600;font-size:15px;margin:10px 0 0}
-.err .pick{font:inherit;font-size:14px;font-weight:700;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:6px;padding:5px 10px;margin:8px 6px 0 0;cursor:pointer}
-.okmsg{display:none;border:2.5px solid var(--ink);background:var(--green);border-radius:8px;padding:12px 14px;font-weight:700;margin:0 0 22px}
+.copy.light{background:var(--white);color:var(--ink)}
+.copy.light.done{background:var(--green)}
+#gate{max-width:400px;margin:28px auto 0}
+label.q{display:block;font-weight:500;font-size:14px;color:var(--grey);margin:0 0 10px}
+input[type=email]{width:100%;font:inherit;font-size:17px;padding:15px 18px;border:1px solid transparent;border-radius:14px;background:var(--tile);color:var(--ink);outline:none;transition:border-color .2s ease,box-shadow .2s ease,background .2s ease}
+input[type=email]::placeholder{color:#86868B}
+input[type=email]:focus{background:var(--white);border-color:var(--green);box-shadow:0 0 0 4px rgba(0,217,126,.2)}
+.btn{display:block;width:100%;margin:12px 0 0;font:inherit;font-size:17px;font-weight:500;color:var(--ink);background:var(--green);border:0;border-radius:980px;padding:14px 22px;cursor:pointer;transition:transform .15s ease,background .2s ease}
+.btn:hover{background:#00CC76}
+.btn:active{transform:scale(.985)}
+.btn[disabled]{opacity:0.5}
+.err{display:none;color:var(--red);font-size:14px;margin:12px 0 0}
+.err .pick{font:inherit;font-size:14px;font-weight:500;color:var(--ink);background:var(--tile);border:0;border-radius:980px;padding:7px 14px;margin:8px 6px 0 0;cursor:pointer}
+.okmsg{display:none;text-align:center;font-size:15px;font-weight:500;color:var(--grey);margin:0 0 20px}
 ol.fu{margin:0;padding:0;list-style:none;counter-reset:fu}
-ol.fu li{counter-increment:fu;margin:0 0 16px}
+ol.fu li{counter-increment:fu;margin:0 0 20px}
 ol.fu li:last-child{margin:0}
-ol.fu .fu-label{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;margin:0 0 6px}
-ol.fu .fu-label:before{content:"0" counter(fu) " \00B7  "}
-ul.check{list-style:none;margin:0;padding:0}
-ul.check li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1.5px solid var(--line);cursor:pointer;user-select:none}
-ul.check li:first-child{border-top:0}
-ul.check .box{flex:none;width:26px;height:26px;border:2.5px solid var(--ink);border-radius:5px;background:var(--white);display:grid;place-items:center;margin-top:1px}
-ul.check li.on .box{background:var(--green)}
-ul.check li.on .box:after{content:"";width:12px;height:7px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(-45deg) translate(1px,-1px)}
-ul.check b{display:block;font-weight:800;letter-spacing:-0.01em}
-ul.check small{display:block;color:var(--ink2);font-size:14px}
+ol.fu .fu-label{font-weight:600;font-size:14px;color:var(--grey);margin:0}
+ol.fu .fu-label:before{content:counter(fu) ". "}
+ol.fu .prompt{margin-top:8px}
+ul.check{list-style:none;margin:4px 0 0;padding:0}
+ul.check li{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-top:1px solid var(--line);cursor:pointer;user-select:none}
+ul.check li:first-child{border-top:0;padding-top:6px}
+ul.check li:last-child{padding-bottom:0}
+ul.check li>:last-child{min-width:0}
+ul.check .box{flex:none;width:22px;height:22px;border:1.5px solid #C7C7CC;border-radius:50%;background:var(--white);display:grid;place-items:center;margin-top:2px;transition:background .2s ease,border-color .2s ease}
+ul.check li.on .box{background:var(--green);border-color:var(--green)}
+ul.check li.on .box:after{content:"";width:9px;height:5px;border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(-45deg) translate(1px,-1px)}
+ul.check b{display:block;font-weight:600;color:var(--ink)}
+ul.check small{display:block;color:var(--grey);font-size:14px;line-height:1.43;letter-spacing:-0.006em;margin-top:3px;overflow-wrap:anywhere}
+ul.check small a{color:var(--text);text-decoration:underline;text-decoration-color:#C7C7CC;text-underline-offset:2px}
 ul.check .aff{color:var(--grey);font-size:11px;margin-left:1px}
-.aff-note{color:var(--grey);font-size:11px;text-align:right;margin:10px 0 0}
-ul.found{list-style:none;display:flex;flex-direction:column;gap:8px;margin:2px 0 12px;padding:0}
-ul.found li{display:flex;align-items:center;gap:10px;font-weight:700}
-ul.found em{font-style:normal;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;border:2px solid var(--ink);border-radius:999px;padding:2px 8px}
-ul.found li.ok em{background:var(--green)}
-ul.found li.no em{background:var(--red);color:var(--white)}
-.stamp{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--grey);text-align:center;margin:8px 0 0}
-footer{text-align:center;color:var(--ink2);font-size:14px;margin-top:28px}
-footer a{font-weight:700}
+.aff-note{color:#86868B;font-size:11px;text-align:right;margin:12px 0 0}
+/* The quiz and the plan page. */
+.qz-step{font-weight:500;font-size:14px;color:var(--grey);margin:0 0 10px}
+.qz-step:first-letter{text-transform:uppercase}
+.qz-bar{height:3px;border-radius:3px;overflow:hidden;margin:0 0 24px;background:rgba(0,0,0,.08)}
+.qz-bar i{display:block;height:100%;width:0;border-radius:3px;background:var(--green);transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.qopt{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;text-align:left;font:inherit;font-size:17px;color:var(--text);background:var(--white);border:1.5px solid transparent;border-radius:14px;padding:15px 18px;margin:8px 0 0;cursor:pointer;transition:border-color .15s ease,transform .15s ease}
+.qopt:after{content:"";flex:none;width:6px;height:11px;margin-right:4px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translateY(-2px);opacity:0;transition:opacity .15s ease}
+.qopt:active{transform:scale(.985)}
+.qopt.on,.qopt:active{border-color:var(--green)}
+.qopt.on:after{opacity:1}
+#qz-body .btn{margin-top:20px}
+.qz-plan{list-style:none;margin:16px 0 0;padding:0}
+.qz-plan a{display:flex;align-items:center;justify-content:space-between;gap:14px;font-weight:500;color:var(--ink);text-decoration:none;background:var(--white);border-radius:14px;padding:15px 18px;margin:8px 0 0}
+.qz-plan a:after{content:"";flex:none;width:7px;height:7px;margin-right:4px;border-right:1.5px solid #86868B;border-top:1.5px solid #86868B;transform:rotate(45deg)}
+.qz-acad{border-top:1px solid var(--line);margin:28px 0 0;padding:26px 0 0}
+.qz-acad .qz-step{margin:0 0 6px}
+.qz-skip{display:block;background:none;border:0;font:inherit;font-size:14px;color:var(--grey);cursor:pointer;padding:0;margin:20px auto 0}
+#qz-body>*{animation:qzin .3s ease both}
+@keyframes qzin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#qz-body>*{animation:none}}
+ul.found{list-style:none;display:flex;flex-direction:column;gap:10px;margin:4px 0 16px;padding:0}
+ul.found li{display:flex;align-items:baseline;gap:10px;font-weight:500;color:var(--ink)}
+ul.found em{flex:none;font-style:normal;font-size:12px;font-weight:600;letter-spacing:0;text-transform:lowercase;color:var(--grey)}
+ul.found em:first-letter{text-transform:uppercase}
+ul.found li.ok em{color:var(--green-d)}
+ul.found li.no em{color:var(--red)}
+.stamp{font-size:12px;color:var(--grey);text-align:center;margin:8px 0 0}
+footer{text-align:center;color:var(--grey);font-size:12px;letter-spacing:0;margin-top:40px}
+footer a{color:var(--ink2)}
 /* The library (2026-11-11): an optional extra section for kits that carry a list of items, each with a prompt and its code
    (the MOVES kit: ten animations). The kit's JSON has a "library" block; the script at the bottom draws it. */
 ol.lib{margin:0;padding:0;list-style:none}
-ol.lib li{margin:0 0 22px;padding:0 0 22px;border-bottom:1.5px solid var(--line)}
+ol.lib li{margin:0 0 24px;padding:0 0 24px;border-bottom:1px solid var(--line)}
 ol.lib li:last-child{margin:0;padding:0;border-bottom:0}
-ol.lib .lib-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 8px}
-ol.lib .lib-n{flex:none;font-family:var(--mono);font-weight:700;font-size:13px;color:var(--white);background:var(--ink);border-radius:6px;padding:4px 8px}
-ol.lib .lib-name{font-weight:800;font-size:19px;letter-spacing:-0.02em}
-ol.lib .lib-note{margin:8px 0 0;font-size:14px;line-height:1.45;color:var(--ink2,#4B4740)}
-ol.lib .lib-use{margin-left:auto;font-family:var(--mono);font-weight:700;font-size:11px;letter-spacing:0.06em;background:var(--green);border:2px solid var(--ink);border-radius:999px;padding:2px 8px;white-space:nowrap}
-ol.lib .prompt{font-weight:500;font-size:16px}
+ol.lib .lib-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:0}
+ol.lib .lib-n{flex:none;font-weight:600;font-size:14px;color:var(--grey)}
+ol.lib .lib-name{font-weight:600;font-size:19px;letter-spacing:-0.02em;color:var(--ink)}
+ol.lib .lib-note{margin:8px 0 0;font-size:14px;line-height:1.43;color:var(--grey)}
+ol.lib .lib-use{margin-left:auto;font-weight:600;font-size:12px;color:var(--green-d);white-space:nowrap}
+ol.lib .prompt{font-size:15px}
 details.code{margin:0}
-details.code summary{cursor:pointer;font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;padding:8px 0}
-details.code pre{margin:0;background:var(--ink);color:#F3F0E8;font-family:var(--mono);font-weight:500;font-size:11.5px;line-height:1.55;padding:14px;border-radius:6px;overflow:auto;max-height:340px;white-space:pre;-webkit-overflow-scrolling:touch}
-.copy.light{background:var(--white);color:var(--ink);border:2.5px solid var(--ink);padding:6px 12px}
-.copy.light.done{background:var(--green)}
+details.code summary{cursor:pointer;font-weight:500;font-size:14px;color:var(--ink2);padding:8px 0}
+details.code pre{margin:0;background:#1D1D1F;color:#F5F5F7;font-family:var(--mono);font-size:11.5px;line-height:1.55;letter-spacing:0;padding:16px;border-radius:14px;overflow:auto;max-height:340px;white-space:pre;-webkit-overflow-scrolling:touch}
+@media (min-width:700px){
+  .wrap>.win{padding:64px 0 44px}
+  h1{font-size:52px;line-height:1.05}
+  .sub{font-size:19px}
+  h2{font-size:30px}
+  #kit .win{padding:40px 44px 42px;margin-bottom:16px}
+  .top{padding:20px 0}
+}
+/* v9 (2026-12-21). Kieran on v7: "dull", "the contrast isn't there", "that little subtitle at the top"; then: "study how the Rundown
+   pages look". Measured subscribe.therundown.ai/claude-guide: white page, everything left-aligned, a small tracked brand-colour
+   "FREE GUIDE" label, a 36px/700 black headline, a 20px grey line, a white email field with a 2px dark outline (12px corners), one
+   full-width solid button (12px corners), one small line under it. v9 is that structure in our colours. Contrast comes from black
+   type, black outlines and one solid green button; nothing else is decorated. (v8, black panels, is in versions/.) */
+h1,h2{text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{max-width:600px;padding:0 20px 72px}
+.top{padding:20px 0 8px}
+/* v9.1 (Kieran: the small green labels, "FREE GUIDE" and "60-SECOND QUIZ", are "AI giveaways"): no label above the headline or on the
+   quiz, and no tracked capitals anywhere. The guide's own section labels stay as plain grey words. */
+.chrome{font-size:14px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--grey);margin:0 0 8px}
+.wrap>.win .chrome,#quiz .chrome{display:none}
+.wrap>.win{text-align:left;padding:28px 0 40px}
+.wrap>.win p{max-width:none;margin-left:0;margin-right:0}
+h1{font-size:38px;line-height:1.1;letter-spacing:-0.03em;font-weight:700;margin:0 0 16px}
+h2{font-size:24px;line-height:1.18;letter-spacing:-0.022em;font-weight:700}
+.sub{font-size:19px;line-height:1.45;font-weight:400;color:var(--ink2)}
+#gate{max-width:none;margin:28px 0 0}
+label.q{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+input[type=email]{background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:15px 18px}
+input[type=email]:focus{border-color:var(--ink);box-shadow:0 0 0 4px rgba(0,217,126,.35)}
+.btn{border-radius:12px;padding:17px 22px;font-weight:600;margin-top:8px}
+.small{font-size:13px;line-height:1.45;margin-top:14px}
+.okmsg{text-align:left;color:var(--ink2);margin:0 0 16px}
+#kit .win{border-radius:20px;padding:26px 22px 28px;margin:0 0 14px}
+.prompt{border:1px solid #D2D2D7;border-radius:12px;font-family:var(--mono);font-size:14px;line-height:1.6;letter-spacing:0}
+.copy{font-family:var(--sans);font-weight:600;border-radius:10px;padding:9px 16px}
+ol.lib .prompt{font-size:13.5px}
+ul.found em{font-size:13px;font-weight:600}
+#kit .win p,#kit .win li{overflow-wrap:anywhere}
+/* The quiz is the one outlined card on the page, so it reads as the thing to do. */
+#kit #quiz{background:var(--white);border:2px solid var(--ink)}
+.qz-step{font-size:13px;font-weight:600;color:var(--grey)}
+.qz-lead{font-size:17px;font-weight:600;color:var(--ink);margin:0 0 18px}
+.qz-bar{height:4px;background:#E8E8ED;margin-bottom:22px}
+.qopt{border:1.5px solid #D2D2D7;border-radius:12px;font-weight:500;color:var(--ink)}
+.qopt:hover{border-color:var(--ink)}
+.qopt:after{width:20px;height:20px;margin:0;border:1.5px solid #C7C7CC;border-radius:50%;transform:none;opacity:1;transition:background .15s ease,border-color .15s ease}
+.qopt.on,.qopt:active{border-color:var(--ink);background:var(--tile);box-shadow:inset 0 0 0 0.5px var(--ink)}
+.qopt.on:after{background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%230A0A0A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat;border-color:var(--green)}
+.qz-plan a{border:1.5px solid #D2D2D7;border-radius:12px;font-weight:600}
+.qz-plan a:hover{border-color:var(--ink)}
+.qz-plan a:after{border-color:var(--ink)}
+.qz-skip{margin:18px 0 0;text-decoration:underline;text-underline-offset:3px}
+/* The phone under the email box: a small live copy of this guide's own first screens (built by the script, "Phone preview"),
+   cut off at the bottom of the frame. No image file: it is right for every guide automatically. */
+.peek{position:relative;height:400px;margin:44px 0 0;overflow:hidden;pointer-events:none;user-select:none}
+.peek:after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(255,255,255,0),#fff)}
+.phone{width:264px;height:540px;margin:0 auto;background:var(--ink);border-radius:44px;padding:9px}
+.phone .screen{position:relative;width:246px;height:522px;border-radius:36px;overflow:hidden;background:var(--white)}
+.phone .screen:before{content:"";position:absolute;z-index:2;top:9px;left:50%;width:74px;height:21px;margin-left:-37px;border-radius:12px;background:var(--ink)}
+.phone .mini{width:375px;padding:52px 16px 0;transform:scale(.656);transform-origin:0 0;text-align:left}
+.phone .mini h1{font-size:30px;margin:0 0 18px}
+.phone .mini .win{background:var(--tile);border-radius:20px;padding:26px 22px 28px;margin:0 0 14px}
+@media (min-width:700px){
+  .peek{height:440px;margin-top:56px}
+  .wrap>.win{padding:56px 0 52px}
+  h1{font-size:52px;line-height:1.06}
+  .sub{font-size:21px}
+  h2{font-size:28px}
+  #gate{max-width:460px}
+  #kit .win{padding:36px 40px 38px}
+  .top{padding:28px 0 8px}
+}
 [hidden]{display:none!important}
 
 /* beehiiv pop-up: soft dim at once, then the frame fades and rises in when it has loaded (2026-12-20) */
@@ -117,14 +222,16 @@ details.code pre{margin:0;background:var(--ink);color:#F3F0E8;font-family:var(--
   </a>
 
   <section class="win">
-    <div class="chrome"><i></i><i></i><i></i><span>the {{kit_name}} · free</span><b class="pill green">FREE</b></div>
+    <div class="chrome"><i></i><i></i><i></i><span>Free guide</span></div>
     <div class="body">
       <h1>{{title_marked}}</h1>
       <p class="sub">{{sub}}</p>
       <form id="gate" novalidate>
         <label class="q" for="email">Enter your email to open it</label>
-        <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" required>
-        <button class="btn" id="go" type="submit">Claim my guide</button>
+        <div class="field">
+          <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="Email address" required>
+          <button class="btn" id="go" type="submit">Claim my guide</button>
+        </div>
         <div class="err" id="err">That email doesn't look right. Try again?</div>
         <p class="small">You'll also be added to our free newsletter, Signal Service, so you can stay ahead with AI. Unsubscribe any time.</p>
       </form>
@@ -154,6 +261,13 @@ details.code pre{margin:0;background:var(--ink);color:#F3F0E8;font-family:var(--
 
   <div id="kit" hidden>
     <div class="okmsg" id="okmsg">Done. Your guide is below. Copy the prompt now so you have it.</div>
+
+    <!-- Signal Service Academy quiz (built 2026-12-21, switch: QUIZ_ON in the script). Shows at the top of an opened guide.
+         Full write-up: 01 Process/Signal Service Academy - Funnel Plan.md. -->
+    <section class="win" id="quiz" hidden>
+      <div class="chrome"><i></i><i></i><i></i><span id="qz-chrome">60-second quiz</span><b class="pill green">FREE</b></div>
+      <div class="body" id="qz-body"></div>
+    </section>
 
     <section class="win">
       <div class="chrome"><i></i><i></i><i></i><span>step 1 · the prompt</span></div>
@@ -288,6 +402,7 @@ function unlock(scroll, message){
   if (message) { $("okmsg").textContent = message; $("okmsg").style.display = "block"; }
   store.set("kit_" + KIT, "1");
   if (scroll) $("kit").scrollIntoView({behavior: "smooth", block: "start"});
+  if (window.__quizReady) showQuiz(); // the quiz code is further down: on the early calls above it, the last line of that code shows it
 }
 // A return visit in the same browser: straight to the kit. (2026-11-15: the "#kit" shortcut is gone. It skipped the
 // email box for anyone who added #kit to the address; it only existed for the kit email, which is switched off.)
@@ -445,6 +560,7 @@ async function send(){
     const data = await res.json().catch(() => ({}));
     if (!res.ok || !data.ok) { const x = new Error(data.error || "send"); x.suggestion = data.suggestion; throw x; }
     // New sign-ups on a gated address go to their inbox. People already on the list get no new welcome email, so their guide opens here.
+    store.set("ssa_e", email); // kept in this browser only, so the Academy quiz can save answers to the right subscriber
     if (!data.existing && !keep && gated(email)) showInbox(email);
     else unlock(true, data.existing ? "You're already on the list. Here's your guide." : "Done. Your guide is below. Copy the prompt now so you have it.");
     // The pop-up: new sign-ups only, and not for an address the reader kept after a "fake / temporary inbox" warning
@@ -459,6 +575,165 @@ async function send(){
   }
 }
 $("gate").addEventListener("submit", (e) => { e.preventDefault(); send(); });
+
+// ---- Signal Service Academy quiz (built 2026-12-21; 01 Process/Signal Service Academy - Funnel Plan.md) ----
+// What it does: at the top of an opened guide, a tap-only quiz. Question 1 sorts the reader into a track (business, career,
+// creator); six questions follow for that track; then "your plan": three guides picked from the answers and a button to join
+// the Academy founding list. Modelled on the Rundown's post-sign-up quiz (walked through 20 Dec 2026), one question a screen.
+// Saving: every answer is posted to the Worker ({quiz: true, ...}), which saves it on the subscriber as beehiiv custom fields
+// (academy_*). The reader is known by the ?k= in our email's link, or by the email they typed here (kept in this browser).
+// QUIZ_ON false = hidden for the public. Private test on the live page: add ?quiz=test to a guide's address.
+const QUIZ_ON = false;
+const quizTest = q.get("quiz") === "test";
+const quizId = {k: /^[\w-]{8,}$/.test(q.get("k") || "") ? q.get("k") : (store.get("ssa_k") || ""), e: store.get("ssa_e") || ""};
+if (quizId.k) store.set("ssa_k", quizId.k);
+const QZ_TRACK = {
+  business: ["ads","brand","claim","client","coach","customers","idea","leads","marketing","team","price","pitch","invoice","product","hustle","setup","menu","verdict"],
+  career: ["cert","badge","course","apply","cv","december","hidden","hired","indeed","intern","interview","mock","offer","profile","refer","remote","score","headshot","deploy","paid"],
+  creator: ["channel","clip","content","edit","flop","grow","views","animate","watch","photo","codes","clone"],
+};
+const QZ_WHO = {f: "academy_who", q: "Which sounds most like you?", o: [
+  ["run", "I run a business", "business"], ["start", "I want to start a business", "business"],
+  ["job", "I have a job and want to get ahead", "career"], ["seeker", "I'm looking for a job", "career"],
+  ["creator", "I'm a content creator or content marketer", "creator"]]};
+const QZ_NOTE = "You're in good company. Thousands of people have used these guides to get ahead with AI. Three more taps and your plan is ready.";
+const QZ_LEVEL = {f: "academy_level", q: "How much do you use AI today?", o: [["never", "Never really"], ["sometimes", "Now and then"], ["daily", "Most days"], ["builder", "I've built automations with it"]]};
+const QZ = {
+  business: [
+    {f: "academy_kind", q: "What kind of business?", o: [["services", "Services for clients"], ["products", "Selling products"], ["online", "Online or content business"], ["local", "Local business (shop, salon, restaurant)"], ["unsure", "Not sure yet"]]},
+    {f: "academy_stage", q: "Where is it right now?", o: [["idea", "Still an idea"], ["early", "Started, no steady customers yet"], ["solo", "Steady customers, just me"], ["team", "I have a team"]]},
+    {f: "academy_pain", q: "What's the biggest headache this month?", o: [["customers", "Not enough customers"], ["marketing", "Marketing takes too long"], ["admin", "Admin and emails"], ["sales", "Following up and closing sales"], ["focus", "I don't know what to focus on"]]},
+    {note: QZ_NOTE},
+    QZ_LEVEL,
+    {f: "academy_tools", multi: true, q: "Which of these do you already pay for?", o: [["chatgpt", "ChatGPT"], ["claude", "Claude"], ["gemini", "Gemini"], ["canva", "Canva"], ["sitebuilder", "A website or shop builder"], ["none", "None yet"]]},
+    {f: "academy_win", q: "What would a win in the next 30 days look like?", o: [["5customers", "5 new customers"], ["5hours", "5+ hours back every week"], ["marketing", "A month of marketing done"], ["firstsale", "My first sale"], ["plan", "A clear plan"]]},
+  ],
+  career: [
+    {f: "academy_win", q: "What are you after?", o: [["faster", "Doing my job faster"], ["raise", "A promotion or a raise"], ["newjob", "A new job"], ["firstjob", "My first job, or a way back in"], ["freelance", "Freelance work"]]},
+    {f: "academy_kind", q: "What kind of work?", o: [["marketing", "Marketing or sales"], ["office", "Office, admin or operations"], ["finance", "Finance or legal"], ["tech", "Tech or data"], ["care", "Healthcare or education"], ["other", "Something else"]]},
+    {f: "academy_pain", q: "What brought you here today?", o: [["behind", "I feel behind on AI"], ["expected", "My company expects me to use AI"], ["worried", "I'm worried about my job"], ["cv", "I want AI skills on my CV"], ["curious", "I'm curious"]]},
+    {note: QZ_NOTE},
+    QZ_LEVEL,
+    {f: "academy_tools", q: "Does your work give you an AI tool?", o: [["copilot", "Yes, Copilot"], ["chatgpt", "Yes, ChatGPT or another"], ["own", "No, I use my own"], ["banned", "I'm not allowed to use AI at work"], ["notworking", "I'm not working right now"]]},
+    {f: "academy_extra", q: "Has an employer paid for training for you in the last year?", o: [["yes", "Yes"], ["ifasked", "They would if I asked"], ["no", "No"], ["notworking", "I'm not working right now"]]},
+  ],
+  creator: [
+    {f: "academy_kind", q: "What do you make?", o: [["short", "Short videos"], ["long", "Long videos"], ["writing", "Posts or newsletters"], ["clients", "Marketing for a business or clients"], ["nothing", "Nothing yet"]]},
+    {f: "academy_extra", q: "Where's your main audience?", o: [["instagram", "Instagram"], ["tiktok", "TikTok"], ["youtube", "YouTube"], ["linkedin", "LinkedIn"], ["x", "X or a newsletter"]]},
+    {f: "academy_stage", q: "How big is it?", o: [["none", "Not started"], ["under1k", "Under 1,000"], ["1k-10k", "1,000 to 10,000"], ["10k-100k", "10,000 to 100,000"], ["100k+", "Bigger"]]},
+    {note: QZ_NOTE},
+    {f: "academy_pain", q: "What slows you down most?", o: [["ideas", "Coming up with ideas"], ["scripts", "Writing scripts or posts"], ["editing", "Editing"], ["posting", "Posting often enough"], ["views", "Getting views"]]},
+    {f: "academy_tools", multi: true, q: "Which of these do you already pay for?", o: [["capcut", "CapCut"], ["chatgpt", "ChatGPT"], ["claude", "Claude"], ["canva", "Canva"], ["elevenlabs", "ElevenLabs"], ["none", "None yet"]]},
+    {f: "academy_win", q: "What would a win in the next 30 days look like?", o: [["1kfollowers", "My first 1,000 followers"], ["viral", "A video that takes off"], ["month", "A month of content ready"], ["money", "My first money from content"], ["client", "A client"]]},
+  ],
+};
+// The three guides on the plan page: chosen by one answer per track (business: headache, or "idea" stage; career: what they're after; creator: what slows them down).
+const QZ_PICK = {
+  business: {f: "academy_pain", customers: ["customers", "leads", "coach"], marketing: ["team", "marketing", "ads"], admin: ["invoice", "claim", "team"], sales: ["price", "client", "leads"], focus: ["verdict", "idea", "coach"], idea: ["idea", "verdict", "hustle"]},
+  career: {f: "academy_win", faster: ["course", "cert", "badge"], raise: ["cert", "badge", "course"], newjob: ["apply", "hired", "cv"], firstjob: ["cv", "intern", "mock"], freelance: ["hustle", "setup", "remote"]},
+  creator: {f: "academy_pain", ideas: ["content", "channel", "flop"], scripts: ["content", "grow", "channel"], editing: ["edit", "clip", "animate"], posting: ["grow", "content", "clip"], views: ["flop", "grow", "views"]},
+};
+const QZ_TITLE = {customers: "A Claude agent that finds you customers", leads: "Find businesses that already want to pay for what you sell", coach: "Let Claude coach you to your first 100 customers", team: "Make Claude your whole marketing team for a week", marketing: "Turn Claude into a marketing agency", ads: "See every ad your competitors are running", invoice: "Let Claude chase your unpaid invoices", claim: "Claim your business inside ChatGPT", price: "Test your price on 100 simulated buyers", client: "Build a business a new website before you even say hello", verdict: "Put your business idea on trial before you build it", idea: "Test your business idea on 100 fake customers", hustle: "Find the side hustle you're already qualified for", course: "Learn AI for free, from the people who make Claude", cert: "Four free AI certificates for your CV", badge: "Earn seven free AI badges for your resume", apply: "Run your whole job hunt with Claude", hired: "Test your CV on 100 fake hiring managers", cv: "Find the mistake that gets your CV rejected", intern: "Find internships posted this week", mock: "Practice your interview with a tough hiring manager", setup: "Find small businesses hiring someone to set up AI", remote: "Find remote jobs that hire from any country", content: "Claude plans your next month of Instagram", channel: "Plan a faceless YouTube channel with Claude", flop: "Find out why your Reels flop, from your own numbers", grow: "Let Claude run your Instagram", edit: "Turn your raw video into a finished short with Claude", clip: "Turn one long video into ready-to-post shorts", animate: "Turn any idea into an animated explainer", views: "Cut clips for campaigns that pay per view"};
+const QZ_ACAD = {business: "AI for business owners", career: "AI for your career", creator: "AI for creators"};
+let qz = {}; try { qz = JSON.parse(store.get("ssa_a") || "{}") || {}; } catch (e) {}
+const qzKeep = () => store.set("ssa_a", JSON.stringify(qz));
+function quizSave(fields){
+  if (!RELAY_URL) return; // local preview: nothing is sent
+  // The email goes as "e", not "email", so a Worker from before this build answers "no email" and does nothing with it.
+  try { fetch(RELAY_URL, {method: "POST", keepalive: true, headers: {"Content-Type": "application/json"}, body: JSON.stringify({quiz: true, k: quizId.k, e: quizId.e, guide: KIT, ...fields})}).catch(() => {}); } catch (e) {}
+}
+function qzFrame(step, total, title){
+  const body = $("qz-body"); body.textContent = "";
+  if (total) { body.append(el("p", "qz-step", step + " of " + total)); const bar = el("div", "qz-bar"), fill = el("i"); bar.append(fill); body.append(bar); requestAnimationFrame(() => { fill.style.width = Math.round(100 * (step - 1) / total) + "%"; }); }
+  if (title) body.append(el("h2", null, title));
+  return body;
+}
+function qzAsk(i){
+  const steps = [QZ_WHO, ...(QZ[qz.track] || [])], total = QZ.business.filter((s) => !s.note).length + 1, s = steps[i];
+  if (!s) return qzPlan(true);
+  const n = steps.slice(0, i + 1).filter((x) => !x.note).length;
+  if (s.note) {
+    const body = qzFrame(n, total, "");
+    body.append(el("p", null, s.note));
+    const go = el("button", "btn", "Continue"); go.type = "button"; go.addEventListener("click", () => qzAsk(i + 1)); body.append(go);
+    return;
+  }
+  const body = qzFrame(n, total, s.q);
+  if (i === 0) body.insertBefore(el("p", "qz-lead", "Get your personal AI plan in seven quick taps."), body.firstChild);
+  if (s.multi) body.append(el("p", "note", "Tap all that apply."));
+  let opts = s.o;
+  if (i === 0) { const guess = Object.keys(QZ_TRACK).find((t) => QZ_TRACK[t].includes(KIT)); if (guess) opts = [...s.o.filter((o) => o[2] === guess), ...s.o.filter((o) => o[2] !== guess)]; }
+  const picked = new Set();
+  const done = (value) => {
+    if (i === 0) { const track = s.o.find((o) => o[0] === value)[2]; qz = {track, [s.f]: value}; quizSave({academy_track: track, [s.f]: value}); }
+    else { qz[s.f] = value; quizSave({[s.f]: value}); }
+    qz.at = i + 1; qzKeep(); qzAsk(i + 1);
+  };
+  opts.forEach(([value, label]) => {
+    const b = el("button", "qopt", label); b.type = "button";
+    b.addEventListener("click", () => {
+      if (!s.multi) return done(value);
+      if (value === "none") { picked.clear(); body.querySelectorAll(".qopt.on").forEach((x) => x.classList.remove("on")); }
+      else { picked.delete("none"); const none = [...body.querySelectorAll(".qopt")].pop(); none.classList.remove("on"); }
+      if (picked.has(value)) { picked.delete(value); b.classList.remove("on"); } else { picked.add(value); b.classList.add("on"); }
+      $("qz-err").style.display = "none";
+    });
+    body.append(b);
+  });
+  if (s.multi) {
+    const err = el("p", "err", "Tap at least one to continue."); err.id = "qz-err";
+    const go = el("button", "btn", "Continue"); go.type = "button";
+    go.addEventListener("click", () => { if (!picked.size) { err.style.display = "block"; return; } done([...picked].join(", ")); });
+    body.append(go, err);
+  }
+  if (i === 0) { const skip = el("button", "qz-skip", "Not now, show me the guide"); skip.type = "button"; skip.addEventListener("click", () => { $("quiz").hidden = true; }); body.append(skip); }
+}
+function qzPlan(fresh){
+  const show = () => {
+    $("qz-chrome").textContent = "your AI plan";
+    const body = qzFrame(0, 0, "Your AI plan is ready");
+    const rule = QZ_PICK[qz.track] || QZ_PICK.business;
+    let picks = (qz.track === "business" && qz.academy_stage === "idea" ? rule.idea : rule[qz[rule.f]]) || [];
+    picks = [...picks, ...QZ_TRACK[qz.track].filter((x) => QZ_TITLE[x])].filter((x, j, a) => x !== KIT && a.indexOf(x) === j).slice(0, 3);
+    body.append(el("p", null, "Based on your answers, start with these three. They're free, like this one."));
+    const list = el("ol", "qz-plan");
+    picks.forEach((slug) => { const li = el("li"), a = el("a", null, QZ_TITLE[slug]); a.href = (RELAY_URL ? "/" + slug : slug + ".html") + (quizId.k ? "?k=" + encodeURIComponent(quizId.k) : ""); li.append(a); list.append(li); });
+    body.append(list);
+    const acad = el("div", "qz-acad");
+    acad.append(el("p", "qz-step", "coming soon"), el("h2", null, "Signal Service Academy: " + QZ_ACAD[qz.track]));
+    acad.append(el("p", null, "We're building a step-by-step programme for people who answered like you. Founding members hear about it first."));
+    const join = el("button", "btn", qz.join ? "You're on the founding list" : "Join the founding list"); join.type = "button"; join.disabled = !!qz.join;
+    join.addEventListener("click", () => { qz.join = 1; qzKeep(); quizSave({academy_join: qz.track}); join.textContent = "You're on the founding list"; join.disabled = true; note.textContent = "Done. We'll email you first when it opens."; });
+    const note = el("p", "small", qz.join ? "We'll email you first when it opens." : "Free to join. No payment, just first in line.");
+    acad.append(join, note); body.append(acad);
+  };
+  if (!fresh) return show();
+  qz.done = 1; qzKeep(); quizSave({academy_done: "yes"});
+  const body = qzFrame(7, 7, "Building your plan…"); body.querySelector(".qz-bar i").style.width = "100%";
+  body.append(el("p", "note", "Matching your answers to our guides."));
+  setTimeout(show, 1400);
+}
+function showQuiz(){
+  if (!(QUIZ_ON || quizTest || !RELAY_URL)) return;
+  if (RELAY_URL && !quizId.k && !quizId.e) return; // nobody to save the answers to (an old return visit): no quiz
+  $("quiz").hidden = false;
+  if (qz.done) qzPlan(false); else qzAsk(qz.track ? (qz.at || 0) : 0);
+}
+// ---- Phone preview (2026-12-21): the picture of the guide under the email box, as the Rundown's free-guide page has. ----
+// It is a shrunken copy of this page's own guide sections inside a phone frame, so every guide gets the right picture with no
+// image to make. The copy has its ids removed (the real sections keep theirs) and cannot be tapped or selected.
+if (!$("gate").hidden) {
+  const mini = el("div", "mini"), h = document.querySelector("h1");
+  if (h) mini.append(el("h1", null, h.textContent));
+  [...$("kit").querySelectorAll(":scope > section.win")].filter((x) => !x.id && !x.hidden).slice(0, 3).forEach((x) => mini.append(x.cloneNode(true)));
+  mini.querySelectorAll("[id]").forEach((x) => x.removeAttribute("id"));
+  const screen = el("div", "screen"), phone = el("div", "phone"), peek = el("div", "peek");
+  screen.append(mini); phone.append(screen); peek.append(phone); peek.setAttribute("aria-hidden", "true");
+  $("gate").append(peek);
+}
+window.__quizReady = true;
+if (!$("kit").hidden) showQuiz(); // the guide was already opened above (a return visit, or arriving from our email)
+
 
 // Copy buttons and the tick-off checklist.
 document.querySelectorAll(".copy[data-copy]").forEach((b) => b.addEventListener("click", async () => {
