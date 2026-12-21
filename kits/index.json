@@ -295,7 +295,10 @@
     "title": "Get Claude's top plan free for six months",
     "line": "Anthropic gives six months of Claude Ultra to open source builders. The link and the five ways in.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/2f4afe8ab6c72f806ddeb03c11b510867944e33d/reels/2026-12-13/ultra-cover.jpg",
-    "tags": "claude ultra open source free plan anthropic github developer coding maintainer pull requests"
+    "tags": "claude ultra open source free plan anthropic github developer coding maintainer pull requests",
+    "again": [
+      "2026-12-25 22:00"
+    ]
   },
   {
     "slug": "game",
@@ -607,7 +610,10 @@
     "title": "A Claude agent that finds you customers",
     "line": "Finds businesses that need you, reads their sites, writes each one an email.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/4e553786c56770ad9805a22ec0492daa7511a610/reels/2026-11-18/customers-cover.jpg",
-    "tags": "customers clients leads sales cold email outreach lead generation small business freelancer agency sellbird harvey"
+    "tags": "customers clients leads sales cold email outreach lead generation small business freelancer agency sellbird harvey",
+    "again": [
+      "2026-12-23 22:00"
+    ]
   },
   {
     "slug": "hired",
@@ -631,7 +637,10 @@
     "title": "Claude watches YouTube and learns any skill",
     "line": "Drop in a video link. Claude turns what it teaches into a skill it keeps.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/765f8e0438cf11fde021acf1915246d02fe5bd73/reels/2026-11-15/watch-youtube-cover.jpg",
-    "tags": "youtube video skill learn claude code watch training"
+    "tags": "youtube video skill learn claude code watch training",
+    "again": [
+      "2026-12-24 22:00"
+    ]
   },
   {
     "slug": "content",
@@ -647,7 +656,10 @@
     "title": "Test your business idea on 100 fake customers",
     "line": "100 buyers, one pitch: see who buys, who passes and why.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/1dde0d88c87ce756043a39098ef72377ec939664/reels/2026-11-13/fake-customers-cover.jpg",
-    "tags": "business idea startup side hustle customers product test"
+    "tags": "business idea startup side hustle customers product test",
+    "again": [
+      "2026-12-21 22:00"
+    ]
   },
   {
     "slug": "moves",
@@ -663,7 +675,10 @@
     "title": "Turn Claude into a marketing agency",
     "line": "53 free marketing skills, one install, four starter prompts.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/1dde0d88c87ce756043a39098ef72377ec939664/reels/2026-11-12/marketing-cover.jpg",
-    "tags": "marketing seo ads emails agency homepage skills"
+    "tags": "marketing seo ads emails agency homepage skills",
+    "again": [
+      "2026-12-22 22:00"
+    ]
   },
   {
     "slug": "cv",
