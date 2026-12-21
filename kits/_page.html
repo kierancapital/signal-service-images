@@ -784,6 +784,8 @@ function showQuiz(){
   if (RELAY_URL && !quizId.k && !quizId.e) return; // nobody to save the answers to (an old return visit): no quiz
   $("quiz").hidden = false;
   if (qz.done) qzPlan(false); else qzAsk(qz.track ? (qz.at || 0) : 0);
+  // A link that ends #quiz (the quiz reminder email, the welcome email's last line) lands on the quiz, not the top of the guide.
+  if (location.hash === "#quiz") setTimeout(() => $("quiz").scrollIntoView({behavior: "smooth", block: "start"}), 400);
 }
 // ---- Phone preview (2026-12-21): the picture of the guide under the email box, as the Rundown's free-guide page has. ----
 // It is a shrunken copy of this page's own guide sections inside a phone frame, so every guide gets the right picture with no
