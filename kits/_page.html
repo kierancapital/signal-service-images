@@ -821,6 +821,10 @@ $("lib-retry").addEventListener("click", (e) => { e.preventDefault(); loadLibrar
 const AFFILIATES = {
   "CapCut": "https://capcutaffiliateprogram.pxf.io/c/8491238/1876054/22474",
   "Shopify": "https://shopify.pxf.io/c/8491238/1061744/13624",
+  // 2026-12-21 (Kieran's go). Magnific's short link (Ag9E0a) opens a BLANK page: keep the ?u= landing page on this one.
+  "Upwork": "https://upwork.pxf.io/DWPk0b",
+  "Domain.com": "https://domain.mno8.net/PzX6jR",
+  "Magnific": "https://magnificcreator.pxf.io/c/8491238/3986984/56211?u=https%3A%2F%2Fwww.magnific.com%2F",
 };
 let anyAff = false;
 Object.entries(AFFILIATES).forEach(([name, url]) => {
