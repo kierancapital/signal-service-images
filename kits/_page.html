@@ -643,7 +643,9 @@ $("gate").addEventListener("submit", (e) => { e.preventDefault(); send(); });
 // QUIZ_ON false = hidden for the public. Private test on the live page: add ?quiz=test to a guide's address.
 const QUIZ_ON = true; // switched on 2026-12-21, Kieran's go
 const quizTest = q.get("quiz") === "test";
-const quizId = {k: /^[\w-]{8,}$/.test(q.get("k") || "") ? q.get("k") : (store.get("ssa_k") || ""), e: store.get("ssa_e") || ""};
+// Email links carry the reader's own beehiiv id in "s" (k stays a plain label, so the guide still opens if the merge tag ever fails to fill in).
+const quizSub = (/^(sub_)?[0-9a-f]{8}-[0-9a-f-]{27}$/i.exec(q.get("s") || "") || [""])[0];
+const quizId = {k: quizSub || (/^[\w-]{8,}$/.test(q.get("k") || "") ? q.get("k") : (store.get("ssa_k") || "")), e: store.get("ssa_e") || ""};
 if (quizId.k) store.set("ssa_k", quizId.k);
 const QZ_TRACK = {
   business: ["ads","brand","claim","client","coach","customers","idea","leads","marketing","team","price","pitch","invoice","product","hustle","setup","menu","verdict"],
