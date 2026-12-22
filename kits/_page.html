@@ -176,7 +176,7 @@ ul.found em{font-size:13px;font-weight:600}
 .qz-lead{font-size:17px;font-weight:600;color:var(--ink);margin:0 0 18px}
 .qz-bar{height:4px;background:#E8E8ED;margin-bottom:22px}
 .qopt{border:1.5px solid #D2D2D7;border-radius:12px;font-weight:500;color:var(--ink)}
-.qopt:hover{border-color:var(--ink)}
+@media (hover:hover){.qopt:hover{border-color:var(--ink)}}
 .qopt:after{width:20px;height:20px;margin:0;border:1.5px solid #C7C7CC;border-radius:50%;transform:none;opacity:1;transition:background .15s ease,border-color .15s ease}
 .qopt.on,.qopt:active{border-color:var(--ink);background:var(--tile);box-shadow:inset 0 0 0 0.5px var(--ink)}
 .qopt.on:after{background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%230A0A0A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat;border-color:var(--green)}
@@ -222,7 +222,7 @@ ul.found em{font-size:13px;font-weight:600}
 #quiz .qz-step{color:#A1A1A6}
 #quiz .qz-bar{height:5px;background:#2C2C2E}
 #quiz .qopt{background:#1C1C1E;border:1.5px solid #3A3A3C;color:#fff;font-weight:600;box-shadow:none}
-#quiz .qopt:hover{border-color:#8E8E93}
+@media (hover:hover){#quiz .qopt:hover{border-color:#8E8E93}} /* mouse only: on a phone the hover stuck to the next question's option */
 #quiz .qsub small{display:block;margin-top:3px;font-size:15px;line-height:1.35;font-weight:400;color:#A1A1A6}
 #quiz .qopt.on small,#quiz .qopt:active small{color:var(--ink)}
 #quiz .qopt:after{border-color:#636366}
@@ -257,6 +257,19 @@ body.open h1{font-size:32px;margin:0}
 }
 /* v10.2: the quiz also shows on the "your guide is in your inbox" screen, straight after sign-up. */
 #inbox #quiz{margin:30px 0 0}
+/* plan.signalservice.ai on its own: only the quiz, no guide around it. */
+body.plan #kit>section:not(#quiz),body.plan #bonus,body.plan.open .wrap>section:first-of-type{display:none}
+/* v10.6 (2026-12-22): long emails wrap; the plan shows the reader's level; the "what have you tried" box. */
+#inbox-email{overflow-wrap:anywhere}
+#quiz .qz-level{background:#1C1C1E;border-radius:14px;padding:16px 18px;margin:16px 0 20px}
+#quiz .qz-level p{margin:0;font-size:15px;line-height:1.4}
+#quiz .qz-level p:first-child{color:#fff;font-size:17px;font-weight:600;margin:0 0 4px}
+#quiz .qz-mail{display:block;text-align:center;text-decoration:none;margin:0 0 22px}
+#quiz .qz-tried{border-top:1px solid #2C2C2E;margin:26px 0 0;padding:24px 0 0}
+#quiz .qz-tried label{display:block;color:#fff;font-weight:600;font-size:17px;line-height:1.35;margin:0 0 12px}
+#quiz .qz-tried textarea{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.4;color:#fff;background:#1C1C1E;border:1.5px solid #3A3A3C;border-radius:12px;padding:14px 16px;resize:vertical;min-height:84px}
+#quiz .qz-tried textarea:focus{outline:none;border-color:var(--green)}
+#quiz .qz-send{font:inherit;font-size:16px;font-weight:600;color:#fff;background:#2C2C2E;border:0;border-radius:12px;padding:12px 22px;margin:12px 0 0;cursor:pointer}
 .bonus{font-size:15px;line-height:1.4;font-weight:600;color:var(--ink);margin:14px 0 0}
 [hidden]{display:none!important}
 
@@ -386,6 +399,15 @@ body.open h1{font-size:32px;margin:0}
 // RELAY_URL: "/api/signup" on the live Worker; "" in a local preview (the form simulates a sign-up and sends nothing).
 const RELAY_URL = "{{relay}}";
 const KIT = "{{slug}}";
+// 2026-12-22 (Kieran: replace every trace of the November quiz with this one): plan.signalservice.ai with no guide name (and /plan)
+// is this same page with only the quiz on it. The Worker fills it from PLAN_KIT (build_kits.py).
+const PLAN = KIT === "plan", GO = PLAN ? "Start the quiz" : "Claim my guide";
+if (PLAN) {
+  document.body.classList.add("plan");
+  document.querySelector(".chrome span").textContent = "60-second quiz";
+  document.querySelector('label[for="email"]').textContent = "Enter your email to start";
+  document.getElementById("go").textContent = GO;
+}
 const $ = (id) => document.getElementById(id);
 const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const q = new URLSearchParams(location.search);
@@ -455,7 +477,7 @@ function unlock(scroll, message){
   $("gate").hidden = true;
   $("kit").hidden = false;
   document.body.classList.add("open"); // opened guide: the sales line under the headline is hidden (CSS body.open)
-  loadLibrary();
+  if (!PLAN) loadLibrary();
   if (message) { $("okmsg").textContent = message; $("okmsg").style.display = "block"; }
   store.set("kit_" + KIT, "1");
   if (scroll) $("kit").scrollIntoView({behavior: "smooth", block: "start"});
@@ -518,14 +540,14 @@ function showInbox(email){
   $("inbox-retry").onclick = (e) => {
     e.preventDefault(); $("inbox").hidden = true; $("inbox-help").hidden = true;
     const g = $("gate").closest("section"); g.hidden = false;
-    $("go").disabled = false; $("go").textContent = "Claim my guide";
+    $("go").disabled = false; $("go").textContent = GO;
     g.scrollIntoView({behavior: "smooth", block: "start"}); $("email").focus();
   };
   clearTimeout(showInbox.timer); $("inbox-wait").hidden = false; $("inbox-note").hidden = false; $("inbox-help").hidden = true;
   showInbox.timer = setTimeout(() => { $("inbox-wait").hidden = true; $("inbox-note").hidden = true; $("inbox-help").hidden = false; }, INBOX_WAIT_MS);
 }
 // Arriving from the button in our email (?k=<subscriber id>, read before the address bar was tidied): straight to the guide.
-if (/^[\w-]{8,}$/.test(q.get("k") || "")) unlock(false, "Here's your guide. Copy the prompt now so you have it.");
+if (/^[\w-]{8,}$/.test(q.get("k") || "")) unlock(false, PLAN ? "" : "Here's your guide. Copy the prompt now so you have it.");
 
 // Email check WARNINGS from the Worker (2026-11-16 v2: warn, never block). Every warning has a one-tap way through: the address
 // is resent with keep: true, which skips all checks. "typo" comes with a suggested fix.
@@ -614,20 +636,24 @@ async function send(){
   $("go").disabled = true; $("go").textContent = "Sending…";
   loadRecs(); // if it has not started yet (the box was filled without a tap), load it while the sign-up is on its way
   try {
-    if (!RELAY_URL) { await new Promise((r) => setTimeout(r, 500)); if (gated(email)) showInbox(email); else unlock(true, "Preview: nothing was sent. Live, the guide unlocks here."); return; }
+    if (!RELAY_URL) { await new Promise((r) => setTimeout(r, 500)); if (PLAN) unlock(true, ""); else if (gated(email)) showInbox(email); else unlock(true, "Preview: nothing was sent. Live, the guide unlocks here."); return; }
     const keep = keepTyped !== "" && keepTyped === email.toLowerCase();
     const res = await fetch(RELAY_URL, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({email, lead_magnet: KIT, ...utm, check: true, ...(keep ? {keep: true} : {})})});
     const data = await res.json().catch(() => ({}));
     if (!res.ok || !data.ok) { const x = new Error(data.error || "send"); x.suggestion = data.suggestion; throw x; }
     // New sign-ups on a gated address go to their inbox. People already on the list get no new welcome email, so their guide opens here.
+    // 2026-12-22: the quiz learns who this is here, so people already on the list get it too (before, only new sign-ups did).
+    if (store.get("ssa_e") && store.get("ssa_e") !== email) { quizId.k = ""; store.set("ssa_k", ""); qz = {}; qzKeep(); }
+    quizId.e = email;
     store.set("ssa_e", email); // kept in this browser only, so the Academy quiz can save answers to the right subscriber
-    if (!data.existing && !keep && gated(email)) showInbox(email);
+    if (PLAN) unlock(true, ""); // the quiz is what they came for, so it starts straight away; the email with their link still goes out
+    else if (!data.existing && !keep && gated(email)) showInbox(email);
     else unlock(true, data.existing ? "You're already on the list. Here's your guide." : "Done. Your guide is below. Copy the prompt now so you have it.");
     // The pop-up: new sign-ups only, and not for an address the reader kept after a "fake / temporary inbox" warning
     // (partners only pay for real readers, and junk referrals get a publication paused in the network).
     if ((RECS_FOR_EXISTING || !data.existing) && !keep) openRecs(email);
   } catch (err) {
-    $("go").disabled = false; $("go").textContent = "Claim my guide";
+    $("go").disabled = false; $("go").textContent = GO;
     if (err.message === "typo" && err.suggestion) askTypo(err.suggestion);
     else if (SIGNUP_WARNINGS[err.message]) warn(err.message);
     else if (err.message === "email") showErr("That email doesn't look right. Try again?");
@@ -648,17 +674,22 @@ const QUIZ_ON = true; // switched on 2026-12-21, Kieran's go
 const quizTest = q.get("quiz") === "test";
 // Email links carry the reader's own beehiiv id in "s" (k stays a plain label, so the guide still opens if the merge tag ever fails to fill in).
 const quizSub = (/^(sub_)?[0-9a-f]{8}-[0-9a-f-]{27}$/i.exec(q.get("s") || "") || [""])[0];
-const quizId = {k: quizSub || (/^[\w-]{8,}$/.test(q.get("k") || "") ? q.get("k") : (store.get("ssa_k") || "")), e: store.get("ssa_e") || ""};
+// 2026-12-22: only a real beehiiv id counts. A plain label (k=welcome-plain) used to be taken as one, and those answers were refused.
+const subId = (v) => { const m = /^(?:sub_)?([0-9a-f]{8}-[0-9a-f-]{27})$/i.exec(v || ""); return m ? "sub_" + m[1] : ""; };
+const quizId = {k: subId(quizSub) || subId(q.get("k")) || subId(store.get("ssa_k")), e: store.get("ssa_e") || ""};
+// A link for a different reader than this browser's last one: start clean, so nobody sees or changes another person's answers.
+if (quizId.k && subId(store.get("ssa_k")) && subId(store.get("ssa_k")) !== quizId.k) { store.set("ssa_a", "{}"); store.set("ssa_e", ""); quizId.e = ""; }
 if (quizId.k) store.set("ssa_k", quizId.k);
 const QZ_TRACK = {
   business: ["ads","brand","claim","client","coach","customers","idea","leads","marketing","team","price","pitch","invoice","product","hustle","setup","menu","verdict"],
   career: ["cert","badge","course","apply","cv","december","hidden","hired","indeed","intern","interview","mock","offer","profile","refer","remote","score","headshot","deploy","paid"],
   creator: ["channel","clip","content","edit","flop","grow","views","animate","watch","photo","codes","clone"],
+  marketing: ["team","ads","content","leads","price","flop","grow","claim","customers","marketing"], // last, so it never changes the first guess
 };
 const QZ_WHO = {f: "academy_who", q: "Which sounds most like you?", o: [
   ["run", "I run a business", "business"], ["start", "I want to start a business", "business"],
   ["job", "I have a job and want to get ahead", "career"], ["seeker", "I'm looking for a job", "career"],
-  ["creator", "I'm a content creator or content marketer", "creator"]]};
+  ["marketer", "I work in marketing", "marketing"], ["creator", "I'm a content creator", "creator"]]};
 const QZ_NOTE = "You're in good company. Thousands of people have used these guides to get ahead with AI. A few more taps and your plan is ready.";
 // 2026-12-22 (Kieran: "I'm trying to get my own data so I can see where people are at"): how sophisticated the reader is, by how much of
 // the work they hand to AI, not how often they use it. The same question in all three tracks. Elite is a "super level" few people can
@@ -669,50 +700,72 @@ const QZ_LEVEL = {f: "academy_level", sub: true, q: "What's your current level o
   ["power", "Power user", "I use tools like Claude Code or Codex to get whole jobs done."],
   ["expert", "Expert", "AI does almost everything in my professional life. I direct it and check it."],
   ["elite", "Elite", "My AI agents find the work and do it without me asking, day and night."]]};
-// 2026-12-21 (Kieran: "collect as much relevant data as we can, so we can sell back a relevant product"): the last question in
-// every track asks whether they have paid for training. It is the best single sign of who buys, and of who pays (them or work).
-const QZ_BUY = {f: "academy_buy", q: "Have you paid for a course or training in the last year?", o: [["self", "Yes, I paid myself"], ["employer", "Yes, my work paid"], ["would", "No, but I would for the right one"], ["free", "No, I stick to free"]]};
+// 2026-12-22 (Kieran: "add them all"): three questions for planning the Academy. Wording and reasons: 01 Process/Signal Service Academy - Funnel Plan.md.
+// 1. Where they are stuck: one tap, the same five answers in every track (find, reach, capture, convert, run), worded for that track.
+const qzStuck = (find, reach, capture, convert, run) => ({f: "academy_stuck", q: "Where are you most stuck right now?", o: [["find", find], ["reach", reach], ["capture", capture], ["convert", convert], ["run", run]]});
+// 2. What it earns. "also" keeps the old academy_stage answer filled in, so the answers from before this change can still be counted with these.
+const QZ_EARN = [["u1k", "Up to $1,000"], ["1k-10k", "$1,000 to $10,000"], ["10k+", "Over $10,000"], ["private", "I'd rather not say"]];
+// 3. What they have paid for: what people did, not what they say they would do. "also" keeps the old academy_buy answer (self / employer / free).
+const QZ_PAID = {f: "academy_paid", multi: true, q: "What have you paid for in the last year to help you grow?", o: [["course", "A course"], ["community", "A paid community"], ["coach", "A coach or consultant"], ["agency", "A freelancer or agency"], ["work", "My work paid for training"], ["none", "Nothing, I stick to free"]],
+  also: (v) => ({academy_buy: v === "none" ? "free" : v === "work" ? "employer" : "self"})};
 const QZ = {
   business: [
     {f: "academy_kind", q: "What kind of business?", o: [["services", "Services for clients"], ["products", "Selling products"], ["online", "Online or content business"], ["local", "Local business (shop, salon, restaurant)"], ["unsure", "Not sure yet"]]},
-    {f: "academy_stage", q: "Where is it right now?", o: [["idea", "Still an idea"], ["early", "Started, no steady customers yet"], ["solo", "Steady customers, just me"], ["team", "I have a team"]]},
-    {f: "academy_pain", multi: true, q: "What's the biggest headache this month?", o: [["customers", "Not enough customers"], ["marketing", "Marketing takes too long"], ["admin", "Admin and emails"], ["sales", "Following up and closing sales"], ["focus", "I don't know what to focus on"]]},
+    qzStuck("Working out what to sell, and who to", "Getting noticed", "Turning attention into leads", "Turning leads into paying customers", "Keeping it going without doing it all myself"),
     {note: QZ_NOTE},
     QZ_LEVEL,
+    {f: "academy_money", q: "How much does your business make a month right now?", o: [["idea", "Still an idea"], ["zero", "Started, nothing coming in yet"], ...QZ_EARN], also: (v) => ({academy_stage: {idea: "idea", zero: "early", private: "private"}[v] || "earning"})},
     {f: "academy_tools", multi: true, q: "Which of these do you already pay for?", o: [["chatgpt", "ChatGPT"], ["claude", "Claude"], ["gemini", "Gemini"], ["canva", "Canva"], ["sitebuilder", "A website or shop builder"], ["none", "None yet"]]},
     {f: "academy_win", multi: true, q: "What would a win in the next 30 days look like?", o: [["5customers", "5 new customers"], ["5hours", "5+ hours back every week"], ["marketing", "A month of marketing done"], ["firstsale", "My first sale"], ["plan", "A clear plan"]]},
-    QZ_BUY,
+    QZ_PAID,
   ],
+  // Outside the Academy (Kieran's three groups are owners, creators and marketers), so this track is short: 4 questions, or 5 with a job.
   career: [
     {f: "academy_win", multi: true, q: "What are you after?", o: [["faster", "Doing my job faster"], ["raise", "A promotion or a raise"], ["newjob", "A new job"], ["firstjob", "My first job, or a way back in"], ["freelance", "Freelance work"]]},
-    {f: "academy_kind", q: "What kind of work?", o: [["marketing", "Marketing or sales"], ["office", "Office, admin or operations"], ["finance", "Finance or legal"], ["tech", "Tech or data"], ["care", "Healthcare or education"], ["other", "Something else"]]},
-    {f: "academy_pain", multi: true, q: "What brought you here today?", o: [["behind", "I feel behind on AI"], ["expected", "My company expects me to use AI"], ["worried", "I'm worried about my job"], ["cv", "I want AI skills on my CV"], ["curious", "I'm curious"]]},
-    {note: QZ_NOTE},
+    {f: "academy_kind", only: "job", q: "What kind of work?", o: [["marketing", "Marketing or sales"], ["office", "Office, admin or operations"], ["finance", "Finance or legal"], ["tech", "Tech or data"], ["care", "Healthcare or education"], ["other", "Something else"]]},
     QZ_LEVEL,
-    {f: "academy_tools", q: "Does your work give you an AI tool?", o: [["copilot", "Yes, Copilot"], ["chatgpt", "Yes, ChatGPT or another"], ["own", "No, I use my own"], ["banned", "I'm not allowed to use AI at work"], ["notworking", "I'm not working right now"]]},
-    {f: "academy_stage", q: "Where are you in your career?", o: [["starting", "Studying or just starting"], ["early", "A few years in"], ["manager", "I manage people"], ["senior", "Senior leader"], ["between", "Between jobs"]]},
-    QZ_BUY,
+    QZ_PAID,
   ],
   creator: [
     {f: "academy_kind", q: "What do you make?", o: [["short", "Short videos"], ["long", "Long videos"], ["writing", "Posts or newsletters"], ["clients", "Marketing for a business or clients"], ["nothing", "Nothing yet"]]},
-    {f: "academy_extra", q: "Where's your main audience?", o: [["instagram", "Instagram"], ["tiktok", "TikTok"], ["youtube", "YouTube"], ["linkedin", "LinkedIn"], ["x", "X or a newsletter"]]},
-    {f: "academy_stage", q: "How big is it?", o: [["none", "Not started"], ["under1k", "Under 1,000"], ["1k-10k", "1,000 to 10,000"], ["10k-100k", "10,000 to 100,000"], ["100k+", "Bigger"]]},
+    {f: "academy_stage", q: "How big is your audience?", o: [["none", "Not started"], ["under1k", "Under 1,000"], ["1k-10k", "1,000 to 10,000"], ["10k-100k", "10,000 to 100,000"], ["100k+", "Bigger"]]},
+    qzStuck("Knowing what to make, and who for", "Getting views", "Turning viewers into followers or an email list", "Making money from it", "Keeping up with it all"),
     {note: QZ_NOTE},
     QZ_LEVEL,
-    {f: "academy_pain", multi: true, q: "What slows you down most?", o: [["ideas", "Coming up with ideas"], ["scripts", "Writing scripts or posts"], ["editing", "Editing"], ["posting", "Posting often enough"], ["views", "Getting views"]]},
+    {f: "academy_money", q: "How much does your content make a month right now?", o: [["zero", "Nothing yet"], ...QZ_EARN]},
     {f: "academy_tools", multi: true, q: "Which of these do you already pay for?", o: [["capcut", "CapCut"], ["chatgpt", "ChatGPT"], ["claude", "Claude"], ["canva", "Canva"], ["elevenlabs", "ElevenLabs"], ["none", "None yet"]]},
     {f: "academy_win", multi: true, q: "What would a win in the next 30 days look like?", o: [["1kfollowers", "My first 1,000 followers"], ["viral", "A video that takes off"], ["month", "A month of content ready"], ["money", "My first money from content"], ["client", "A client"]]},
-    QZ_BUY,
+    QZ_PAID,
+  ],
+  // 2026-12-22 (Kieran: "add I work in marketing"): the Academy's third group.
+  marketing: [
+    {f: "academy_kind", q: "Where do you do marketing?", o: [["inhouse", "In-house, for one company"], ["agency", "At an agency"], ["freelance", "Freelance, for clients"], ["learning", "Still learning it"]]},
+    {f: "academy_extra", q: "What do you mostly work on?", o: [["social", "Social media and content"], ["ads", "Ads"], ["email", "Email"], ["search", "Search (SEO)"], ["all", "A bit of everything"]]},
+    qzStuck("Knowing what our customers want", "Getting our content noticed", "Getting enough leads", "Turning leads into sales", "Keeping up with the workload"),
+    {note: QZ_NOTE},
+    QZ_LEVEL,
+    {f: "academy_tools", q: "Does your work give you an AI tool?", o: [["copilot", "Yes, Copilot"], ["chatgpt", "Yes, ChatGPT or another"], ["own", "No, I use my own"], ["banned", "I'm not allowed to use AI at work"], ["self", "I work for myself"]]},
+    {f: "academy_win", multi: true, q: "What would a win in the next 30 days look like?", o: [["leads", "More leads or sales"], ["content", "Content that does better"], ["5hours", "5+ hours back every week"], ["raise", "A promotion or a raise"], ["client", "A new client"]]},
+    QZ_PAID,
   ],
 };
-// The three guides on the plan page: chosen by one answer per track (business: headache, or "idea" stage; career: what they're after; creator: what slows them down).
+// The three guides on the plan page: chosen by one answer per track (where they are stuck, or what they're after for a career).
+// "old" = the answer used before 2026-12-22, for people who finished the earlier version.
 const QZ_PICK = {
-  business: {f: "academy_pain", customers: ["customers", "leads", "coach"], marketing: ["team", "marketing", "ads"], admin: ["invoice", "claim", "team"], sales: ["price", "client", "leads"], focus: ["verdict", "idea", "coach"], idea: ["idea", "verdict", "hustle"]},
+  business: {f: "academy_stuck", old: "academy_pain", find: ["idea", "verdict", "price"], reach: ["team", "marketing", "ads"], capture: ["leads", "customers", "coach"], convert: ["client", "price", "leads"], run: ["team", "invoice", "claim"], idea: ["idea", "verdict", "hustle"],
+    customers: ["customers", "leads", "coach"], marketing: ["team", "marketing", "ads"], admin: ["invoice", "claim", "team"], sales: ["price", "client", "leads"], focus: ["verdict", "idea", "coach"]},
   career: {f: "academy_win", faster: ["course", "cert", "badge"], raise: ["cert", "badge", "course"], newjob: ["apply", "hired", "cv"], firstjob: ["cv", "intern", "mock"], freelance: ["hustle", "setup", "remote"]},
-  creator: {f: "academy_pain", ideas: ["content", "channel", "flop"], scripts: ["content", "grow", "channel"], editing: ["edit", "clip", "animate"], posting: ["grow", "content", "clip"], views: ["flop", "grow", "views"]},
+  creator: {f: "academy_stuck", old: "academy_pain", find: ["channel", "content", "flop"], reach: ["flop", "grow", "content"], capture: ["grow", "content", "channel"], convert: ["views", "clip", "hustle"], run: ["content", "edit", "clip"],
+    ideas: ["content", "channel", "flop"], scripts: ["content", "grow", "channel"], editing: ["edit", "clip", "animate"], posting: ["grow", "content", "clip"], views: ["flop", "grow", "views"]},
+  marketing: {f: "academy_stuck", find: ["ads", "price", "leads"], reach: ["ads", "content", "flop"], capture: ["leads", "customers", "ads"], convert: ["price", "client", "leads"], run: ["team", "marketing", "content"]},
 };
+// These guides only work with Claude Code (a paid plan), so beginners and regular users get other guides first.
+const QZ_CODE = ["customers", "marketing", "edit", "clip", "views"];
+// The reader's level on the plan, and the one above it (Kieran: "I always want people to feel like they got a level to go").
+const QZ_UP = {beginner: ["Beginner", "Regular user", "use AI for real work, like writing, ideas and research"], regular: ["Regular user", "Power user", "use tools like Claude Code or Codex to get whole jobs done"], power: ["Power user", "Expert", "let AI do most of the work while you direct it and check it"], expert: ["Expert", "Elite", "have AI agents find the work and do it without you asking"], elite: ["Elite"]};
+const QZ_OLD = {never: "beginner", sometimes: "beginner", daily: "regular", builder: "power"}; // answers from before 2026-12-22
 const QZ_TITLE = {customers: "A Claude agent that finds you customers", leads: "Find businesses that already want to pay for what you sell", coach: "Let Claude coach you to your first 100 customers", team: "Make Claude your whole marketing team for a week", marketing: "Turn Claude into a marketing agency", ads: "See every ad your competitors are running", invoice: "Let Claude chase your unpaid invoices", claim: "Claim your business inside ChatGPT", price: "Test your price on 100 simulated buyers", client: "Build a business a new website before you even say hello", verdict: "Put your business idea on trial before you build it", idea: "Test your business idea on 100 fake customers", hustle: "Find the side hustle you're already qualified for", course: "Learn AI for free, from the people who make Claude", cert: "Four free AI certificates for your CV", badge: "Earn seven free AI badges for your resume", apply: "Run your whole job hunt with Claude", hired: "Test your CV on 100 fake hiring managers", cv: "Find the mistake that gets your CV rejected", intern: "Find internships posted this week", mock: "Practice your interview with a tough hiring manager", setup: "Find small businesses hiring someone to set up AI", remote: "Find remote jobs that hire from any country", content: "Claude plans your next month of Instagram", channel: "Plan a faceless YouTube channel with Claude", flop: "Find out why your Reels flop, from your own numbers", grow: "Let Claude run your Instagram", edit: "Turn your raw video into a finished short with Claude", clip: "Turn one long video into ready-to-post shorts", animate: "Turn any idea into an animated explainer", views: "Cut clips for campaigns that pay per view"};
-const QZ_ACAD = {business: "AI for business owners", career: "AI for your career", creator: "AI for creators"};
+const QZ_ACAD = {business: "AI for business owners", career: "AI for your career", creator: "AI for creators", marketing: "AI for marketers"};
 let qz = {}; try { qz = JSON.parse(store.get("ssa_a") || "{}") || {}; } catch (e) {}
 const qzKeep = () => store.set("ssa_a", JSON.stringify(qz));
 function quizSave(fields){
@@ -720,40 +773,59 @@ function quizSave(fields){
   // The email goes as "e", not "email", so a Worker from before this build answers "no email" and does nothing with it.
   try { fetch(RELAY_URL, {method: "POST", keepalive: true, headers: {"Content-Type": "application/json"}, body: JSON.stringify({quiz: true, k: quizId.k, e: quizId.e, guide: KIT, ...fields})}).catch(() => {}); } catch (e) {}
 }
+// 2026-12-22: what this reader has already answered, from our server, so someone who finished is never asked again on another phone or
+// browser, and someone who stopped half way carries on. Only for a reader known by the id in our email's link, never by a typed email.
+let qzLoaded = false;
+async function qzLoad(){
+  qzLoaded = true;
+  const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 3500);
+  try {
+    const res = await fetch(RELAY_URL, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({quizState: true, k: quizId.k}), signal: stop.signal});
+    const a = (await res.json()).answers || {};
+    if (QZ[a.academy_track]) { qz = {...qz, ...a, track: a.academy_track, done: a.academy_done === "yes" ? 1 : 0, join: a.academy_join ? 1 : 0}; qzKeep(); }
+  } catch (e) {}
+  clearTimeout(timer);
+}
+const qzSteps = () => [QZ_WHO, ...(QZ[qz.track] || []).filter((s) => !s.only || s.only === qz.academy_who)];
+const qzNext = () => { const steps = qzSteps(), i = qz.track ? steps.findIndex((s) => !s.note && !String(qz[s.f] || "").split(", ").some((v) => s.o.some((o) => o[0] === v))) : 0; return i < 0 ? steps.length : i; }; // the first question without an answer
+// After a tap, bring the top of the quiz to the top of the screen if any of it is out of view.
+function qzTop(){ const r = $("quiz").getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) window.scrollTo({top: scrollY + r.top - 10, behavior: "smooth"}); }
 function qzFrame(step, total, title){
   const body = $("qz-body"); body.textContent = "";
-  if (total) { body.append(el("p", "qz-step", step + " of " + total)); const bar = el("div", "qz-bar"), fill = el("i"); bar.append(fill); body.append(bar); requestAnimationFrame(() => { fill.style.width = Math.round(100 * (step - 1) / total) + "%"; }); }
+  if (step) { body.append(el("p", "qz-step", total ? step + " of " + total : "Question " + step)); const bar = el("div", "qz-bar"), fill = el("i"); bar.append(fill); body.append(bar); requestAnimationFrame(() => { fill.style.width = (total ? Math.round(100 * (step - 1) / total) : 0) + "%"; }); }
   if (title) body.append(el("h2", null, title));
   return body;
 }
-function qzAsk(i){
-  const steps = [QZ_WHO, ...(QZ[qz.track] || [])], total = (QZ[qz.track] || QZ.business).filter((s) => !s.note).length + 1, s = steps[i];
+function qzAsk(i, tapped){
+  const steps = qzSteps(), total = steps.filter((s) => !s.note).length, s = steps[i];
   if (!s) return qzPlan(true);
   const n = steps.slice(0, i + 1).filter((x) => !x.note).length;
+  const back = () => { const b = el("button", "qz-skip", "Back"); b.type = "button"; b.addEventListener("click", () => qzAsk(steps[i - 1].note ? i - 2 : i - 1, true)); return b; };
   if (s.note) {
     const body = qzFrame(n, total, "");
     body.append(el("p", null, s.note));
-    const go = el("button", "btn", "Continue"); go.type = "button"; go.addEventListener("click", () => qzAsk(i + 1)); body.append(go);
+    const go = el("button", "btn", "Continue"); go.type = "button"; go.addEventListener("click", () => qzAsk(i + 1, true)); body.append(go, back());
+    if (tapped) qzTop();
     return;
   }
-  const body = qzFrame(n, total, s.q);
+  const body = qzFrame(n, i ? total : 0, s.q); // question 1 decides how many there are, so it shows no total
   if (i === 0) body.insertBefore(el("p", "qz-lead", "Get your personal AI plan"), body.firstChild);
   if (s.multi) body.append(el("p", "note", "Tap all that apply."));
   let opts = s.o;
   if (i === 0) { const guess = Object.keys(QZ_TRACK).find((t) => QZ_TRACK[t].includes(KIT)); if (guess) opts = [...s.o.filter((o) => o[2] === guess), ...s.o.filter((o) => o[2] !== guess)]; }
-  const picked = new Set();
+  const picked = new Set(String(qz[s.f] || "").split(", ").filter((v) => s.o.some((o) => o[0] === v))); // coming back: the earlier answer is still ticked
   const done = (value) => {
-    if (i === 0) { const track = s.o.find((o) => o[0] === value)[2]; qz = {track, [s.f]: value}; quizSave({academy_track: track, [s.f]: value}); }
-    else { qz[s.f] = value; quizSave({[s.f]: value}); }
-    qz.at = i + 1; qzKeep(); qzAsk(i + 1);
+    const fields = {[s.f]: value, ...(s.also ? s.also(value) : {})};
+    if (i === 0) { const track = s.o.find((o) => o[0] === value)[2]; if (track !== qz.track) qz = {track}; fields.academy_track = track; }
+    Object.assign(qz, fields); quizSave(fields); qzKeep(); qzAsk(i + 1, true);
   };
   opts.forEach(([value, label, sub]) => {
-    const b = el("button", "qopt", s.sub ? "" : label); b.type = "button";
+    const b = el("button", "qopt" + (picked.has(value) ? " on" : ""), s.sub ? "" : label); b.type = "button";
     if (s.sub) { const t = el("span", "qsub", label); t.append(el("small", null, sub)); b.append(t); }
     b.addEventListener("click", () => {
       if (!s.multi) return done(value);
       if (value === "none") { picked.clear(); body.querySelectorAll(".qopt.on").forEach((x) => x.classList.remove("on")); }
-      else if (picked.delete("none")) [...body.querySelectorAll(".qopt")].pop().classList.remove("on"); // "None yet" is always the last option
+      else if (picked.delete("none")) [...body.querySelectorAll(".qopt")].pop().classList.remove("on"); // "None" is always the last option
       if (picked.has(value)) { picked.delete(value); b.classList.remove("on"); } else { picked.add(value); b.classList.add("on"); }
       $("qz-err").style.display = "none";
     });
@@ -765,20 +837,35 @@ function qzAsk(i){
     go.addEventListener("click", () => { if (!picked.size) { err.style.display = "block"; return; } done([...picked].join(", ")); });
     body.append(go, err);
   }
-  if (i === 0) { const skip = el("button", "qz-skip", $("quiz").closest("#inbox") ? "Not now" : "Not now, show me the guide"); skip.type = "button"; skip.addEventListener("click", () => { $("quiz").hidden = true; }); body.append(skip); }
+  if (i > 0) body.append(back());
+  if (i === 0 && !PLAN) { const skip = el("button", "qz-skip", $("quiz").closest("#inbox") ? "Not now" : "Not now, show me the guide"); skip.type = "button"; skip.addEventListener("click", () => { $("quiz").hidden = true; }); body.append(skip); }
+  if (tapped) qzTop();
+}
+function qzPicks(level){
+  const rule = QZ_PICK[qz.track] || QZ_PICK.business;
+  // Several answers can be picked: take each answer's guides in turn (first of each, then second of each...).
+  const lists = String(qz[rule.f] || qz[rule.old] || "").split(", ").map((v) => rule[v] || []);
+  let picks = qz.track === "business" && qz.academy_stage === "idea" ? rule.idea : [0, 1, 2].flatMap((j) => lists.map((l) => l[j]).filter(Boolean));
+  picks = [...picks, ...QZ_TRACK[qz.track].filter((x) => QZ_TITLE[x])].filter((x, j, a) => x !== KIT && a.indexOf(x) === j);
+  if (level === "beginner" || level === "regular") picks = [...picks.filter((x) => !QZ_CODE.includes(x)), ...picks.filter((x) => QZ_CODE.includes(x))];
+  return picks.slice(0, 3);
 }
 function qzPlan(fresh){
   const show = () => {
     $("qz-chrome").textContent = "your AI plan";
-    const body = qzFrame(0, 0, "Your AI plan is ready");
-    const rule = QZ_PICK[qz.track] || QZ_PICK.business;
-    // Several answers can be picked: take each answer's guides in turn (first of each, then second of each...).
-    const lists = String(qz[rule.f] || "").split(", ").map((v) => rule[v] || []);
-    let picks = qz.track === "business" && qz.academy_stage === "idea" ? rule.idea : [0, 1, 2].flatMap((j) => lists.map((l) => l[j]).filter(Boolean));
-    picks = [...picks, ...QZ_TRACK[qz.track].filter((x) => QZ_TITLE[x])].filter((x, j, a) => x !== KIT && a.indexOf(x) === j).slice(0, 3);
-    body.append(el("p", null, $("quiz").closest("#inbox") ? "Your first guide is in your inbox now. Based on your answers, these three are next. They're free too." : "Based on your answers, start with these three. They're free, like this one."));
+    const body = qzFrame(0, 0, "Your AI plan is ready"), level = QZ_OLD[qz.academy_level] || qz.academy_level, up = QZ_UP[level], inbox = $("quiz").closest("#inbox"), mail = $("open-mail");
+    if (up) {
+      const box = el("div", "qz-level"); box.append(el("p", null, "Your level: " + up[0]), el("p", null, up[1] ? "Next level, " + up[1] + ": " + up[2] + "." : "That's the top level."));
+      body.append(box);
+    }
+    if (inbox) {
+      body.append(el("p", null, "First, open the guide you asked for. It's in your inbox now."));
+      if (mail.style.display !== "none") { const m = mail.cloneNode(true); m.removeAttribute("id"); m.removeAttribute("style"); m.className = "btn qz-mail"; body.append(m); }
+    }
+    body.append(el("p", null, inbox ? "Then try these three, picked from your answers. They're free too." : "Based on your answers, start with these three. They're free" + (PLAN ? "." : ", like this one.")));
     const list = el("ol", "qz-plan");
-    picks.forEach((slug) => { const li = el("li"), a = el("a", null, QZ_TITLE[slug]); a.href = (RELAY_URL ? "/" + slug : slug + ".html") + (quizId.k ? "?k=" + encodeURIComponent(quizId.k) : ""); li.append(a); list.append(li); });
+    // k=quiz-plan opens the guide straight away (any label of 8 letters or more does); s says who the reader is, when we know.
+    qzPicks(level).forEach((slug) => { const li = el("li"), a = el("a", null, QZ_TITLE[slug]); a.href = (RELAY_URL ? "/" + slug : slug + ".html") + "?k=quiz-plan" + (quizId.k ? "&s=" + encodeURIComponent(quizId.k) : ""); li.append(a); list.append(li); });
     body.append(list);
     const acad = el("div", "qz-acad");
     acad.append(el("p", "qz-step", "coming soon"), el("h2", null, "Signal Service Academy: " + QZ_ACAD[qz.track]));
@@ -787,25 +874,36 @@ function qzPlan(fresh){
     join.addEventListener("click", () => { qz.join = 1; qzKeep(); quizSave({academy_join: qz.track}); join.textContent = "You're on the founding list"; join.disabled = true; note.textContent = "Done. We'll email you first when it opens."; });
     const note = el("p", "small", qz.join ? "We'll email you first when it opens." : "Free to join. No payment, just first in line.");
     acad.append(join, note); body.append(acad);
+    // Optional, in their own words (2026-12-22). Not on the career plan: the Academy is for owners, creators and marketers.
+    if (qz.track !== "career" && !qz.academy_tried) {
+      const tried = el("div", "qz-tried"), label = el("label", null, "What have you tried that didn't work?"), box = el("textarea"), send = el("button", "qz-send", "Send"); send.type = "button";
+      label.htmlFor = box.id = "qz-tried"; box.maxLength = 300; box.rows = 3; box.placeholder = "Optional. It helps us build the right thing.";
+      send.addEventListener("click", () => { const v = box.value.replace(/\s+/g, " ").trim(); if (!v) return box.focus(); qz.academy_tried = v; qzKeep(); quizSave({academy_tried: v}); tried.textContent = ""; tried.append(el("p", null, "Thank you. That really helps.")); });
+      tried.append(label, box, send); body.append(tried);
+    }
+    const redo = el("button", "qz-skip", "Change my answers"); redo.type = "button"; redo.addEventListener("click", () => { qz.done = 0; $("qz-chrome").textContent = "60-second quiz"; qzAsk(0, true); }); body.append(redo);
+    if (fresh) qzTop();
   };
   if (!fresh) return show();
   qz.done = 1; qzKeep(); quizSave({academy_done: "yes"});
-  const all = (QZ[qz.track] || QZ.business).filter((s) => !s.note).length + 1, body = qzFrame(all, all, "Building your plan…"); body.querySelector(".qz-bar i").style.width = "100%";
+  const all = qzSteps().filter((s) => !s.note).length, body = qzFrame(all, all, "Building your plan…"); body.querySelector(".qz-bar i").style.width = "100%";
   body.append(el("p", "note", "Matching your answers to our guides."));
+  qzTop();
   setTimeout(show, 1400);
 }
-function showQuiz(){
+async function showQuiz(){
   if (!(QUIZ_ON || quizTest || !RELAY_URL)) return;
-  if (RELAY_URL && !quizId.k && !quizId.e) return; // nobody to save the answers to (an old return visit): no quiz
+  if (RELAY_URL && !quizId.k && !quizId.e) { if (PLAN) { $("kit").hidden = true; $("gate").hidden = false; document.body.classList.remove("open"); } return; } // nobody to save the answers to: no quiz (the link in our emails says who the reader is)
   $("quiz").hidden = false;
-  if (qz.done) qzPlan(false); else qzAsk(qz.track ? (qz.at || 0) : 0);
+  if (RELAY_URL && quizId.k && !qz.done && !qzLoaded) { qzFrame(0, 0, "").append(el("p", "note", "One moment…")); await qzLoad(); }
+  if (qz.done) qzPlan(false); else qzAsk(qzNext());
   // A link that ends #quiz (the quiz reminder email, the welcome email's last line) lands on the quiz, not the top of the guide.
   if (location.hash === "#quiz") setTimeout(() => $("quiz").scrollIntoView({behavior: "smooth", block: "start"}), 400);
 }
 // ---- Phone preview (2026-12-21): the picture of the guide under the email box, as the Rundown's free-guide page has. ----
 // It is a shrunken copy of this page's own guide sections inside a phone frame, so every guide gets the right picture with no
 // image to make. The copy has its ids removed (the real sections keep theirs) and cannot be tapped or selected.
-if (!$("gate").hidden) {
+if (!$("gate").hidden && !PLAN) { // the quiz page has no guide to picture
   const mini = el("div", "mini"), h = document.querySelector("h1");
   if (h) mini.append(el("h1", null, h.textContent));
   [...$("kit").querySelectorAll(":scope > section.win")].filter((x) => !x.id && !x.hidden).slice(0, 3).forEach((x) => mini.append(x.cloneNode(true)));
