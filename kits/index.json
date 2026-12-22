@@ -181,7 +181,8 @@
     "title": "Test your price on 100 simulated buyers",
     "line": "One free prompt tests three prices on 100 simulated buyers and shows why people walk away.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/3a71aa4684fd3fe7199a43b4867f9496fe16349e/reels/2026-12-21/price-cover.jpg",
-    "tags": "price pricing small business product subscription customers test simulate buyers profit revenue claude founder shop"
+    "tags": "price pricing small business product subscription customers test simulate buyers profit revenue claude founder shop",
+    "popular": 8
   },
   {
     "slug": "grad",
@@ -279,7 +280,8 @@
     "title": "Make your Claude usage limit last longer",
     "line": "One line in Claude Code: a cheaper model does the work and the smartest one steps in only when needed.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/34780e83ac4484252371cae99730920c397c2b3e/reels/2026-12-14/advisor-cover.jpg",
-    "tags": "claude code advisor usage limit opus sonnet haiku cost developer coding tokens anthropic"
+    "tags": "claude code advisor usage limit opus sonnet haiku cost developer coding tokens anthropic",
+    "popular": 9
   },
   {
     "slug": "europe",
@@ -298,7 +300,8 @@
     "tags": "claude ultra open source free plan anthropic github developer coding maintainer pull requests",
     "again": [
       "2026-12-25 22:00"
-    ]
+    ],
+    "popular": 6
   },
   {
     "slug": "game",
@@ -314,7 +317,8 @@
     "title": "Four free AI certificates for your CV",
     "line": "Four AI courses from Anthropic, OpenAI, Google and IBM, each ending in a badge for your CV.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/dda35cb4bdc1f08deb3fb8eca80591e1b5143164/reels/2026-12-12/cert-cover.jpg",
-    "tags": "certificate certification course ai cv resume linkedin anthropic openai google ibm learn career badge"
+    "tags": "certificate certification course ai cv resume linkedin anthropic openai google ibm learn career badge",
+    "popular": 7
   },
   {
     "slug": "setup",
@@ -466,7 +470,8 @@
     "title": "Learn AI for free, from the people who make Claude",
     "line": "Anthropic's 29 free courses: the five to take first, and how to put the badge on your CV.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/330450e0caf72cbe920d33ca8bfacf06ff3282b7/reels/2026-11-30/course-cover.jpg",
-    "tags": "free courses ai course learn anthropic claude academy badge certificate cv career skills training beginner"
+    "tags": "free courses ai course learn anthropic claude academy badge certificate cv career skills training beginner",
+    "popular": 10
   },
   {
     "slug": "headshot",
@@ -570,7 +575,8 @@
     "title": "Run your whole job hunt with Claude",
     "line": "Career Ops: scans 180 companies, scores every job out of 5 against your CV, drafts the rest. You press submit.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/95363e239740ca093b14513aa9c9def992c2d1e0/reels/2026-11-23/apply-cover.jpg",
-    "tags": "jobs job search job hunt cv resume applications interview career hiring recruiter apply"
+    "tags": "jobs job search job hunt cv resume applications interview career hiring recruiter apply",
+    "popular": 5
   },
   {
     "slug": "jarvis",
@@ -613,7 +619,8 @@
     "tags": "customers clients leads sales cold email outreach lead generation small business freelancer agency sellbird harvey",
     "again": [
       "2026-12-23 22:00"
-    ]
+    ],
+    "popular": 3
   },
   {
     "slug": "hired",
@@ -640,7 +647,8 @@
     "tags": "youtube video skill learn claude code watch training",
     "again": [
       "2026-12-24 22:00"
-    ]
+    ],
+    "popular": 4
   },
   {
     "slug": "content",
@@ -659,7 +667,8 @@
     "tags": "business idea startup side hustle customers product test",
     "again": [
       "2026-12-21 22:00"
-    ]
+    ],
+    "popular": 1
   },
   {
     "slug": "moves",
@@ -678,7 +687,8 @@
     "tags": "marketing seo ads emails agency homepage skills",
     "again": [
       "2026-12-22 22:00"
-    ]
+    ],
+    "popular": 2
   },
   {
     "slug": "cv",
