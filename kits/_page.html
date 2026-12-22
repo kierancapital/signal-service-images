@@ -214,7 +214,8 @@ ul.found em{font-size:13px;font-weight:600}
 .prompt{background:var(--ink);color:#F5F5F7;border:0;border-radius:16px;padding:20px 20px 18px}
 .copy,.copy.light{background:var(--green);color:var(--ink);font-weight:700}
 .copy.done,.copy.light.done{background:var(--white);color:var(--ink)}
-#quiz{background:var(--ink);border:0;border-radius:24px;padding:30px 20px 28px;color:#F5F5F7;margin:0 0 14px}
+/* 2026-12-22: "#kit #quiz" is needed too. Inside an opened guide "#kit .win" won, so the panel was light grey under white questions. */
+#quiz,#kit #quiz{background:var(--ink);border:0;border-radius:24px;padding:30px 20px 28px;color:#F5F5F7;margin:0 0 14px}
 #quiz h2{color:#fff;font-size:24px}
 #quiz p,#quiz .note{color:#A1A1A6}
 #quiz .qz-lead{font-size:30px;line-height:1.08;letter-spacing:-0.03em;font-weight:700;color:#fff;margin:0 0 22px}
@@ -222,6 +223,8 @@ ul.found em{font-size:13px;font-weight:600}
 #quiz .qz-bar{height:5px;background:#2C2C2E}
 #quiz .qopt{background:#1C1C1E;border:1.5px solid #3A3A3C;color:#fff;font-weight:600;box-shadow:none}
 #quiz .qopt:hover{border-color:#8E8E93}
+#quiz .qsub small{display:block;margin-top:3px;font-size:15px;line-height:1.35;font-weight:400;color:#A1A1A6}
+#quiz .qopt.on small,#quiz .qopt:active small{color:var(--ink)}
 #quiz .qopt:after{border-color:#636366}
 #quiz .qopt.on,#quiz .qopt:active{background:var(--green);border-color:var(--green);color:var(--ink)}
 #quiz .qopt.on:after{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%2300D97E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat;border-color:var(--ink)}
@@ -235,7 +238,7 @@ ul.found em{font-size:13px;font-weight:600}
 #quiz a:not(.btn):not([href^="/"]){color:#fff}
 @media (min-width:700px){
   #kit .win{padding:32px 36px 34px}
-  #quiz{padding:40px 40px 38px}
+  #quiz,#kit #quiz{padding:40px 40px 38px}
   #quiz .qz-lead{font-size:36px}
 }
 /* v10.1: prompt first, quiz under it; an opened guide drops the sales line and goes headline, then prompt. */
@@ -657,7 +660,15 @@ const QZ_WHO = {f: "academy_who", q: "Which sounds most like you?", o: [
   ["job", "I have a job and want to get ahead", "career"], ["seeker", "I'm looking for a job", "career"],
   ["creator", "I'm a content creator or content marketer", "creator"]]};
 const QZ_NOTE = "You're in good company. Thousands of people have used these guides to get ahead with AI. A few more taps and your plan is ready.";
-const QZ_LEVEL = {f: "academy_level", q: "How much do you use AI today?", o: [["never", "Never really"], ["sometimes", "Now and then"], ["daily", "Most days"], ["builder", "I've built automations with it"]]};
+// 2026-12-22 (Kieran: "I'm trying to get my own data so I can see where people are at"): how sophisticated the reader is, by how much of
+// the work they hand to AI, not how often they use it. The same question in all three tracks. Elite is a "super level" few people can
+// honestly pick. sub: true = the third item is a smaller line under the label. Before this the answers were never / sometimes / daily / builder.
+const QZ_LEVEL = {f: "academy_level", sub: true, q: "What's your current level of experience with AI?", o: [
+  ["beginner", "Beginner", "I've barely used it, or I just ask it questions in a chat."],
+  ["regular", "Regular user", "I use it for work, like writing, ideas and research."],
+  ["power", "Power user", "I use tools like Claude Code or Codex to get whole jobs done."],
+  ["expert", "Expert", "AI does almost everything in my professional life. I direct it and check it."],
+  ["elite", "Elite", "My AI agents find the work and do it without me asking, day and night."]]};
 // 2026-12-21 (Kieran: "collect as much relevant data as we can, so we can sell back a relevant product"): the last question in
 // every track asks whether they have paid for training. It is the best single sign of who buys, and of who pays (them or work).
 const QZ_BUY = {f: "academy_buy", q: "Have you paid for a course or training in the last year?", o: [["self", "Yes, I paid myself"], ["employer", "Yes, my work paid"], ["would", "No, but I would for the right one"], ["free", "No, I stick to free"]]};
@@ -687,6 +698,7 @@ const QZ = {
     {f: "academy_extra", q: "Where's your main audience?", o: [["instagram", "Instagram"], ["tiktok", "TikTok"], ["youtube", "YouTube"], ["linkedin", "LinkedIn"], ["x", "X or a newsletter"]]},
     {f: "academy_stage", q: "How big is it?", o: [["none", "Not started"], ["under1k", "Under 1,000"], ["1k-10k", "1,000 to 10,000"], ["10k-100k", "10,000 to 100,000"], ["100k+", "Bigger"]]},
     {note: QZ_NOTE},
+    QZ_LEVEL,
     {f: "academy_pain", multi: true, q: "What slows you down most?", o: [["ideas", "Coming up with ideas"], ["scripts", "Writing scripts or posts"], ["editing", "Editing"], ["posting", "Posting often enough"], ["views", "Getting views"]]},
     {f: "academy_tools", multi: true, q: "Which of these do you already pay for?", o: [["capcut", "CapCut"], ["chatgpt", "ChatGPT"], ["claude", "Claude"], ["canva", "Canva"], ["elevenlabs", "ElevenLabs"], ["none", "None yet"]]},
     {f: "academy_win", multi: true, q: "What would a win in the next 30 days look like?", o: [["1kfollowers", "My first 1,000 followers"], ["viral", "A video that takes off"], ["month", "A month of content ready"], ["money", "My first money from content"], ["client", "A client"]]},
@@ -715,7 +727,7 @@ function qzFrame(step, total, title){
   return body;
 }
 function qzAsk(i){
-  const steps = [QZ_WHO, ...(QZ[qz.track] || [])], total = QZ.business.filter((s) => !s.note).length + 1, s = steps[i];
+  const steps = [QZ_WHO, ...(QZ[qz.track] || [])], total = (QZ[qz.track] || QZ.business).filter((s) => !s.note).length + 1, s = steps[i];
   if (!s) return qzPlan(true);
   const n = steps.slice(0, i + 1).filter((x) => !x.note).length;
   if (s.note) {
@@ -735,8 +747,9 @@ function qzAsk(i){
     else { qz[s.f] = value; quizSave({[s.f]: value}); }
     qz.at = i + 1; qzKeep(); qzAsk(i + 1);
   };
-  opts.forEach(([value, label]) => {
-    const b = el("button", "qopt", label); b.type = "button";
+  opts.forEach(([value, label, sub]) => {
+    const b = el("button", "qopt", s.sub ? "" : label); b.type = "button";
+    if (s.sub) { const t = el("span", "qsub", label); t.append(el("small", null, sub)); b.append(t); }
     b.addEventListener("click", () => {
       if (!s.multi) return done(value);
       if (value === "none") { picked.clear(); body.querySelectorAll(".qopt.on").forEach((x) => x.classList.remove("on")); }
@@ -777,7 +790,7 @@ function qzPlan(fresh){
   };
   if (!fresh) return show();
   qz.done = 1; qzKeep(); quizSave({academy_done: "yes"});
-  const body = qzFrame(7, 7, "Building your plan…"); body.querySelector(".qz-bar i").style.width = "100%";
+  const all = (QZ[qz.track] || QZ.business).filter((s) => !s.note).length + 1, body = qzFrame(all, all, "Building your plan…"); body.querySelector(".qz-bar i").style.width = "100%";
   body.append(el("p", "note", "Matching your answers to our guides."));
   setTimeout(show, 1400);
 }
