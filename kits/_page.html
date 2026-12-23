@@ -270,16 +270,25 @@ body.plan #kit>section:not(#quiz),body.plan #bonus,body.plan.open .wrap>section:
 #quiz .qz-tried textarea{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.4;color:#fff;background:#1C1C1E;border:1.5px solid #3A3A3C;border-radius:12px;padding:14px 16px;resize:vertical;min-height:84px}
 #quiz .qz-tried textarea:focus{outline:none;border-color:var(--green)}
 #quiz .qz-send{font:inherit;font-size:16px;font-weight:600;color:#fff;background:#2C2C2E;border:0;border-radius:12px;padding:12px 22px;margin:12px 0 0;cursor:pointer}
-/* v10.7 (2026-12-23): the plan prompt, filled in from the reader's own answers. */
+/* v10.7 and v10.8 (2026-12-23): the plan prompt, filled in from the reader's own answers. */
 #quiz .qz-mine{margin:0 0 30px}
 #quiz .qz-mine h2,#quiz .qz-more{color:#fff;font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-0.02em;margin:0 0 8px}
 #quiz .qz-mine p{margin:0 0 16px}
-#quiz .qz-mine .prompt{background:#1C1C1E;border:1.5px solid #3A3A3C;padding:18px 18px 20px;margin:0}
-#quiz .qz-mine .prompt.short{max-height:330px;overflow:hidden}
-#quiz .qz-mine .prompt.short:after{content:"";position:absolute;left:0;right:0;bottom:0;height:96px;border-radius:0 0 14px 14px;background:linear-gradient(rgba(28,28,30,0),#1C1C1E 88%)}
+#quiz .qz-mine label{display:block;color:#fff;font-weight:600;font-size:16px;line-height:1.35;margin:20px 0 9px}
+#quiz .qz-mine textarea{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.45;color:#fff;background:#1C1C1E;border:1.5px solid #3A3A3C;border-radius:12px;padding:13px 15px;margin:0;resize:none;overflow:hidden}
+#quiz .qz-mine textarea::placeholder{color:#8E8E93;opacity:1}
+#quiz .qz-mine textarea:focus{outline:none;border-color:var(--green)}
+#quiz .qz-mine p.small{font-size:14px;line-height:1.45;color:#A1A1A6;margin:12px 0 0}
+#quiz .qz-mine textarea.prompt{white-space:pre-wrap;line-height:1.55;padding:17px 17px 20px}
+#quiz .qz-edit{position:relative;overflow:hidden;background:#1C1C1E;border:1.5px solid #3A3A3C;border-radius:12px}
+#quiz .qz-edit:focus-within{border-color:var(--green)}
+#quiz .qz-edit textarea.prompt{border:0;border-radius:0;background:none}
+#quiz .qz-edit.short textarea.prompt{max-height:327px;-webkit-mask-image:linear-gradient(#000 68%,transparent 95%);mask-image:linear-gradient(#000 68%,transparent 95%)}
+#quiz .qz-links{display:flex;justify-content:center;gap:24px}
+#quiz .qz-mine .qz-links .qz-skip{margin:16px 0 0}
+#quiz .qz-mine .qz-skip[hidden]{display:none}
 #quiz .qz-mine .btn{margin:14px 0 0}
 #quiz .qz-mine .btn.done{background:var(--white)}
-#quiz .qz-mine .qz-skip{margin:16px auto 0}
 .bonus{font-size:15px;line-height:1.4;font-weight:600;color:var(--ink);margin:14px 0 0}
 [hidden]{display:none!important}
 
@@ -921,20 +930,82 @@ function qzPrompt(){
   return [
     "Act as a practical " + QZ_ROLE[T] + ". Build me a 30-day plan I can really follow.",
     "About me:\n" + about.join("\n"),
-    "Before you write the plan, ask me up to 3 short questions, one at a time. Start with how many hours a week I have. Wait for my answers.",
+    "Before you write the plan, ask me up to 3 short questions, one at a time. Start with how many hours a week I have. Skip anything I've already told you. Wait for my answers.",
     "Then give me:\n1. The one thing to focus on this month, and why.\n2. A plan for each of the 4 weeks, with three tasks a week at most and how long each one takes.\n3. One task each week that AI can do for me, with the exact prompt to paste.\n4. What to ignore this month.\n5. One number to check every Friday, so I know it's working.",
     (unsettled ? "If what I sell isn't clear yet, help me settle that first. " : "") + (first || ""),
-    "Rules: use plain English and short sentences. Make it fit my answers, with no generic advice. " + (chat ? "Only use a normal AI chat, no coding tools. " : level ? "You can suggest tools like Claude Code or Codex where they save real time. " : "") + "If my goal is too big for 30 days, say so and give me a realistic version. Don't promise me money or results. If you're not sure about something, tell me.",
+    "Rules: use plain English and short sentences. Make it fit my details and answers, with no generic advice. " + (chat ? "Only use a normal AI chat, no coding tools. " : level ? "You can suggest tools like Claude Code or Codex where they save real time. " : "") + "If my goal is too big for 30 days, say so and give me a realistic version. Don't promise me money or results. If you're not sure about something, tell me.",
     "When the plan is done, ask me if I want to start week 1, task 1 now.",
   ].filter(Boolean).join("\n\n");
 }
+// v10.8 (2026-12-23, Kieran: "editable prompt where they can put in their own details ... encourage them to put as much detail as possible"):
+// three boxes, picked by their answers. Each is [question, how it reads in the prompt, example]. What they type goes into the prompt as they
+// type, and the prompt can be edited by hand too. It is kept in this browser only and is never sent to us.
+function qzOwn(){
+  const T = QZ[qz.track] ? qz.track : "business", more = (eg) => ["Anything else the plan should know?", "Also worth knowing", eg];
+  if (T === "creator") {
+    const fresh = qz.academy_kind === "nothing" || qz.academy_stage === "none";
+    return [fresh ? ["What could you make content about, and who would it be for?", "What I could make content about", "Cheap home workouts, for busy moms"] : ["What do you make content about, and who is it for?", "What I make content about", "Cheap home workouts, for busy moms"],
+      fresh ? ["Where do you want to post, and who do you like watching?", "Where I want to post", "TikTok. I like short, funny cooking videos"] : ["Where do you post, and what has done best so far?", "Where I post, and what did best", "TikTok. A 20-second stretch video got 4,000 views"],
+      more("4 hours a week, just my phone, I don't want to show my face")];
+  }
+  if (T === "marketing") {
+    const learning = qz.academy_kind === "learning", clients = qz.academy_kind === "agency" || qz.academy_kind === "freelance";
+    return [learning ? ["What kind of marketing job or work do you want?", "The marketing work I want", "Social media for a sports brand"] : clients ? ["What do your clients sell, and who buys it?", "What my clients sell", "Dentists and gyms, mostly local families"] : ["What does your company sell, and who buys it?", "What my company sells", "Payroll software, for firms with 10 to 50 staff"],
+      learning ? ["What have you done so far?", "What I've done so far", "Two short courses, and I ran my cousin's cafe page"] : ["What are you working on right now?", "What I'm working on now", "A spring launch, 3,000 people on our email list, about 40 leads a month"],
+      more("6 hours a week for this, no ad budget, my boss cares most about leads")];
+  }
+  if (T === "career") {
+    const seeker = qz.academy_who === "seeker", goal = String(qz.academy_win || "").split(", ")[0], next = {faster: ["Which task eats the most of your time?", "The task that takes the longest", "A sales report every Monday, about 3 hours"], raise: ["What work are you most proud of this year?", "My best work this year", "I trained 4 new people and cut late orders by half"],
+      newjob: ["What job do you want next?", "The job I want", "Project coordinator, remote, from $60,000"], firstjob: ["What job would you like?", "The job I'd like", "Receptionist or admin assistant, near home"], freelance: ["What could you do for clients?", "What I could do for clients", "Bookkeeping for small shops"]}[seeker && (goal === "faster" || goal === "raise") ? "newjob" : goal];
+    return [seeker ? ["What have you done so far? Jobs, school, volunteering, anything", "My experience so far", "3 years in a clothes store, now finishing a business course"] : ["What's your job, and what fills most of your week?", "My job", "Office manager. Invoices, schedules and a lot of email"],
+      next || ["What would you like to change first?", "What I'd like to change first", "Less time on email"], more("3 evenings a week, I need results by March")];
+  }
+  if (qz.academy_money === "idea" || qz.academy_kind === "unsure" || (qz.academy_who === "start" && qz.academy_stuck === "find")) return [
+    ["What are you good at, or what have you done for work?", "What I'm good at", "8 years in a restaurant kitchen, and I'm good with spreadsheets"],
+    ["Any ideas so far, even rough ones?", "My ideas so far", "Meals for new parents, or helping cafes cut food waste"], more("5 hours a week, $100 to spend, I live in a small town")];
+  return [["What do you sell, and what does it cost?", "What I sell", "Mobile dog grooming in Austin, $60 a visit"], qz.academy_money === "zero" || qz.academy_stage === "early" ? ["Who do you want as customers, and where are they?", "The customers I want", "Busy owners with older dogs, in local Facebook groups"] : ["Who are your best customers, and how do they find you?", "My best customers", "Busy owners with older dogs. Mostly word of mouth"],
+    more("5 hours a week, $100 to spend, Facebook ads didn't work for me")];
+}
+// Puts one detail into the prompt, changes it, or takes it out when the box is empty. Only that line is touched, so edits made by hand stay.
+function qzPut(text, label, value, order){
+  const lines = text.split("\n"), head = "In my own words:", key = "- " + label + ": ", at = lines.findIndex((l) => l.startsWith(key)), top = lines.indexOf(head);
+  value = value.replace(/\s+/g, " ").trim();
+  if (at >= 0) {
+    if (value) lines[at] = key + value;
+    else { lines.splice(at, 1); if (top >= 0 && !(lines[top + 1] || "").startsWith("- ")) lines.splice(top, lines[top + 1] === "" ? 2 : 1); }
+  } else if (value && top >= 0) { // in the same order as the boxes, whichever one is filled in first
+    const later = order.slice(order.indexOf(label) + 1); let end = top + 1;
+    while ((lines[end] || "").startsWith("- ") && !later.some((l) => lines[end].startsWith("- " + l + ": "))) end++;
+    lines.splice(end, 0, key + value); }
+  else if (value) { const about = lines.indexOf("About me:"); lines.splice(about < 0 ? 0 : about, 0, head, key + value, ""); }
+  return lines.join("\n");
+}
 function qzMine(){
-  const box = el("div", "qz-mine"), text = qzPrompt(), show = el("div", "prompt short", text);
-  box.append(el("h2", null, "Your 30-day plan"), el("p", null, "This prompt already has your answers in it. Paste it into ChatGPT, Claude or Gemini. It asks you up to three quick questions, then writes your plan. The free versions work."), show);
-  const copy = copyButton("Copy my plan prompt", () => text); copy.className = "btn"; box.append(copy);
-  const more = el("button", "qz-skip", "See the whole prompt"); more.type = "button";
-  more.addEventListener("click", () => { more.textContent = show.classList.toggle("short") ? "See the whole prompt" : "Show less"; });
-  box.append(more);
+  const box = el("div", "qz-mine"), base = qzPrompt(), rows = qzOwn(), labels = rows.map((r) => r[1]), had = qz.mine || {}, own = {};
+  rows.forEach(([, label]) => { if ((had.own || {})[label]) own[label] = had.own[label]; });
+  const built = () => rows.reduce((text, [, label]) => qzPut(text, label, own[label] || "", labels), base);
+  const edit = el("textarea", "prompt"), wrap = el("div", "qz-edit short"), more = el("button", "qz-skip", "See the whole prompt"), undo = el("button", "qz-skip", "Undo my edits");
+  edit.id = "qz-prompt"; edit.spellcheck = false; more.type = undo.type = "button";
+  edit.value = had.base === base && had.text ? had.text : built(); // new answers bring a new prompt, and the details they typed are kept
+  const fit = (n) => { n.style.height = "auto"; n.style.height = n.scrollHeight + 4 + "px"; };
+  const keep = () => { qz.mine = {base, own, text: edit.value}; qzKeep(); undo.hidden = edit.value === built(); fit(edit); };
+  const open = (yes) => { wrap.classList.toggle("short", !yes); more.textContent = yes ? "Show less" : "See the whole prompt"; if (!yes) edit.scrollTop = 0; };
+  box.append(el("h2", null, "Your 30-day plan"), el("p", null, "Your answers have written you a prompt. Now make it yours: the more detail you add, the better your plan will be."));
+  rows.forEach(([ask, label, eg], i) => {
+    const name = el("label", null, ask), field = el("textarea"); name.htmlFor = field.id = "qz-own" + i; field.rows = 2; field.maxLength = 1000; field.placeholder = "Like: " + eg; field.value = own[label] || "";
+    field.addEventListener("input", () => { own[label] = field.value; edit.value = qzPut(edit.value, label, field.value, labels); fit(field); keep(); });
+    box.append(name, field);
+  });
+  box.append(el("p", "small", "We never see what you type here. Leave out private things, like passwords or client names."));
+  const title = el("label", null, "Your prompt. Tap it to change anything"); title.htmlFor = edit.id;
+  ["focus", "click"].forEach((w) => edit.addEventListener(w, () => open(true))); edit.addEventListener("input", keep);
+  wrap.append(edit); box.append(title, wrap);
+  const copy = copyButton("Copy my plan prompt", () => edit.value); copy.className = "btn"; box.append(copy);
+  more.addEventListener("click", () => open(wrap.classList.contains("short")));
+  undo.addEventListener("click", () => { edit.value = built(); keep(); }); undo.hidden = edit.value === built();
+  const links = el("div", "qz-links"); links.append(more, undo); box.append(links);
+  box.append(el("p", "small", "Paste it into ChatGPT, Claude or Gemini. It asks you up to three quick questions, then writes your plan. The free versions work."));
+  requestAnimationFrame(() => box.querySelectorAll("textarea").forEach((n) => { if (n.value) fit(n); }));
   return box;
 }
 function qzPlan(fresh){
