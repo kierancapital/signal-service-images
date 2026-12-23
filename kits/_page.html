@@ -270,6 +270,16 @@ body.plan #kit>section:not(#quiz),body.plan #bonus,body.plan.open .wrap>section:
 #quiz .qz-tried textarea{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.4;color:#fff;background:#1C1C1E;border:1.5px solid #3A3A3C;border-radius:12px;padding:14px 16px;resize:vertical;min-height:84px}
 #quiz .qz-tried textarea:focus{outline:none;border-color:var(--green)}
 #quiz .qz-send{font:inherit;font-size:16px;font-weight:600;color:#fff;background:#2C2C2E;border:0;border-radius:12px;padding:12px 22px;margin:12px 0 0;cursor:pointer}
+/* v10.7 (2026-12-23): the plan prompt, filled in from the reader's own answers. */
+#quiz .qz-mine{margin:0 0 30px}
+#quiz .qz-mine h2,#quiz .qz-more{color:#fff;font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-0.02em;margin:0 0 8px}
+#quiz .qz-mine p{margin:0 0 16px}
+#quiz .qz-mine .prompt{background:#1C1C1E;border:1.5px solid #3A3A3C;padding:18px 18px 20px;margin:0}
+#quiz .qz-mine .prompt.short{max-height:330px;overflow:hidden}
+#quiz .qz-mine .prompt.short:after{content:"";position:absolute;left:0;right:0;bottom:0;height:96px;border-radius:0 0 14px 14px;background:linear-gradient(rgba(28,28,30,0),#1C1C1E 88%)}
+#quiz .qz-mine .btn{margin:14px 0 0}
+#quiz .qz-mine .btn.done{background:var(--white)}
+#quiz .qz-mine .qz-skip{margin:16px auto 0}
 .bonus{font-size:15px;line-height:1.4;font-weight:600;color:var(--ink);margin:14px 0 0}
 [hidden]{display:none!important}
 
@@ -850,6 +860,82 @@ function qzPicks(level){
   if (level === "beginner" || level === "regular") picks = [...picks.filter((x) => !QZ_CODE.includes(x)), ...picks.filter((x) => QZ_CODE.includes(x))];
   return picks.slice(0, 3);
 }
+// v10.7 (2026-12-23, Kieran: "develop step number 1 and roll it out"): the personal plan is a prompt written from the reader's own answers.
+// They paste it into ChatGPT, Claude or Gemini, which asks a few questions and writes their 30 days. No new questions, nothing sent anywhere.
+// Wording rules and how to change it: 01 Process/Signal Service Academy - Funnel Plan.md, 2026-12-23.
+const QZ_ROLE = {business: "small business coach", career: "career coach", creator: "coach for content creators", marketing: "marketing coach"};
+const QZ_EARNS = {business: {idea: "still an idea", zero: "started, nothing coming in yet", u1k: "makes up to $1,000 a month", "1k-10k": "makes $1,000 to $10,000 a month", "10k+": "makes over $10,000 a month"},
+  creator: {zero: "nothing yet", u1k: "up to $1,000 a month", "1k-10k": "$1,000 to $10,000 a month", "10k+": "over $10,000 a month"}};
+const QZ_WORKAI = {copilot: "My work gives me Copilot.", chatgpt: "My work gives me ChatGPT or another AI tool.", own: "I use my own AI tools.", banned: "I'm not allowed to use AI at work, so never ask me to put work information into it.", self: "I work for myself."};
+// Answers from before 2026-12-22 that are no longer options: what they said, and the nearest of today's five.
+const QZ_OLDPAIN = {customers: ["Not enough customers", "reach"], marketing: ["Marketing takes too long", "reach"], admin: ["Admin and emails", "run"], sales: ["Following up and closing sales", "convert"], focus: ["I don't know what to focus on", "find"],
+  ideas: ["Coming up with ideas", "find"], scripts: ["Writing scripts or posts", "reach"], editing: ["Editing", "run"], posting: ["Posting often enough", "run"], views: ["Getting views", "reach"]};
+const QZ_OLDSTAGE = {early: "started, no steady customers yet", solo: "steady customers, just me", team: "I have a team"};
+// What week 1 must do: by where they are stuck, or by what they are after for a career.
+const QZ_WEEK1 = {
+  business: {find: "Week 1 has to end with a decision. Give me 5 specific things I could sell, who would buy each one, and a quick way to check that people want it. Then help me pick one.",
+    reach: "In week 1, help me pick one place where my customers already are, then write my first three posts or messages for it.",
+    capture: "In week 1, help me set up one simple way for interested people to leave their details or message me, and write the words for it.",
+    convert: "In week 1, write me a short, clear offer and a follow-up message for people who showed interest but didn't buy.",
+    run: "In week 1, help me list everything I do in a normal week, then pick the one job AI could take off me first."},
+  creator: {find: "Week 1 has to end with a decision. Give me 5 specific topics and who each one is for, help me pick one, then give me 10 ideas for it.",
+    reach: "In week 1, ask me about my last 5 posts (topic, opening line, views). Work out what the best ones share and write 5 new openings in that shape. If I haven't posted yet, help me plan my first 5.",
+    capture: "In week 1, write one clear reason to follow me, one line that asks for it, and one free thing I could give people who join my email list.",
+    convert: "In week 1, give me 3 realistic ways someone with my audience can earn from content and what each one needs. Then help me pick one.",
+    run: "In week 1, build me a weekly routine that fits my hours, with one session where I make several pieces at once."},
+  marketing: {find: "In week 1, give me 10 good questions to ask our customers, then help me sort their answers into themes.",
+    reach: "In week 1, ask me about our last 5 pieces of content. Work out what the best ones share and write 5 new ideas in that shape.",
+    capture: "In week 1, help me find the step where we lose the most possible leads, and fix that one first.",
+    convert: "In week 1, write a follow-up for leads that went quiet, three short messages at most.",
+    run: "In week 1, help me list everything on my plate, then pick the one repeating job AI could take off me first."},
+  career: {faster: "In week 1, help me list the jobs I repeat every week, then pick the one AI could speed up first.",
+    raise: "In week 1, help me write down my wins with real numbers, and work out what my manager needs to see.",
+    newjob: "In week 1, help me pick one job title to aim for, then rewrite my resume for it using only things that are true.",
+    firstjob: "In week 1, help me pick two or three job titles I could get now, then build a resume from what I've really done, including school, volunteering and projects.",
+    freelance: "In week 1, help me pick one service I could sell, who would buy it and a starting price. Then write my first message to a possible client."},
+};
+function qzPrompt(){
+  const T = QZ[qz.track] ? qz.track : "business", steps = [QZ_WHO, ...QZ[T]], about = [];
+  const list = (v) => String(v || "").split(", ").filter(Boolean);
+  const said = (f) => { const s = steps.find((x) => x.f === f); return s ? list(qz[f]).map((v) => (s.o.find((o) => o[0] === v) || [])[1]).filter(Boolean) : []; };
+  const add = (label, words) => { if (words && words.length) about.push("- " + label + (Array.isArray(words) ? words.join("; ") : words)); };
+  add("", said("academy_who").map((w) => w + "."));
+  add({business: "Type of business: ", career: "Kind of work: ", creator: "What I make: ", marketing: "Where I do marketing: "}[T], said("academy_kind"));
+  if (T === "marketing") add("What I mostly work on: ", said("academy_extra"));
+  if (T === "creator") add("Audience size: ", said("academy_stage"));
+  const earns = (QZ_EARNS[T] || {})[qz.academy_money] || (T === "business" && !qz.academy_money && (qz.academy_stage === "idea" ? "still an idea" : QZ_OLDSTAGE[qz.academy_stage]));
+  if (earns) add(T === "creator" ? "What my content earns: " : "Where it is right now: ", earns);
+  const old = T === "business" || T === "creator" ? list(qz.academy_pain).map((v) => QZ_OLDPAIN[v]).filter(Boolean) : [];
+  const stuck = said("academy_stuck");
+  add("Where I'm most stuck: ", stuck.length ? stuck : old.map((o) => o[0]));
+  add(T === "career" ? "What I'm after: " : "A win in the next 30 days would be: ", said("academy_win"));
+  const level = QZ_OLD[qz.academy_level] || qz.academy_level, chat = level === "beginner" || level === "regular";
+  const how = QZ_LEVEL.o.find((o) => o[0] === level);
+  if (how) add("My experience with AI: ", how[1] + ". " + how[2]);
+  if (T === "marketing") add("", QZ_WORKAI[qz.academy_tools]);
+  else if (qz.academy_tools === "none") add("", "I don't pay for any tools yet, so keep everything free.");
+  else if (T !== "career") add("Tools I already pay for: ", said("academy_tools"));
+  const key = T === "career" ? list(qz.academy_win)[0] : stuck.length ? qz.academy_stuck : (old[0] || [])[1], first = QZ_WEEK1[T][key];
+  const unsettled = T === "business" && key !== "find" && (qz.academy_money === "idea" || qz.academy_kind === "unsure");
+  return [
+    "Act as a practical " + QZ_ROLE[T] + ". Build me a 30-day plan I can really follow.",
+    "About me:\n" + about.join("\n"),
+    "Before you write the plan, ask me up to 3 short questions, one at a time. Start with how many hours a week I have. Wait for my answers.",
+    "Then give me:\n1. The one thing to focus on this month, and why.\n2. A plan for each of the 4 weeks, with three tasks a week at most and how long each one takes.\n3. One task each week that AI can do for me, with the exact prompt to paste.\n4. What to ignore this month.\n5. One number to check every Friday, so I know it's working.",
+    (unsettled ? "If what I sell isn't clear yet, help me settle that first. " : "") + (first || ""),
+    "Rules: use plain English and short sentences. Make it fit my answers, with no generic advice. " + (chat ? "Only use a normal AI chat, no coding tools. " : level ? "You can suggest tools like Claude Code or Codex where they save real time. " : "") + "If my goal is too big for 30 days, say so and give me a realistic version. Don't promise me money or results. If you're not sure about something, tell me.",
+    "When the plan is done, ask me if I want to start week 1, task 1 now.",
+  ].filter(Boolean).join("\n\n");
+}
+function qzMine(){
+  const box = el("div", "qz-mine"), text = qzPrompt(), show = el("div", "prompt short", text);
+  box.append(el("h2", null, "Your 30-day plan"), el("p", null, "This prompt already has your answers in it. Paste it into ChatGPT, Claude or Gemini. It asks you up to three quick questions, then writes your plan. The free versions work."), show);
+  const copy = copyButton("Copy my plan prompt", () => text); copy.className = "btn"; box.append(copy);
+  const more = el("button", "qz-skip", "See the whole prompt"); more.type = "button";
+  more.addEventListener("click", () => { more.textContent = show.classList.toggle("short") ? "See the whole prompt" : "Show less"; });
+  box.append(more);
+  return box;
+}
 function qzPlan(fresh){
   const show = () => {
     $("qz-chrome").textContent = "your AI plan";
@@ -862,7 +948,7 @@ function qzPlan(fresh){
       body.append(el("p", null, "First, open the guide you asked for. It's in your inbox now."));
       if (mail.style.display !== "none") { const m = mail.cloneNode(true); m.removeAttribute("id"); m.removeAttribute("style"); m.className = "btn qz-mail"; body.append(m); }
     }
-    body.append(el("p", null, inbox ? "Then try these three, picked from your answers. They're free too." : "Based on your answers, start with these three. They're free" + (PLAN ? "." : ", like this one.")));
+    body.append(qzMine(), el("h2", "qz-more", "Three guides to help"), el("p", null, "Picked from your answers. They're free" + (PLAN ? "." : " too.")));
     const list = el("ol", "qz-plan");
     // k=quiz-plan opens the guide straight away (any label of 8 letters or more does); s says who the reader is, when we know.
     qzPicks(level).forEach((slug) => { const li = el("li"), a = el("a", null, QZ_TITLE[slug]); a.href = (RELAY_URL ? "/" + slug : slug + ".html") + "?k=quiz-plan" + (quizId.k ? "&s=" + encodeURIComponent(quizId.k) : ""); li.append(a); list.append(li); });
@@ -887,7 +973,7 @@ function qzPlan(fresh){
   if (!fresh) return show();
   qz.done = 1; qzKeep(); quizSave({academy_done: "yes"});
   const all = qzSteps().filter((s) => !s.note).length, body = qzFrame(all, all, "Building your plan…"); body.querySelector(".qz-bar i").style.width = "100%";
-  body.append(el("p", "note", "Matching your answers to our guides."));
+  body.append(el("p", "note", "Writing it from your answers."));
   qzTop();
   setTimeout(show, 1400);
 }
