@@ -1023,6 +1023,9 @@ const AFFILIATES = {
   "Domain.com": "https://domain.mno8.net/PzX6jR",
   "Magnific": "https://magnificcreator.pxf.io/c/8491238/3986984/56211?u=https%3A%2F%2Fwww.magnific.com%2F",
 };
+// 2026-12-23: on a phone CapCut's normal link goes to the App Store or Google Play and counts the install, so leave it. On a computer it opens the
+// paid plans page, so there we use CapCut's own "CapCut Desktop" link (asset 3041199), which opens the app's download page.
+if (matchMedia("(hover:hover) and (pointer:fine)").matches && !/iPhone|iPad|Android/i.test(navigator.userAgent)) AFFILIATES["CapCut"] = "https://capcutaffiliateprogram.pxf.io/c/8491238/3041199/22474";
 let anyAff = false;
 Object.entries(AFFILIATES).forEach(([name, url]) => {
   const walker = document.createTreeWalker($("check"), NodeFilter.SHOW_TEXT);
