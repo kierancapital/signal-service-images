@@ -992,7 +992,7 @@ function qzMine(){
   const open = (yes) => { wrap.classList.toggle("short", !yes); more.textContent = yes ? "Show less" : "See the whole prompt"; if (!yes) edit.scrollTop = 0; };
   box.append(el("h2", null, "Your 30-day plan"), el("p", null, "Your answers have written you a prompt. Now make it yours: the more detail you add, the better your plan will be."));
   rows.forEach(([ask, label, eg], i) => {
-    const name = el("label", null, ask), field = el("textarea"); name.htmlFor = field.id = "qz-own" + i; field.rows = 2; field.maxLength = 1000; field.placeholder = "Like: " + eg; field.value = own[label] || "";
+    const name = el("label", null, ask), field = el("textarea"); name.htmlFor = field.id = "qz-own" + i; field.rows = 3; field.maxLength = 1000; field.placeholder = "Like: " + eg; field.value = own[label] || "";
     field.addEventListener("input", () => { own[label] = field.value; edit.value = qzPut(edit.value, label, field.value, labels); fit(field); keep(); });
     box.append(name, field);
   });
@@ -1005,7 +1005,7 @@ function qzMine(){
   undo.addEventListener("click", () => { edit.value = built(); keep(); }); undo.hidden = edit.value === built();
   const links = el("div", "qz-links"); links.append(more, undo); box.append(links);
   box.append(el("p", "small", "Paste it into ChatGPT, Claude or Gemini. It asks you up to three quick questions, then writes your plan. The free versions work."));
-  requestAnimationFrame(() => box.querySelectorAll("textarea").forEach((n) => { if (n.value) fit(n); }));
+  requestAnimationFrame(() => box.querySelectorAll("textarea").forEach(fit));
   return box;
 }
 function qzPlan(fresh){
