@@ -301,7 +301,7 @@
     "again": [
       "2026-12-25 22:00"
     ],
-    "popular": 6
+    "popular": 5
   },
   {
     "slug": "game",
@@ -576,7 +576,7 @@
     "line": "Career Ops: scans 180 companies, scores every job out of 5 against your CV, drafts the rest. You press submit.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/95363e239740ca093b14513aa9c9def992c2d1e0/reels/2026-11-23/apply-cover.jpg",
     "tags": "jobs job search job hunt cv resume applications interview career hiring recruiter apply",
-    "popular": 5
+    "popular": 6
   },
   {
     "slug": "jarvis",
