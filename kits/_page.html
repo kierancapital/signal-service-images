@@ -265,11 +265,6 @@ body.plan #kit>section:not(#quiz),body.plan #bonus,body.plan.open .wrap>section:
 #quiz .qz-level p{margin:0;font-size:15px;line-height:1.4}
 #quiz .qz-level p:first-child{color:#fff;font-size:17px;font-weight:600;margin:0 0 4px}
 #quiz .qz-mail{display:block;text-align:center;text-decoration:none;margin:0 0 22px}
-#quiz .qz-tried{border-top:1px solid #2C2C2E;margin:26px 0 0;padding:24px 0 0}
-#quiz .qz-tried label{display:block;color:#fff;font-weight:600;font-size:17px;line-height:1.35;margin:0 0 12px}
-#quiz .qz-tried textarea{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.4;color:#fff;background:#1C1C1E;border:1.5px solid #3A3A3C;border-radius:12px;padding:14px 16px;resize:vertical;min-height:84px}
-#quiz .qz-tried textarea:focus{outline:none;border-color:var(--green)}
-#quiz .qz-send{font:inherit;font-size:16px;font-weight:600;color:#fff;background:#2C2C2E;border:0;border-radius:12px;padding:12px 22px;margin:12px 0 0;cursor:pointer}
 /* v10.7 and v10.8 (2026-12-23): the plan prompt, filled in from the reader's own answers. */
 #quiz .qz-mine{margin:0 0 30px}
 #quiz .qz-mine h2,#quiz .qz-more{color:#fff;font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-0.02em;margin:0 0 8px}
@@ -708,13 +703,12 @@ const QZ_TRACK = {
 // v10.9 (2026-12-27, Kieran: "click those that apply", someone can run a business and be a creator): question 1 takes more than one answer.
 // Every pick is saved in academy_who ("run, creator"). The path is set by the first of QZ_FIRST they picked: what they do now comes before what they want to do.
 const QZ_FIRST = ["run", "creator", "marketer", "start", "job", "seeker"];
-const qzIs = (v) => String(qz.academy_who || "").split(", ").includes(v);
+const qzHas = (f, v) => String(qz[f] || "").split(", ").includes(v), qzIs = (v) => qzHas("academy_who", v);
 const QZ_WHO = {f: "academy_who", multi: true, q: "Which of these sound like you?", o: [
   ["run", "I run a business", "business"], ["start", "I want to start a business", "business"],
   ["creator", "I'm a content creator", "creator"], // third since 2026-12-23 (Kieran: a promising audience). It was last before that.
   ["job", "I have a job and want to get ahead", "career"], ["seeker", "I'm looking for a job", "career"],
   ["marketer", "I work in marketing", "marketing"]]};
-const QZ_NOTE = "You're in good company. Thousands of people have used these guides to get ahead with AI. A few more taps and your plan is ready.";
 // 2026-12-22 (Kieran: "I'm trying to get my own data so I can see where people are at"): how sophisticated the reader is, by how much of
 // the work they hand to AI, not how often they use it. The same question in all three tracks. Elite is a "super level" few people can
 // honestly pick. sub: true = the third item is a smaller line under the label. Before this the answers were never / sometimes / daily / builder.
@@ -732,15 +726,21 @@ const QZ_EARN = [["u1k", "Up to $1,000"], ["1k-10k", "$1,000 to $10,000"], ["10k
 // 3. What they have paid for: what people did, not what they say they would do. "also" keeps the old academy_buy answer (self / employer / free).
 const QZ_PAID = {f: "academy_paid", multi: true, q: "What have you paid for in the last year to help you grow?", o: [["course", "A course"], ["community", "A paid community"], ["coach", "A coach or consultant"], ["agency", "A freelancer or agency"], ["work", "My work paid for training"], ["none", "Nothing, I stick to free"]],
   also: (v) => ({academy_buy: v === "none" ? "free" : v === "work" ? "employer" : "self"})};
+// v11 (2026-12-27, Kieran's go): two questions that lead to the course. Both take more than one answer. Reasons: Funnel Plan, 2026-12-27.
+// 4. What goes wrong when they ask AI for help. Not on the career path. "alone" = answers that can't be true together with another one.
+const qzTry = (what) => ({f: "academy_ask", multi: true, alone: ["well", "none"], q: "When you ask AI for help with your " + what + ", what usually happens?", o: [["generic", "The answers are too general"], ["stuck", "I don't know what to ask"], ["unused", "It's good, but I never use it"], ["well", "It works well"], ["none", "I haven't tried it yet"]]});
+// 5. How customers find them. Business path only, and not when it's still an idea (when: asked only if this is true for the answers so far).
+const QZ_FOUND = {f: "academy_found", multi: true, alone: ["none"], when: () => qz.academy_money !== "idea", q: "How do customers find you today?", o: [["mouth", "Word of mouth"], ["social", "Social media"], ["google", "Google"], ["ads", "Paid ads"], ["outreach", "I message them"], ["market", "A marketplace, like Etsy or Amazon"], ["none", "They don't yet"]]};
 const QZ = {
   business: [
-    {f: "academy_kind", q: "What kind of business?", o: [["services", "Services for clients"], ["products", "Selling products"], ["online", "Online or content business"], ["local", "Local business (shop, salon, restaurant)"], ["unsure", "Not sure yet"]]},
+    {f: "academy_kind", multi: true, alone: ["unsure"], q: "What kind of business?", o: [["services", "Services for clients"], ["products", "Selling products"], ["online", "Online or content business"], ["local", "Local business (shop, salon, restaurant)"], ["unsure", "Not sure yet"]]},
     qzStuck("Working out what to sell, and who to", "Getting noticed", "Turning attention into leads", "Turning leads into paying customers", "Keeping it going without doing it all myself"),
-    {note: QZ_NOTE},
     QZ_LEVEL,
     {f: "academy_money", q: "How much does your business make a month right now?", o: [["idea", "Still an idea"], ["zero", "Started, nothing coming in yet"], ...QZ_EARN], also: (v) => ({academy_stage: {idea: "idea", zero: "early", private: "private"}[v] || "earning"})},
-    {f: "academy_tools", multi: true, q: "Which of these do you already pay for?", o: [["chatgpt", "ChatGPT"], ["claude", "Claude"], ["gemini", "Gemini"], ["canva", "Canva"], ["sitebuilder", "A website or shop builder"], ["none", "None yet"]]},
+    {f: "academy_tools", multi: true, q: "Which of these do you use?", o: [["chatgpt", "ChatGPT"], ["claude", "Claude"], ["gemini", "Gemini"], ["canva", "Canva"], ["sitebuilder", "A website or shop builder"], ["none", "None of these"]]},
+    qzTry("marketing"),
     {f: "academy_win", multi: true, q: "What would a win in the next 30 days look like?", o: [["5customers", "5 new customers"], ["5hours", "5+ hours back every week"], ["marketing", "A month of marketing done"], ["firstsale", "My first sale"], ["plan", "A clear plan"]]},
+    QZ_FOUND,
     QZ_PAID,
   ],
   // Outside the Academy (Kieran's three groups are owners, creators and marketers), so this track is short: 4 questions, or 5 with a job.
@@ -751,24 +751,24 @@ const QZ = {
     QZ_PAID,
   ],
   creator: [
-    {f: "academy_kind", q: "What do you make?", o: [["short", "Short videos"], ["long", "Long videos"], ["writing", "Posts or newsletters"], ["clients", "Marketing for a business or clients"], ["nothing", "Nothing yet"]]},
+    {f: "academy_kind", multi: true, alone: ["nothing"], q: "What do you make?", o: [["short", "Short videos"], ["long", "Long videos"], ["writing", "Posts or newsletters"], ["clients", "Marketing for a business or clients"], ["nothing", "Nothing yet"]]},
     {f: "academy_stage", q: "How big is your audience?", o: [["none", "Not started"], ["under1k", "Under 1,000"], ["1k-10k", "1,000 to 10,000"], ["10k-100k", "10,000 to 100,000"], ["100k+", "Bigger"]]},
     qzStuck("Knowing what to make, and who for", "Getting views", "Turning viewers into followers or an email list", "Making money from it", "Keeping up with it all"),
-    {note: QZ_NOTE},
     QZ_LEVEL,
     {f: "academy_money", q: "How much does your content make a month right now?", o: [["zero", "Nothing yet"], ...QZ_EARN]},
-    {f: "academy_tools", multi: true, q: "Which of these do you already pay for?", o: [["capcut", "CapCut"], ["chatgpt", "ChatGPT"], ["claude", "Claude"], ["canva", "Canva"], ["elevenlabs", "ElevenLabs"], ["none", "None yet"]]},
+    {f: "academy_tools", multi: true, q: "Which of these do you use?", o: [["capcut", "CapCut"], ["chatgpt", "ChatGPT"], ["claude", "Claude"], ["canva", "Canva"], ["elevenlabs", "ElevenLabs"], ["none", "None of these"]]},
+    qzTry("content"),
     {f: "academy_win", multi: true, q: "What would a win in the next 30 days look like?", o: [["1kfollowers", "My first 1,000 followers"], ["viral", "A video that takes off"], ["month", "A month of content ready"], ["money", "My first money from content"], ["client", "A client"]]},
     QZ_PAID,
   ],
   // 2026-12-22 (Kieran: "add I work in marketing"): the Academy's third group.
   marketing: [
-    {f: "academy_kind", q: "Where do you do marketing?", o: [["inhouse", "In-house, for one company"], ["agency", "At an agency"], ["freelance", "Freelance, for clients"], ["learning", "Still learning it"]]},
-    {f: "academy_extra", q: "What do you mostly work on?", o: [["social", "Social media and content"], ["ads", "Ads"], ["email", "Email"], ["search", "Search (SEO)"], ["all", "A bit of everything"]]},
+    {f: "academy_kind", multi: true, alone: ["learning"], q: "Where do you do marketing?", o: [["inhouse", "In-house, for one company"], ["agency", "At an agency"], ["freelance", "Freelance, for clients"], ["learning", "Still learning it"]]},
+    {f: "academy_extra", multi: true, alone: ["all"], q: "What do you mostly work on?", o: [["social", "Social media and content"], ["ads", "Ads"], ["email", "Email"], ["search", "Search (SEO)"], ["all", "A bit of everything"]]},
     qzStuck("Knowing what our customers want", "Getting our content noticed", "Getting enough leads", "Turning leads into sales", "Keeping up with the workload"),
-    {note: QZ_NOTE},
     QZ_LEVEL,
     {f: "academy_tools", q: "Does your work give you an AI tool?", o: [["copilot", "Yes, Copilot"], ["chatgpt", "Yes, ChatGPT or another"], ["own", "No, I use my own"], ["banned", "I'm not allowed to use AI at work"], ["self", "I work for myself"]]},
+    qzTry("marketing"),
     {f: "academy_win", multi: true, q: "What would a win in the next 30 days look like?", o: [["leads", "More leads or sales"], ["content", "Content that does better"], ["5hours", "5+ hours back every week"], ["raise", "A promotion or a raise"], ["client", "A new client"]]},
     QZ_PAID,
   ],
@@ -810,8 +810,8 @@ async function qzLoad(){
   } catch (e) {}
   clearTimeout(timer);
 }
-const qzSteps = () => [QZ_WHO, ...(QZ[qz.track] || []).filter((s) => !s.only || qzIs(s.only))];
-const qzNext = () => { const steps = qzSteps(), i = qz.track ? steps.findIndex((s) => !s.note && !String(qz[s.f] || "").split(", ").some((v) => s.o.some((o) => o[0] === v))) : 0; return i < 0 ? steps.length : i; }; // the first question without an answer
+const qzSteps = () => [QZ_WHO, ...(QZ[qz.track] || []).filter((s) => (!s.only || qzIs(s.only)) && (!s.when || s.when()))];
+const qzNext = () => { const steps = qzSteps(), i = qz.track ? steps.findIndex((s) => !String(qz[s.f] || "").split(", ").some((v) => s.o.some((o) => o[0] === v))) : 0; return i < 0 ? steps.length : i; }; // the first question without an answer
 // After a tap, bring the top of the quiz to the top of the screen if any of it is out of view.
 function qzTop(){ const r = $("quiz").getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) window.scrollTo({top: scrollY + r.top - 10, behavior: "smooth"}); }
 function qzFrame(step, total, title){
@@ -821,18 +821,10 @@ function qzFrame(step, total, title){
   return body;
 }
 function qzAsk(i, tapped){
-  const steps = qzSteps(), total = steps.filter((s) => !s.note).length, s = steps[i];
+  const steps = qzSteps(), total = steps.length, s = steps[i];
   if (!s) return qzPlan(true);
-  const n = steps.slice(0, i + 1).filter((x) => !x.note).length;
-  const back = () => { const b = el("button", "qz-skip", "Back"); b.type = "button"; b.addEventListener("click", () => qzAsk(steps[i - 1].note ? i - 2 : i - 1, true)); return b; };
-  if (s.note) {
-    const body = qzFrame(n, total, "");
-    body.append(el("p", null, s.note));
-    const go = el("button", "btn", "Continue"); go.type = "button"; go.addEventListener("click", () => qzAsk(i + 1, true)); body.append(go, back());
-    if (tapped) qzTop();
-    return;
-  }
-  const body = qzFrame(n, i ? total : 0, s.q); // question 1 decides how many there are, so it shows no total
+  const back = () => { const b = el("button", "qz-skip", "Back"); b.type = "button"; b.addEventListener("click", () => qzAsk(i - 1, true)); return b; };
+  const body = qzFrame(i + 1, i ? total : 0, s.q); // question 1 decides how many there are, so it shows no total
   if (i === 0) body.insertBefore(el("p", "qz-lead", "Get your personal AI plan"), body.firstChild);
   if (s.multi) body.append(el("p", "note", "Tap all that apply."));
   let opts = s.o;
@@ -843,13 +835,15 @@ function qzAsk(i, tapped){
     if (i === 0) { const track = s.o.find((o) => o[0] === QZ_FIRST.find((v) => picked.has(v)))[2]; if (track !== qz.track) qz = {track}; fields.academy_track = track; }
     Object.assign(qz, fields); quizSave(fields); qzKeep(); qzAsk(i + 1, true);
   };
+  const buttons = {};
   opts.forEach(([value, label, sub]) => {
     const b = el("button", "qopt" + (picked.has(value) ? " on" : ""), s.sub ? "" : label); b.type = "button";
+    buttons[value] = b;
     if (s.sub) { const t = el("span", "qsub", label); t.append(el("small", null, sub)); b.append(t); }
     b.addEventListener("click", () => {
       if (!s.multi) return done(value);
-      if (value === "none") { picked.clear(); body.querySelectorAll(".qopt.on").forEach((x) => x.classList.remove("on")); }
-      else if (picked.delete("none")) [...body.querySelectorAll(".qopt")].pop().classList.remove("on"); // "None" is always the last option
+      const alone = s.alone || ["none"], drop = [...picked].filter((v) => v !== value && (alone.includes(value) || alone.includes(v))); // "None" and the like can't go with another answer
+      drop.forEach((v) => { picked.delete(v); buttons[v].classList.remove("on"); });
       if (picked.has(value)) { picked.delete(value); b.classList.remove("on"); } else { picked.add(value); b.classList.add("on"); }
       $("qz-err").style.display = "none";
     });
@@ -928,7 +922,9 @@ function qzPrompt(){
   if (how) add("My experience with AI: ", how[1] + ". " + how[2]);
   if (T === "marketing") add("", QZ_WORKAI[qz.academy_tools]);
   else if (qz.academy_tools === "none") add("", "I don't pay for any tools yet, so keep everything free.");
-  else if (T !== "career") add("Tools I already pay for: ", said("academy_tools"));
+  else if (T !== "career") add("Tools I already use: ", said("academy_tools"));
+  add("When I ask AI for help with my " + (T === "creator" ? "content" : "marketing") + ": ", said("academy_ask"));
+  if (qz.academy_money !== "idea") add("How customers find me today: ", said("academy_found"));
   const key = T === "career" ? list(qz.academy_win)[0] : stuck.length ? qz.academy_stuck : (old[0] || [])[1], first = QZ_WEEK1[T][key];
   const unsettled = T === "business" && key !== "find" && (qz.academy_money === "idea" || qz.academy_kind === "unsure");
   return [
@@ -947,13 +943,13 @@ function qzPrompt(){
 function qzOwn(){
   const T = QZ[qz.track] ? qz.track : "business", more = (eg) => ["Anything else the plan should know?", "Also worth knowing", eg];
   if (T === "creator") {
-    const fresh = qz.academy_kind === "nothing" || qz.academy_stage === "none";
+    const fresh = qzHas("academy_kind", "nothing") || qz.academy_stage === "none";
     return [fresh ? ["What could you make content about, and who would it be for?", "What I could make content about", "Cheap home workouts, for busy moms"] : ["What do you make content about, and who is it for?", "What I make content about", "Cheap home workouts, for busy moms"],
       fresh ? ["Where do you want to post, and who do you like watching?", "Where I want to post", "TikTok. I like short, funny cooking videos"] : ["Where do you post, and what has done best so far?", "Where I post, and what did best", "TikTok. A 20-second stretch video got 4,000 views"],
       more("4 hours a week, just my phone, I don't want to show my face")];
   }
   if (T === "marketing") {
-    const learning = qz.academy_kind === "learning", clients = qz.academy_kind === "agency" || qz.academy_kind === "freelance";
+    const learning = qzHas("academy_kind", "learning"), clients = !qzHas("academy_kind", "inhouse") && (qzHas("academy_kind", "agency") || qzHas("academy_kind", "freelance"));
     return [learning ? ["What kind of marketing job or work do you want?", "The marketing work I want", "Social media for a sports brand"] : clients ? ["What do your clients sell, and who buys it?", "What my clients sell", "Dentists and gyms, mostly local families"] : ["What does your company sell, and who buys it?", "What my company sells", "Payroll software, for firms with 10 to 50 staff"],
       learning ? ["What have you done so far?", "What I've done so far", "Two short courses, and I ran my cousin's cafe page"] : ["What are you working on right now?", "What I'm working on now", "A spring launch, 3,000 people on our email list, about 40 leads a month"],
       more("6 hours a week for this, no ad budget, my boss cares most about leads")];
@@ -967,7 +963,7 @@ function qzOwn(){
   if (qz.academy_money === "idea" || qz.academy_kind === "unsure" || (qzIs("start") && !qzIs("run") && qz.academy_stuck === "find")) return [
     ["What are you good at, or what have you done for work?", "What I'm good at", "8 years in a restaurant kitchen, and I'm good with spreadsheets"],
     ["Any ideas so far, even rough ones?", "My ideas so far", "Meals for new parents, or helping cafes cut food waste"], more("5 hours a week, $100 to spend, I live in a small town")];
-  return [["What do you sell, and what does it cost?", "What I sell", "Mobile dog grooming in Austin, $60 a visit"], qz.academy_money === "zero" || qz.academy_stage === "early" ? ["Who do you want as customers, and where are they?", "The customers I want", "Busy owners with older dogs, in local Facebook groups"] : ["Who are your best customers, and how do they find you?", "My best customers", "Busy owners with older dogs. Mostly word of mouth"],
+  return [["What do you sell, and what does it cost?", "What I sell", "Mobile dog grooming in Austin, $60 a visit"], qz.academy_money === "zero" || qz.academy_stage === "early" ? ["Who do you want as customers, and where are they?", "The customers I want", "Busy owners with older dogs, in local Facebook groups"] : qz.academy_found ? ["Who are your best customers, and why do they pick you?", "My best customers", "Busy owners with older dogs. I come to their door"] : ["Who are your best customers, and how do they find you?", "My best customers", "Busy owners with older dogs. Mostly word of mouth"],
     more("5 hours a week, $100 to spend, Facebook ads didn't work for me")];
 }
 // Puts one detail into the prompt, changes it, or takes it out when the box is empty. Only that line is touched, so edits made by hand stay.
@@ -1036,19 +1032,12 @@ function qzPlan(fresh){
     join.addEventListener("click", () => { qz.join = 1; qzKeep(); quizSave({academy_join: qz.track}); join.textContent = "You're on the founding list"; join.disabled = true; note.textContent = "Done. We'll email you first when it opens."; });
     const note = el("p", "small", qz.join ? "We'll email you first when it opens." : "Free to join. No payment, just first in line.");
     acad.append(join, note); body.append(acad);
-    // Optional, in their own words (2026-12-22). Not on the career plan: the Academy is for owners, creators and marketers.
-    if (qz.track !== "career" && !qz.academy_tried) {
-      const tried = el("div", "qz-tried"), label = el("label", null, "What have you tried that didn't work?"), box = el("textarea"), send = el("button", "qz-send", "Send"); send.type = "button";
-      label.htmlFor = box.id = "qz-tried"; box.maxLength = 300; box.rows = 3; box.placeholder = "Optional. It helps us build the right thing.";
-      send.addEventListener("click", () => { const v = box.value.replace(/\s+/g, " ").trim(); if (!v) return box.focus(); qz.academy_tried = v; qzKeep(); quizSave({academy_tried: v}); tried.textContent = ""; tried.append(el("p", null, "Thank you. That really helps.")); });
-      tried.append(label, box, send); body.append(tried);
-    }
     const redo = el("button", "qz-skip", "Change my answers"); redo.type = "button"; redo.addEventListener("click", () => { qz.done = 0; $("qz-chrome").textContent = "60-second quiz"; qzAsk(0, true); }); body.append(redo);
     if (fresh) qzTop();
   };
   if (!fresh) return show();
   qz.done = 1; qzKeep(); quizSave({academy_done: "yes"});
-  const all = qzSteps().filter((s) => !s.note).length, body = qzFrame(all, all, "Building your plan…"); body.querySelector(".qz-bar i").style.width = "100%";
+  const all = qzSteps().length, body = qzFrame(all, all, "Building your plan…"); body.querySelector(".qz-bar i").style.width = "100%";
   body.append(el("p", "note", "Writing it from your answers."));
   qzTop();
   setTimeout(show, 1400);
