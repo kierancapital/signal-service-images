@@ -705,7 +705,11 @@ const QZ_TRACK = {
   creator: ["channel","clip","content","edit","flop","grow","views","animate","watch","photo","codes","clone"],
   marketing: ["team","ads","content","leads","price","flop","grow","claim","customers","marketing"], // last, so it never changes the first guess
 };
-const QZ_WHO = {f: "academy_who", q: "Which sounds most like you?", o: [
+// v10.9 (2026-12-27, Kieran: "click those that apply", someone can run a business and be a creator): question 1 takes more than one answer.
+// Every pick is saved in academy_who ("run, creator"). The path is set by the first of QZ_FIRST they picked: what they do now comes before what they want to do.
+const QZ_FIRST = ["run", "creator", "marketer", "start", "job", "seeker"];
+const qzIs = (v) => String(qz.academy_who || "").split(", ").includes(v);
+const QZ_WHO = {f: "academy_who", multi: true, q: "Which of these sound like you?", o: [
   ["run", "I run a business", "business"], ["start", "I want to start a business", "business"],
   ["creator", "I'm a content creator", "creator"], // third since 2026-12-23 (Kieran: a promising audience). It was last before that.
   ["job", "I have a job and want to get ahead", "career"], ["seeker", "I'm looking for a job", "career"],
@@ -806,7 +810,7 @@ async function qzLoad(){
   } catch (e) {}
   clearTimeout(timer);
 }
-const qzSteps = () => [QZ_WHO, ...(QZ[qz.track] || []).filter((s) => !s.only || s.only === qz.academy_who)];
+const qzSteps = () => [QZ_WHO, ...(QZ[qz.track] || []).filter((s) => !s.only || qzIs(s.only))];
 const qzNext = () => { const steps = qzSteps(), i = qz.track ? steps.findIndex((s) => !s.note && !String(qz[s.f] || "").split(", ").some((v) => s.o.some((o) => o[0] === v))) : 0; return i < 0 ? steps.length : i; }; // the first question without an answer
 // After a tap, bring the top of the quiz to the top of the screen if any of it is out of view.
 function qzTop(){ const r = $("quiz").getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) window.scrollTo({top: scrollY + r.top - 10, behavior: "smooth"}); }
@@ -836,7 +840,7 @@ function qzAsk(i, tapped){
   const picked = new Set(String(qz[s.f] || "").split(", ").filter((v) => s.o.some((o) => o[0] === v))); // coming back: the earlier answer is still ticked
   const done = (value) => {
     const fields = {[s.f]: value, ...(s.also ? s.also(value) : {})};
-    if (i === 0) { const track = s.o.find((o) => o[0] === value)[2]; if (track !== qz.track) qz = {track}; fields.academy_track = track; }
+    if (i === 0) { const track = s.o.find((o) => o[0] === QZ_FIRST.find((v) => picked.has(v)))[2]; if (track !== qz.track) qz = {track}; fields.academy_track = track; }
     Object.assign(qz, fields); quizSave(fields); qzKeep(); qzAsk(i + 1, true);
   };
   opts.forEach(([value, label, sub]) => {
@@ -854,7 +858,7 @@ function qzAsk(i, tapped){
   if (s.multi) {
     const err = el("p", "err", "Tap at least one to continue."); err.id = "qz-err";
     const go = el("button", "btn", "Continue"); go.type = "button";
-    go.addEventListener("click", () => { if (!picked.size) { err.style.display = "block"; return; } done([...picked].join(", ")); });
+    go.addEventListener("click", () => { if (!picked.size) { err.style.display = "block"; return; } done(s.o.map((o) => o[0]).filter((v) => picked.has(v)).join(", ")); }); // saved in the order of the list, whatever order they were tapped in
     body.append(go, err);
   }
   if (i > 0) body.append(back());
@@ -909,7 +913,7 @@ function qzPrompt(){
   const list = (v) => String(v || "").split(", ").filter(Boolean);
   const said = (f) => { const s = steps.find((x) => x.f === f); return s ? list(qz[f]).map((v) => (s.o.find((o) => o[0] === v) || [])[1]).filter(Boolean) : []; };
   const add = (label, words) => { if (words && words.length) about.push("- " + label + (Array.isArray(words) ? words.join("; ") : words)); };
-  add("", said("academy_who").map((w) => w + "."));
+  add("", said("academy_who").map((w) => w + ".").join(" "));
   add({business: "Type of business: ", career: "Kind of work: ", creator: "What I make: ", marketing: "Where I do marketing: "}[T], said("academy_kind"));
   if (T === "marketing") add("What I mostly work on: ", said("academy_extra"));
   if (T === "creator") add("Audience size: ", said("academy_stage"));
@@ -955,12 +959,12 @@ function qzOwn(){
       more("6 hours a week for this, no ad budget, my boss cares most about leads")];
   }
   if (T === "career") {
-    const seeker = qz.academy_who === "seeker", goal = String(qz.academy_win || "").split(", ")[0], next = {faster: ["Which task eats the most of your time?", "The task that takes the longest", "A sales report every Monday, about 3 hours"], raise: ["What work are you most proud of this year?", "My best work this year", "I trained 4 new people and cut late orders by half"],
+    const seeker = qzIs("seeker") && !qzIs("job"), goal = String(qz.academy_win || "").split(", ")[0], next = {faster: ["Which task eats the most of your time?", "The task that takes the longest", "A sales report every Monday, about 3 hours"], raise: ["What work are you most proud of this year?", "My best work this year", "I trained 4 new people and cut late orders by half"],
       newjob: ["What job do you want next?", "The job I want", "Project coordinator, remote, from $60,000"], firstjob: ["What job would you like?", "The job I'd like", "Receptionist or admin assistant, near home"], freelance: ["What could you do for clients?", "What I could do for clients", "Bookkeeping for small shops"]}[seeker && (goal === "faster" || goal === "raise") ? "newjob" : goal];
     return [seeker ? ["What have you done so far? Jobs, school, volunteering, anything", "My experience so far", "3 years in a clothes store, now finishing a business course"] : ["What's your job, and what fills most of your week?", "My job", "Office manager. Invoices, schedules and a lot of email"],
       next || ["What would you like to change first?", "What I'd like to change first", "Less time on email"], more("3 evenings a week, I need results by March")];
   }
-  if (qz.academy_money === "idea" || qz.academy_kind === "unsure" || (qz.academy_who === "start" && qz.academy_stuck === "find")) return [
+  if (qz.academy_money === "idea" || qz.academy_kind === "unsure" || (qzIs("start") && !qzIs("run") && qz.academy_stuck === "find")) return [
     ["What are you good at, or what have you done for work?", "What I'm good at", "8 years in a restaurant kitchen, and I'm good with spreadsheets"],
     ["Any ideas so far, even rough ones?", "My ideas so far", "Meals for new parents, or helping cafes cut food waste"], more("5 hours a week, $100 to spend, I live in a small town")];
   return [["What do you sell, and what does it cost?", "What I sell", "Mobile dog grooming in Austin, $60 a visit"], qz.academy_money === "zero" || qz.academy_stage === "early" ? ["Who do you want as customers, and where are they?", "The customers I want", "Busy owners with older dogs, in local Facebook groups"] : ["Who are your best customers, and how do they find you?", "My best customers", "Busy owners with older dogs. Mostly word of mouth"],
