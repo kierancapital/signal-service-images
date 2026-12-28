@@ -334,7 +334,7 @@ body.plan #kit>section:not(#quiz),body.plan #bonus,body.plan.open .wrap>section:
            help shows instead. Every way through is an email: search Spam, fix a typo, or email us and get every guide back. -->
       <div class="note" id="inbox-help" hidden>
         <p><b>Can't find it?</b></p>
-        <p>1. Search your email for <b>Signal Service</b>, including Spam and Promotions. If it's in Spam, tap "Not spam".</p>
+        <p id="inbox-find">1. Search your email for <b>Signal Service</b>, including Spam and Promotions. If it's in Spam, tap "Not spam".</p>
         <p>2. Typo in your email? <a href="#" id="inbox-retry">Use a different email</a>.</p>
         <p>3. Still nothing? <a href="#" id="inbox-ask" target="_blank" rel="noopener">Email us</a> and we'll send you every guide, yours included, straight back.</p>
       </div>
@@ -529,9 +529,19 @@ function mailButton(email){
   if (/^(proton|protonmail|pm)\./.test(dom)) return ["Open Proton Mail", "https://mail.proton.me/"];
   return null;
 }
+// 2026-12-28 (Kieran's go): Outlook, Hotmail, Live and MSN call the folder "Junk", have no Promotions tab, and turn links off in Junk
+// until the email is moved out (Microsoft Support), so those readers get their own words. Everyone else keeps the words in the HTML.
+const isMicrosoft = (email) => /@(outlook|hotmail|live|msn)\./i.test(email);
+const FIND_WORDS = {note: $("inbox-note").innerHTML, find: $("inbox-find").innerHTML};
+const FIND_JUNK = {
+  note: "<b>Not in your inbox?</b> Check your Junk folder. If it's there, move it to your inbox. Links may not work until you do, and it helps everything after it reach you too.",
+  find: "1. Look in your Junk folder for <b>Signal Service</b>. If it's there, move it to your inbox, then open it. Links may not work while it's in Junk."
+};
 function showInbox(email){
   $("gate").closest("section").hidden = true;
   $("inbox-email").textContent = email;
+  const words = isMicrosoft(email) ? FIND_JUNK : FIND_WORDS; // set every time, so "Use a different email" gets the right one
+  $("inbox-note").innerHTML = words.note; $("inbox-find").innerHTML = words.find;
   const btn = $("open-mail");
   const mb = mailButton(email);
   if (mb) {
