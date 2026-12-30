@@ -1,0 +1,114 @@
+{
+  "slug": "start",
+  "keyword": "START",
+  "name": "Business file guide",
+  "checked": "29 Dec 2026",
+  "description": "The two prompts from the reel: Claude asks you ten questions, writes your rules on one page, then uses that page to answer your customers the way you would.",
+  "page": {
+    "title": "Claude learns your business in ten questions",
+    "mark": "The business file",
+    "sub": "Two free prompts from the reel. Paste the first one and Claude interviews you about your prices, your rules and how you talk. It turns your answers into one page. Paste the second one with that page and a customer message, and you get a reply ready to check and send.",
+    "prompt_how": "Paste prompt 1 into a new Claude chat. For each customer message, use prompt 2 in a new chat.",
+    "prompt_note": "Save the business file yourself. A private chat forgets everything.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made up cake shop",
+    "results": [
+      {
+        "name": "One page with 12 rules, from ten answers",
+        "ok": true
+      },
+      {
+        "name": "Four made up customers answered right",
+        "ok": true
+      },
+      {
+        "name": "The hardest order: 7 of 7 on our key, three times",
+        "ok": true
+      },
+      {
+        "name": "It said so when the file had no answer",
+        "ok": true
+      },
+      {
+        "name": "A real shop, real customers or a free Claude account",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a cake shop in Boise and its owner. Claude asked **10 questions** and wrote a page with **12 \"If, then\" rules** from the answers. Then it got a nightmare order. Without the page it gave **no price**. With it, it said **$170** and no delivery in 98 degree heat, and scored **7 of 7** in all three tries. It answered three more customers right, and for a funeral order it left out the owner's cheerful sign off on its own. The runs with the file also had a line telling it not to guess, so not all of the gain comes from the file. **Not checked:** real customers or a real shop. It writes the reply and you send it.",
+    "tip": "**The tip:** tell the odd stories when you answer the ten questions. That is where your rules are.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "PROMPT 1\nLearn my business, so you can answer my customers the way I would. Do not use any connectors or outside apps.\n\nMy business: [name, what you sell, and your city]. I'm [first name], the owner.\n\nSTEP 1. Interview me. Ask exactly 10 short questions, numbered, one line each, all in one message. Cover: what I sell and the prices, who buys, where I work, what costs extra, what I give away, what I say no to, the rules only I know, what goes wrong, how I talk to customers, and what you must never say to them. Then stop and wait for my answers.\n\nSTEP 2. When I answer, write MY BUSINESS FILE. One page, plain words, in this order:\n1. Who we are, in two lines.\n2. What we sell, with every price.\n3. Who buys, and where we work.\n4. Our rules. Write each one as \"If ..., then ...\". Catch the rules I mention in passing, not only the ones I call rules.\n5. How we sound, with one example reply.\n6. Never say or promise.\n7. What you still don't know about us.\nKeep every number exactly as I gave it. Never fill a gap with a guess. Put the gap in part 7.\n\nPROMPT 2\nI'm [first name]. I own [business name and city]. A customer sent me the message below on [day and date]. Write the reply I would send, ready to copy. Do not use any connectors or outside apps, and don't ask me questions.\n\nUse only my business file for prices and rules. If the file doesn't cover something, don't guess: tell the customer you'll check, and tell me what's missing. Under the reply, add a short note to me with the rules you used.\n\nThe message: \"[paste the customer's message]\"\n\nMy business file:\n[paste the file]",
+  "followups": [
+    {
+      "label": "Fill the gaps",
+      "prompt": "Here is my business file: [paste it]. Ask me about everything in part 7, one question at a time, then give me the updated file.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Test it first",
+      "prompt": "Here is my business file: [paste it]. Write five tricky customer messages that would test my rules, and the reply you would send to each.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Price list card",
+      "prompt": "Using only my business file, write a short price list I can send to customers. Do not add anything.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Paste prompt 1",
+      "detail": "Put your business in the brackets."
+    },
+    {
+      "title": "Answer the ten questions",
+      "detail": "Talk the way you talk, odd stories included."
+    },
+    {
+      "title": "Fix the file",
+      "detail": "Correct anything wrong and answer part 7."
+    },
+    {
+      "title": "Save the file",
+      "detail": "Keep it where you can find it."
+    },
+    {
+      "title": "Read every reply",
+      "detail": "Check dates and your calendar before you send it."
+    }
+  ],
+  "safety": [
+    "**Read every reply before you send it.** Claude writes it, you press send.",
+    "**Keep customer details out.** Remove names, addresses and phone numbers you do not need.",
+    "**It cannot see your calendar.** Check that the date is open before you promise it."
+  ],
+  "email": {
+    "tested": "We made up a cake shop, answered ten questions and got one page of 12 rules. With it, Claude answered four customer messages right. The prompts are on your guide page: plan.signalservice.ai/start",
+    "safety": "It writes the reply, so read it before you send it.",
+    "question": "what rule would a new hire get wrong at your business?"
+  },
+  "dm": {
+    "keyword": "START",
+    "replies": [
+      "Sent! Check your DMs for the prompts.",
+      "Done, the prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are both free prompts: Claude asks you ten questions, then answers your customers your way.\nTap below.",
+    "button": "Get the prompts",
+    "link": "https://plan.signalservice.ai/start?utm_source=instagram&utm_medium=autodm&utm_campaign=start"
+  },
+  "hub": {
+    "date": "2027-01-03 14:30",
+    "title": "Claude learns your business in ten questions",
+    "line": "Ten questions, one page of rules, and replies that sound like you.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/cc1d4d32d03fbe2ca0bd47983adbb14bafef9c3c/reels/2027-01-03/start-cover.jpg",
+    "tags": "customer service replies business file rules small business questions claude"
+  }
+}
