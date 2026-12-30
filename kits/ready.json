@@ -1,0 +1,114 @@
+{
+  "slug": "ready",
+  "keyword": "READY",
+  "name": "Shop your own website guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt and the four-point check from the reel: Claude shops your website like a first-time customer, stops before paying, and tells you what is most likely to lose a sale.",
+  "page": {
+    "title": "Have Claude shop your website like a real customer",
+    "mark": "The first-time shopper",
+    "sub": "The prompt and the four-point check from the reel. Prompt 1 has Claude find a product, add it to the cart, go to the first checkout page and stop. It checks the buy button, sold-out choices, shipping cost and the return rule. Prompt 2 only reads one product page and can't click.",
+    "prompt_how": "For prompt 1, add Claude in Chrome on a computer (it needs a paid plan), open your website, click the Claude icon and paste. Paste prompt 2 into a Claude chat with a link to a product page.",
+    "prompt_note": "Use your own website. Watch it work, and stop it if it goes past the first checkout page.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on small American online shops",
+    "results": [
+      {
+        "name": "Claude could shop from front page to checkout on 9 of 10 shops",
+        "ok": true
+      },
+      {
+        "name": "About one minute per shop",
+        "ok": true
+      },
+      {
+        "name": "8 of those 9 did not show the shipping cost before an address",
+        "ok": true
+      },
+      {
+        "name": "The finished prompt run once more, on an eleventh shop",
+        "ok": true
+      },
+      {
+        "name": "The prompt typed into the Chrome side panel, and phone screens",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "Claude, on a paid plan and working in Chrome, shopped **ten small American shops**. It could have bought from **nine**, about a minute each. It stopped at checkout every time and typed no name, address or card. The tenth had an order link that downloads a Word document. **8 of the 9 did not show the shipping cost** before an address was typed. We browsed from the UK, which may explain part of that. We wrote the prompt from what went wrong, then ran it once on an eleventh shop: checkout in **50 seconds**. Prompt 2 was tried once, in a chat on a paid account. Ten hand-picked shops is a small test, not a study. **Not checked:** we ran the steps from another Claude tool, not by typing into the extension's side panel. We did not test on a phone.",
+    "tip": "**The tip:** put your shipping cost, or free over a set amount, right next to the price.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "PROMPT 1\nYou are a first-time customer on my website: [your web address]. You want [what your customer wants, like a gift under $40]. Use the browser and shop the way a real customer would. 1) Find one product that fits. 2) Find its price, the shipping cost and the return rule. 3) Choose any options and add ONE to the cart. 4) Open the cart and go to the first checkout page, then STOP. Do not type a name, email, address or payment details, do not sign up for anything, and do not place an order. Then empty the cart. When you are done, give me a short report: Did you reach checkout, yes or no, and how many clicks did it take? Then four checks, pass or fail, with exactly what you saw: (1) Does the buy button work, with nothing covering it? (2) Can I tell a size or color is sold out BEFORE I pick it? (3) Can I see what shipping costs BEFORE I type my address? (4) Can I find the return rule from the product page? Last, name the ONE thing most likely to lose me a sale, and the smallest fix. Only report what you actually saw. If you could not check something, say so.\n\nPROMPT 2\nOpen this product page from an online shop and read it like a first-time customer who wants [a gift under $40]: [link to your product page] You can't click the page, so only check what it says. Give me four checks, pass, fail or can't tell, with the exact words you saw on the page: (1) Is there a clear price and a buy button? (2) Does it say which sizes, colors or options are sold out? (3) Does it say what shipping costs before I type my address? (4) Can I find the return rule from this page? Then name the ONE thing most likely to lose a sale, and the smallest fix. Only report what you actually saw. If you could not open the page, say so.",
+  "followups": [
+    {
+      "label": "Fix the one thing",
+      "prompt": "Write the exact words and where to put them to fix the one thing you named. Use only facts I give you: [your facts].",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "A different customer",
+      "prompt": "Do the same as before, but as a customer who wants [something else]. Stop at the first checkout page and empty the cart.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Read the policy",
+      "prompt": "Read my shipping and return pages and tell me in plain words what a buyer would still be unsure about: [links].",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "The four-point check",
+  "checklist": [
+    {
+      "title": "The buy button",
+      "detail": "Nothing sits on top of it, like an ad, chat bubble or pop-up, and it opens a real cart."
+    },
+    {
+      "title": "Sold-out choices",
+      "detail": "A sold-out size or color looks sold out before you pick it."
+    },
+    {
+      "title": "Shipping",
+      "detail": "The cost, or free over a set amount, shows near the price, before anyone types an address."
+    },
+    {
+      "title": "Returns",
+      "detail": "The return rule is one tap from the product page."
+    },
+    {
+      "title": "Try it on your phone",
+      "detail": "Do the same steps yourself. Claude in Chrome only sees the computer version."
+    }
+  ],
+  "safety": [
+    "**It stops before payment.** Watch it anyway. Anthropic says browser use still carries risk.",
+    "**Only use your own site,** and close other private tabs first.",
+    "**It can miss things.** A pop-up that stops a person may not stop Claude."
+  ],
+  "email": {
+    "tested": "We sent Claude to shop ten small online shops. It could have bought from nine, and eight of those hid the shipping cost until an address. It's on your guide page: plan.signalservice.ai/ready",
+    "safety": "Watch it while it works, and stop it before payment.",
+    "question": "what do you think it will find on your site?"
+  },
+  "dm": {
+    "keyword": "READY",
+    "replies": [
+      "Sent! Check your DMs for the four-point check and both prompts.",
+      "Done, the four-point check and both prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt and the four-point check: have Claude shop your website like a first-time customer.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/ready?utm_source=instagram&utm_medium=autodm&utm_campaign=ready"
+  },
+  "hub": {
+    "date": "2027-01-12 19:30",
+    "title": "Have Claude shop your website like a real customer",
+    "line": "A prompt and a four-point check to find what is costing you sales on your website.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/99e485f59d04fdb4a65e301914514583aeb59fe9/reels/2027-01-12/ready-cover.jpg",
+    "tags": "website check online shop checkout cart shipping returns customer test claude in chrome"
+  }
+}
