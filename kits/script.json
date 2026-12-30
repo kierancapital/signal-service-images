@@ -1,0 +1,114 @@
+{
+  "slug": "script",
+  "keyword": "SCRIPT",
+  "name": "Fix the drop off script guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste your script and your watch graph, and Claude finds the five seconds where most people leave and rewrites only that line.",
+  "page": {
+    "title": "Rewrite the five seconds where people leave your video",
+    "mark": "The retention editor",
+    "sub": "One free prompt from the reel. Paste your script with the second each line starts, and the percent still watching at each second. Claude finds the worst five seconds, quotes what you were saying, and gives three new versions of that line. It also tells you what to check after you post.",
+    "prompt_how": "Paste this into a new Claude chat. Read the numbers off your video's retention graph and type them in.",
+    "prompt_note": "You need a video with a second by second watch graph. We used a YouTube Short.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on our own YouTube Short",
+    "results": [
+      {
+        "name": "It found the worst five seconds, second 4 to 9: 93 down to 58",
+        "ok": true
+      },
+      {
+        "name": "It quoted the line playing and gave its guess why people left",
+        "ok": true
+      },
+      {
+        "name": "Three rewrites, and the pick is shorter: 15 words for 19",
+        "ok": true
+      },
+      {
+        "name": "It said plainly it could not promise more people would stay",
+        "ok": true
+      },
+      {
+        "name": "Whether the new line keeps more people. It was not filmed",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We gave Claude one of our own Shorts, its script and its graph. It was one message and took **36 seconds**, on Claude on a paid plan. **93 of 100** were still there when the hook ended, and **58** five seconds later. The line playing was about reading your bank statement. **Claude's guess** was that the viewer decided not to hand that to an AI. It is a guess, because a graph can't show why. It swapped the line for a free trial example from our made-up sample statement. In most of our Shorts the biggest drop comes at about the same spot, so the line may not be the whole story. **Not checked:** the new line was never filmed or posted, and we did not test a screenshot of the graph in place of typed numbers.",
+    "tip": "**The tip:** after you post, check one number: how many are still watching at the end of those same five seconds.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my retention editor. People leave my video at one moment. Find it, and rewrite only those five seconds.\n\nMY SCRIPT, with the second each line starts:\n[0.0 your first line]\n[4.0 your second line]\n[and so on]\n\nMY RETENTION GRAPH (percent still watching, second 1 = 100):\n[1s 100, 2s __, 3s __, 4s __, 5s __, 6s __, 7s __, 8s __, 9s __, 10s __, 15s __, 20s __, 30s __]\n\nTRUE THINGS I CAN USE (nothing else is allowed):\n[your real facts and numbers, one per line]\n\nDo this in order, and keep it short:\n1. WHERE THEY LEAVE. Find the five seconds in a row that lose the most people. Say how many of every 100 leave in them, and how that compares with the five seconds after.\n2. WHY. Quote the exact words playing at that moment, and say in one plain sentence what the viewer just decided.\n3. THE FIX. Write three new versions of only that line. Same number of words or fewer, spoken words, and it must run straight into the next line, which stays as it is. Never invent a fact. Pick the best one and say why in one sentence.\n4. SIDE BY SIDE. A table: the old five seconds and the new five seconds, word for word.\n5. ON SCREEN. One picture to show in each of those five seconds.\n6. BE HONEST. What can you not promise me, and which one number should I check after I post it?",
+  "followups": [
+    {
+      "label": "A calmer version",
+      "prompt": "Write three more versions of that one line that ask the viewer for less. Same length or shorter, and use only my true facts.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "The next leak",
+      "prompt": "Now find the next worst five seconds, leaving the line you fixed alone. Do the same steps.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the new graph",
+      "prompt": "Here is the graph for the new version: [your numbers]. Did those five seconds do better? Say what this can't prove.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Open your video's stats",
+      "detail": "Find the retention graph."
+    },
+    {
+      "title": "Write down the numbers",
+      "detail": "Seconds 1 to 10, then 15, 20 and 30."
+    },
+    {
+      "title": "Paste your script",
+      "detail": "With the second each line starts."
+    },
+    {
+      "title": "Add true facts",
+      "detail": "Only real ones, one per line."
+    },
+    {
+      "title": "Post and compare",
+      "detail": "Check the same second again."
+    }
+  ],
+  "safety": [
+    "**It is a rewrite, not a promise.** One changed line may not move your graph.",
+    "**The reason is a guess.** The graph shows when people left, not why.",
+    "**Check any fact or brand name** in the new line before you say it."
+  ],
+  "email": {
+    "tested": "We gave Claude our own Short's script and graph. 93 of 100 were there after the hook and 58 five seconds later, and it rewrote that line. We have not filmed it. It's on your guide page: plan.signalservice.ai/script",
+    "safety": "After you post, check the same second again before you trust the change.",
+    "question": "where does your graph drop?"
+  },
+  "dm": {
+    "keyword": "SCRIPT",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste your script and watch graph, and Claude rewrites the five seconds where people leave.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/script?utm_source=instagram&utm_medium=autodm&utm_campaign=script"
+  },
+  "hub": {
+    "date": "2027-01-11 14:30",
+    "title": "Rewrite the five seconds where people leave your video",
+    "line": "One free prompt finds where people leave your video and rewrites that line.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/7a7914e94c24b67381ba9b28cec38bb24f44b5c7/reels/2027-01-11/script-cover.jpg",
+    "tags": "retention graph video script youtube shorts drop off rewrite editor claude"
+  }
+}
