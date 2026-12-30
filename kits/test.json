@@ -1,0 +1,114 @@
+{
+  "slug": "test",
+  "keyword": "TEST",
+  "name": "Ad test guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste two versions of your ad and Claude shows both to 100 simulated customers, counts who buys from each, and finds what is putting people off.",
+  "page": {
+    "title": "Test your ad on 100 fake customers before you spend",
+    "mark": "The ad test panel",
+    "sub": "One free prompt from the reel. Paste your business, your audience and two versions of your ad where the brackets are. Claude invents 100 people, shows each one both ads and counts who buys and who scrolls past. You get the reasons, the odd problem you might not see and a rewrite of the weaker ad.",
+    "prompt_how": "Paste this into a new Claude chat and fill in the four brackets.",
+    "prompt_note": "Run it twice in two new chats, with your two ads swapped the second time, because the winner can change between runs.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on two sock ads",
+    "results": [
+      {
+        "name": "100 different simulated people, each making one choice",
+        "ok": true
+      },
+      {
+        "name": "9 bought from the first ad, 5 from the second, 86 scrolled past both",
+        "ok": true
+      },
+      {
+        "name": "The row counts and splits checked by us, three runs",
+        "ok": true
+      },
+      {
+        "name": "Six people took the losing ad for a medical ad, in the first run",
+        "ok": true
+      },
+      {
+        "name": "Real ads, real buyers or a free Claude account",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a sock company and wrote two ads for one pair of **$22 socks**. In the main run **9 bought the guarantee ad, 5 bought the deal ad and 86 scrolled past both**. The deal ad still made more money, **$245 against $198**, before costs. **Six people thought the deal ad was medical**: it asked why there is always a hole in the big toe and never said the word socks. We ran it three times on a paid Claude plan. The guarantee ad got more buyers each time, but the exact split and the odd reason changed, and the medical mix up came up in the first run only. In a later run on another Claude model, the other ad got more buyers. **Not checked:** real ads or real buyers. These customers are simulated, and Claude saw only words, no pictures.",
+    "tip": "**The tip:** fix the odd reason first, then test the new line. In our run the rewrite stopped the mix up but did not make the ad win.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my ad testing panel. What I sell: [business, city, product and price]. Who sees the ad: [age, country, where they see it]. Ad A: [paste your first ad, word for word]. Ad B: [paste your second ad, word for word]. Step 1: invent 100 different people from that audience. Give each one a first name, age, job, a budget for this kind of thing, one shopping habit and one honest reason to say no. Step 2: show every person both ads, half of them A first and half of them B first. Each does one thing: buy from A, buy from B, or scroll past. Be tough, because real people scroll past most ads. Step 3: show me all 100 in one table: number, name and age, job, budget, which ad they saw first, decision, and what they said in their own words (12 words at most). Step 4: count the rows, make sure they add up to 100, then report: the split (A, B, scrolled past), who bought from each ad, the top 3 reasons people scrolled past with counts, the one odd reason the losing ad lost that I would never have guessed, with how many people gave it and the exact words in the ad that caused it, and one rewrite of the losing ad that fixes it. Real numbers, short sentences.",
+  "followups": [
+    {
+      "label": "Test the rewrite",
+      "prompt": "Act as my ad testing panel again, with the same people. Ad A is the winner: [paste it]. Ad B is your rewrite of the loser: [paste it]. Show both to all 100 and report the new split.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Explain the scrollers",
+      "prompt": "Take the three biggest reasons people scrolled past and give me one change to my offer or my ad for each. Use only facts I gave you.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Plan the real test",
+      "prompt": "Plan a small real test of these two ads with [amount] to spend, split equally. Tell me what to measure and when to stop.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Write two real ads",
+      "detail": "Word for word, as you would post them."
+    },
+    {
+      "title": "Fill the four brackets",
+      "detail": "Your business, your audience and both ads."
+    },
+    {
+      "title": "Run it twice",
+      "detail": "Swap the two ads in a new chat."
+    },
+    {
+      "title": "Fix the odd reason",
+      "detail": "Change that one line, then test again."
+    },
+    {
+      "title": "Try real money",
+      "detail": "Put a small, equal amount behind both before you spend properly."
+    }
+  ],
+  "safety": [
+    "**These customers are simulated.** Treat the numbers as ideas to test, not a forecast.",
+    "**Never promise yourself sales from this.** Real ads usually do worse than a simulation.",
+    "**Only promise what you can deliver.** If your ad offers a guarantee or a deal, make sure you can honor it."
+  ],
+  "email": {
+    "tested": "We tested two sock ads on 100 simulated customers in Claude. 9 bought from one, 5 from the other and 86 scrolled past both. The prompt is on your guide page: plan.signalservice.ai/test",
+    "safety": "The customers are simulated, so try the winner on real people with a few dollars first.",
+    "question": "which ad would you test first?"
+  },
+  "dm": {
+    "keyword": "TEST",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste two versions of your ad and Claude tries them on 100 fake customers.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/test?utm_source=instagram&utm_medium=autodm&utm_campaign=test"
+  },
+  "hub": {
+    "date": "2027-01-02 14:30",
+    "title": "Test your ad on 100 fake customers before you spend",
+    "line": "One prompt tries your ad on 100 fake customers before you spend.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/499e97326b047a1bbf8c28919cb62848993cb751/reels/2027-01-02/test-cover.jpg",
+    "tags": "ads ad test marketing customers facebook instagram small business claude"
+  }
+}
