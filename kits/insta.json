@@ -1,0 +1,114 @@
+{
+  "slug": "insta",
+  "keyword": "INSTA",
+  "name": "Instagram week guide",
+  "checked": "29 Dec 2026",
+  "description": "The four prompts from the reel: find what already worked, write hooks, check the caption and plan the week. You approve and post everything yourself.",
+  "page": {
+    "title": "Plan a week of Instagram with four prompts",
+    "mark": "The Instagram team",
+    "sub": "Four free prompts, one job each. The first finds what already worked in your own numbers, the second writes five hooks, the third checks your caption and the fourth lays out seven days. Use a new chat for each and carry over only what you agree with. Nothing posts by itself.",
+    "prompt_how": "Paste one prompt into a new Claude chat, fill in the brackets, then move to the next.",
+    "prompt_note": "Use it to plan and check, not to guess which video will take off. It missed badly when we tested that.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on our own account",
+    "results": [
+      {
+        "name": "Four jobs finished in about two and a half minutes",
+        "ok": true
+      },
+      {
+        "name": "12 of our 96 older reels got 90% of the views",
+        "ok": true
+      },
+      {
+        "name": "It caught an overclaim in a caption we had posted",
+        "ok": true
+      },
+      {
+        "name": "Its number one pick came last in three runs of three",
+        "ok": true
+      },
+      {
+        "name": "That using this gets you more views or followers",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We used our own account's numbers on a paid Claude plan. The four jobs took about **two and a half minutes**. It found that **12 of 96 reels got 90% of the views**, wrote five hooks with one to skip and caught a caption line that promised too much. We also hid the views on our ten newest reels and asked it to rank them: **its number one pick came last, three times out of three**. A fourth try on another Claude model put that pick fifth, still not in the top three. Its planner also repeated a reel we had already made, so give it every title. There is also a free set of 13 instructions by Jake Schincariol at github.com/Jakeschincariol/instagram-agent-skill, which we did not run. **Not checked:** whether any of this grows an account.",
+    "tip": "**The tip:** give the planner every reel you have posted, not only your hits and misses.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "PROMPT 1: THE FINDER\nYou are the Finder on a small team whose only job is my Instagram account. Your job is to find what already works for this account, using only its own numbers, and then to predict how ten newer reels did.\n\nAbout the account: [what you post, and who it is for].\n\nHere are my older reels, oldest first. The columns are: number, title | length in seconds | views | people reached | shares | saves | % still watching at 3 seconds | average % of the reel watched.\n\n[paste your reels, one per line, leaving out the newest ten]\n\nPart 1. What works. Work out the middle (median) number of views, and list the five reels that beat it by the most and by how many times. Then tell me the two or three things the winners have in common that the ordinary reels do not, with the reels that prove each one. Name one popular belief about what works that these numbers do NOT support. Say how sure you are.\n\nPart 2. The test. These ten reels came out after all of the above. You have not seen their numbers. Rank them from most views to fewest, using only what you learned in Part 1. For each one give your guess at its views and one short reason. Mark any you think will be a big hit.\n\n[paste your ten newest titles, lettered A to J]\n\nPart 3. In one line, name the next reel I should make. It has to be a new idea that is not in either list.\n\nRules: use only the numbers above, do not search the web, count carefully, and say \"I can't tell\" where the numbers do not show it. Plain words. Give Part 2 as a table with the columns Rank, Letter, Title, Guess, Why.\n\nPROMPT 2: THE HOOK WRITER\nYou are the Hook Writer on a small team whose only job is my Instagram account. A hook is the first line of a short video. It is spoken and shown on screen, and it has under three seconds to stop someone scrolling.\n\nWhat our Finder learned from this account's own numbers:\n[paste its rules and your three biggest reels with their views]\n\nThe next reel: [your idea]\nThe viewer: [who it is for]\n\nWrite five different hooks for it, each 12 words or fewer, each built in a different way. For each one give the number of words, the few words to show on screen (6 or fewer), and what we would have to prove on camera for it to be true. Then pick one and say why in one sentence. Last, name the one hook people will be tempted to use that we should NOT use, and why.\n\nRules: American spelling, plain words a 12-year-old knows, no invented numbers, no promise of money, no question as the first word. Do not search the web.\n\nPROMPT 3: THE CAPTION CHECKER\nYou are the Caption Checker on a small team whose only job is my Instagram account. Nothing goes out until it has passed you, so be strict.\n\nCheck the caption between the lines against these seven points. For each one say PASS or FIX, and quote the exact words that decided it.\n\n1. The first 125 characters. That is about all the feed shows before \"more\". Copy out exactly those characters and say what someone who never taps learns.\n2. One ask only.\n3. Five hashtags or fewer, and each one says what the post is about.\n4. Every number has a source in the caption.\n5. Nothing promises more than the facts under it.\n6. It says who it is NOT for.\n7. Plain words, short sentences, no hype.\n\nThen rewrite only the lines marked FIX, and show the new first 125 characters. Do not change any fact. Do not search the web.\n\n----------\n[paste your caption]\n----------\n\nPROMPT 4: THE PLANNER\nYou are the Planner on a small team whose only job is my Instagram account. You plan the week. You never post anything: I approve every reel myself.\n\nThe account: [what you post, and who it is for]. An ordinary reel gets about [your middle number] views.\n\n[paste every reel you have posted with its views, and the Finder's rules]\n\nAlready chosen for next week: [your idea]\n\nPlan seven reels, Monday to Sunday, one a day, with that one in it. Give a table: Day, Hook (12 words or fewer), Topic, Which of my reels it builds on, Safe or Test, What we must prove on camera.\n\nRules: never the same topic two days in a row. At least two Tests, which are ideas my numbers say nothing about. No reel that is already in the lists above. Do not predict views. No promise of money, no invented numbers, nothing you know Claude cannot do. American spelling, plain words. Do not search the web.\n\nUnder the table: the one day you are least sure about and why, and the one number I should look at the morning after each reel.",
+  "followups": [
+    {
+      "label": "Make it mark itself",
+      "prompt": "Here is what really happened to the ten: [titles with views, shares, saves and % still watching at 3 seconds]. Mark your own test. Say how many of your top three were in the real top three, where your number one pick really came, and your worst miss. Then say which of your Part 1 rules this breaks, rewrite your rules in three short lines, and tell me what a title alone could never have told you. No excuses, and do not explain a miss with anything the numbers do not show.",
+      "note": "We ran this one. Claude answered \"I failed it\" and rewrote its rules."
+    },
+    {
+      "label": "Morning after",
+      "prompt": "Here are the numbers for yesterday's reel: [numbers]. Compare them with my middle numbers and say what to watch next.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Story ideas",
+      "prompt": "Using what worked for me, give me five Instagram story ideas for this week that take under five minutes each.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Get your numbers",
+      "detail": "From Instagram insights, 30 reels or more."
+    },
+    {
+      "title": "Run the Finder",
+      "detail": "Keep the newest ten aside."
+    },
+    {
+      "title": "Write hooks",
+      "detail": "Pick one you can prove on camera."
+    },
+    {
+      "title": "Check the caption",
+      "detail": "Fix every line marked FIX."
+    },
+    {
+      "title": "Plan and post",
+      "detail": "Approve the week and press post yourself."
+    }
+  ],
+  "safety": [
+    "**Do not trust a view prediction.** Ours was wrong every time it named a winner from new titles.",
+    "**You press post.** Nothing here publishes or messages anyone.",
+    "**Read any add on before you install it.** It can do more than you expect."
+  ],
+  "email": {
+    "tested": "We ran four Claude jobs on our own Instagram numbers. It caught a caption mistake, but its pick for our best new reel came last three times. The prompts are on your guide page: plan.signalservice.ai/insta",
+    "safety": "Use it to plan and check, never to promise yourself a hit.",
+    "question": "what would you want it to check first?"
+  },
+  "dm": {
+    "keyword": "INSTA",
+    "replies": [
+      "Sent! Check your DMs for the prompts.",
+      "Done, the prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are all four free prompts for planning a week of Instagram.\nTap below.",
+    "button": "Get the prompts",
+    "link": "https://plan.signalservice.ai/insta?utm_source=instagram&utm_medium=autodm&utm_campaign=insta"
+  },
+  "hub": {
+    "date": "2027-01-07 14:30",
+    "title": "Plan a week of Instagram with four prompts",
+    "line": "Four prompts find what worked, write hooks, check captions and plan the week.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/f982882dd7b20c2bbb98000726849e1a5489803c/reels/2027-01-07/insta-cover.jpg",
+    "tags": "instagram reels content plan hooks caption social media creator claude"
+  }
+}
