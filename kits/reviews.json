@@ -1,0 +1,114 @@
+{
+  "slug": "reviews",
+  "keyword": "REVIEWS",
+  "name": "Review to ad guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste your customer reviews and get the words people repeat, why they bought, what worried them, ten headlines and a finished ad.",
+  "page": {
+    "title": "Turn your customer reviews into your next ad",
+    "mark": "The review miner",
+    "sub": "One free prompt from the reel. Paste your reviews, good and bad, numbered and with no names. Claude counts what people repeat, lists why they bought and what worried them, gives ten headlines in their words and writes one finished ad.",
+    "prompt_how": "Paste this into a new Claude chat, fill in the two brackets and add your reviews at the end.",
+    "prompt_note": "Before you run an ad, only promise what you can really do.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on 100 real tumbler reviews",
+    "results": [
+      {
+        "name": "Six part answer with a finished ad in 58 seconds",
+        "ok": true
+      },
+      {
+        "name": "\"Color\" in 22 of 100 reviews, \"cold\" in 7",
+        "ok": true
+      },
+      {
+        "name": "The color count matched our own word search",
+        "ok": true
+      },
+      {
+        "name": "Quotes we checked were word for word",
+        "ok": true
+      },
+      {
+        "name": "An ad run for real, or any change in sales",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We took the **100 newest reviews** of the Stanley Quencher tumbler from Stanley's own US site, good and bad. In **58 seconds** Claude gave counts, reasons, worries, **ten headlines** and a finished ad, on a paid Claude plan. **22 reviews talk about the color and only 7 say cold**, for a cup known for keeping drinks cold. A few of the 22 are complaints. It also found that 8 people praised how Stanley replaced a broken cup. We are not connected with Stanley, this is only a demo. **Not checked:** no ad was run, and this is one product and two weeks of reviews.",
+    "tip": "**The tip:** search your reviews for the top word yourself. It takes a minute and shows the count is right.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Below are [number] real customer reviews of [your product]. Turn them into my next ad. Use only what the reviews say: don't invent anything, and don't promise anything a customer didn't say. Keep it short and in plain words, and answer in exactly these six parts. 1. WHAT THEY REPEAT: a table of the eight words or short phrases that appear in the most reviews, most repeated first, with how many reviews each one appears in and those review numbers, so I can check your count. Count reviews, not mentions, and skip empty praise like \"love it\" and \"great\". 2. WHY THEY BOUGHT: the top five reasons, with how many reviews say each one. 3. WHAT WORRIED THEM: the top five worries or complaints, with how many reviews say each one. 4. WHAT I'M MISSING: the one selling point customers keep bringing up that I probably don't advertise, with the count and two short quotes. 5. TEN AD ANGLES: a table with a headline of eight words or fewer, built from the customers' own words, and the review number it came from. 6. THE FINISHED AD: the strongest angle as one ad I can run today, with a headline, three short lines, a button, and one line on what the picture should show. Here are the reviews: [paste your reviews, numbered, with the star rating and no customer names]",
+  "followups": [
+    {
+      "label": "Ad on the top word",
+      "prompt": "Now write the same ad around the thing they repeat most, [the color]. Same rules: only the customers' own words, and tell me which review each line came from.",
+      "note": "We ran this one and got a second ad."
+    },
+    {
+      "label": "Fix the worries",
+      "prompt": "For each of the five worries, suggest one change to my product page or packaging. Use only what the reviews say.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Answer a bad review",
+      "prompt": "Write a short, honest reply to review number [number]. No excuses and no promises I did not make.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Gather reviews",
+      "detail": "Newest 100, or as many as you have, bad ones too."
+    },
+    {
+      "title": "Remove names",
+      "detail": "And any address or order number."
+    },
+    {
+      "title": "Paste and send",
+      "detail": "Fill in the two brackets."
+    },
+    {
+      "title": "Check a count",
+      "detail": "Search for the top word yourself."
+    },
+    {
+      "title": "Pick what you can prove",
+      "detail": "Then check every promise before you run it."
+    }
+  ],
+  "safety": [
+    "**Only promise what you do.** One happy reply or warranty story is not a guarantee.",
+    "**Check the site's rules** before you quote a review in a paid ad.",
+    "**Leave names out** and do not change what a customer said."
+  ],
+  "email": {
+    "tested": "We pasted 100 real tumbler reviews into Claude. In 58 seconds it found color was mentioned far more than cold and wrote an ad. The prompt is on your guide page: plan.signalservice.ai/reviews",
+    "safety": "Only promise what you can really do, and leave customer names out.",
+    "question": "what do your reviews keep saying?"
+  },
+  "dm": {
+    "keyword": "REVIEWS",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste your customer reviews and get headlines and a finished ad.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/reviews?utm_source=instagram&utm_medium=autodm&utm_campaign=reviews"
+  },
+  "hub": {
+    "date": "2027-01-09 14:30",
+    "title": "Turn your customer reviews into your next ad",
+    "line": "Your customers already wrote your next ad. One prompt finds it.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ca1eb404df1c9fc15d03bfc40081d985a1297c0e/reels/2027-01-09/reviews-cover.jpg",
+    "tags": "reviews ad headlines customers marketing etsy amazon google small business claude"
+  }
+}
