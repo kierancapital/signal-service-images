@@ -1,0 +1,114 @@
+{
+  "slug": "asking",
+  "keyword": "ASKING",
+  "name": "Customer finder guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt we ran for the reel, which finds organizations publicly asking for what you sell, plus a free Claude agent called Subscope as an extra option.",
+  "page": {
+    "title": "Find people already asking for what you sell",
+    "mark": "The customer finder",
+    "sub": "Our free prompt comes first: it is what we ran. Paste what you sell, who you sell to and where, and Claude searches the web for open requests and drafts replies to the best ones. Below it is Subscope, a free Claude add on that reads Reddit, which we have not tested.",
+    "prompt_how": "Paste this into a new Claude chat with web search turned on.",
+    "prompt_note": "It depends on what you sell. We tried wedding photography and got zero.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on website design",
+    "results": [
+      {
+        "name": "8 organizations asking for a new website, found in 85 seconds",
+        "ok": true
+      },
+      {
+        "name": "Three published budgets, $155,000 to $200,000 between them",
+        "ok": true
+      },
+      {
+        "name": "Six of the eight original pages opened by us",
+        "ok": true
+      },
+      {
+        "name": "Wedding photography in Denver found nothing",
+        "ok": true
+      },
+      {
+        "name": "The Subscope agent, installed or run",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked for organizations that want a website, for someone who builds them. In **85 seconds** Claude confirmed **8 open requests**, such as libraries, towns and nonprofits. **Three published a budget**, up to **$200,000** between them. We opened six of the original pages and they were real and open at the time. For the other two we only confirmed the files exist. We ran it on a paid Claude plan. A first try for wedding photography found **zero**. These deadlines move, so search for fresh ones. **Not checked:** Subscope. We read its page and did not install or run it. It runs in Claude Code, which needs a paid Claude plan.",
+    "tip": "**The tip:** open every link yourself before you reply. One page Claude suggested in our run would not open.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my customer finder. I sell [what you sell] to [who you sell to] in [your area or country]. Find real people and organizations already asking for it in public, posted in the last 30 days. Look in two places. First, public request pages: quotes, bids and proposals wanted by towns, libraries, schools, clinics, chambers of commerce, churches and nonprofits. Second, forums, Q&A sites, community boards and classifieds where someone asks \"can anyone recommend\" or \"looking for\". Keep going until you have confirmed 10, or you have opened 30 pages. Open every one to confirm it is real, the date it was posted, and that it is still open. Leave out ads, articles, other sellers, and anything older or closed. Never show a person's name or username, describe them instead (like \"a bakery owner in Austin\"). Then give me: 1) the count: how many pages you opened, how many real requests you confirmed, and the total of the budgets they published, 2) a table ranked by how ready they are to buy: who is asking, what they want in their own words, date posted, budget, deadline, link, 3) for the top 3, a short friendly reply I can send myself, that answers their question first and mentions what I do in one line. If you find only a few, say so. Never make one up.",
+  "followups": [
+    {
+      "label": "The Subscope agent",
+      "prompt": "/plugin marketplace add dancolta/subscope\n/plugin install subscope@subscope\n/subscope-onboard\n/subscope-run",
+      "note": "Not tested by us. Needs a paid Claude plan. It reads Reddit only and does not write replies. Page: github.com/dancolta/subscope"
+    },
+    {
+      "label": "Rank posts you found",
+      "prompt": "I found these posts from people looking for [what you sell]: [paste them, without names]. Rank them by how ready they are to buy and draft a short reply to the top three.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check before replying",
+      "prompt": "Open this request again: [link]. Is it still open, what is the deadline and what do they require from bidders?",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Turn web search on",
+      "detail": "The prompt needs it."
+    },
+    {
+      "title": "Fill the brackets",
+      "detail": "What you sell, to whom and where."
+    },
+    {
+      "title": "Open each link",
+      "detail": "Make sure it is still open."
+    },
+    {
+      "title": "Edit the reply",
+      "detail": "If they want a formal proposal, the draft is only your opening note."
+    },
+    {
+      "title": "Send it yourself",
+      "detail": "For local jobs, also look on Reddit, Facebook groups and Nextdoor."
+    }
+  ],
+  "safety": [
+    "**Open the page before you reply.** Requests close, and a search can get one wrong.",
+    "**Follow their rules.** Some requests want sealed bids, references or a notice by a set day.",
+    "**Be helpful, not spammy.** Answer their question first and send one reply."
+  ],
+  "email": {
+    "tested": "We ran our prompt for a website designer and Claude confirmed 8 open requests in 85 seconds, three with budgets. The prompt is on your guide page: plan.signalservice.ai/asking",
+    "safety": "Open each request yourself before you reply, and know that Subscope is not tested by us.",
+    "question": "what do you sell that people ask for in public?"
+  },
+  "dm": {
+    "keyword": "ASKING",
+    "replies": [
+      "Sent! Check your DMs for the prompts.",
+      "Done, the prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt that finds people already asking for what you sell, plus the Subscope agent.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/asking?utm_source=instagram&utm_medium=autodm&utm_campaign=asking"
+  },
+  "hub": {
+    "date": "2027-01-03 19:30",
+    "title": "Find people already asking for what you sell",
+    "line": "One prompt finds people already asking in public for what you sell.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/eb796f6a26f662cb53b127252465def59503daf1/reels/2027-01-03/asking-cover.jpg",
+    "tags": "leads customers requests proposals reddit subscope web design small business claude"
+  }
+}
