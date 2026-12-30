@@ -1,5 +1,6 @@
 {
   "slug": "brand",
+  "quiz_first": ["start", "run"],
   "keyword": "BRAND",
   "name": "Brand kit prompt guide",
   "checked": "22 Nov 2026",

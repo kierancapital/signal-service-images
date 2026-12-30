@@ -1,5 +1,6 @@
 {
   "slug": "erase",
+  "quiz_first": ["run", "start"],
   "keyword": "ERASE",
   "name": "Erase prompt guide",
   "checked": "20 Nov 2026",

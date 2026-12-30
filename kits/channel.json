@@ -1,5 +1,6 @@
 {
   "slug": "channel",
+  "quiz_first": ["creator", "start"],
   "keyword": "CHANNEL",
   "name": "Faceless YouTube channel plan guide",
   "checked": "7 Dec 2026",

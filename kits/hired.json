@@ -1,5 +1,6 @@
 {
   "slug": "hired",
+  "quiz_first": ["seeker", "job"],
   "keyword": "HIRED",
   "name": "100 hiring managers guide",
   "checked": "17 Nov 2026",

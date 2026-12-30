@@ -1,5 +1,6 @@
 {
   "slug": "verdict",
+  "quiz_first": ["start", "run"],
   "keyword": "VERDICT",
   "name": "Idea on trial prompt guide",
   "checked": "22 Nov 2026",

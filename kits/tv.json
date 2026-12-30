@@ -1,5 +1,6 @@
 {
   "slug": "tv",
+  "quiz_first": ["run", "start"],
   "keyword": "TV",
   "name": "Slow TV prompt guide",
   "checked": "22 Nov 2026",

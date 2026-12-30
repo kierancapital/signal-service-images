@@ -1,5 +1,6 @@
 {
   "slug": "product",
+  "quiz_first": ["start", "creator", "run"],
   "keyword": "PRODUCT",
   "name": "Digital product finder guide",
   "checked": "16 Dec 2026",

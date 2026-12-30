@@ -1,5 +1,6 @@
 {
   "slug": "remote",
+  "quiz_first": ["seeker", "job"],
   "keyword": "REMOTE",
   "name": "Remote jobs anywhere guide",
   "checked": "16 Dec 2026",

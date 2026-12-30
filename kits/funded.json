@@ -1,5 +1,6 @@
 {
   "slug": "funded",
+  "quiz_first": ["seeker", "job"],
   "keyword": "FUNDED",
   "name": "Funded degree prompt guide",
   "checked": "22 Nov 2026",

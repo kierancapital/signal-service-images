@@ -1,5 +1,6 @@
 {
   "slug": "wifi",
+  "quiz_first": ["run", "start"],
   "keyword": "WIFI",
   "name": "Slow Wi-Fi prompt guide",
   "checked": "19 Nov 2026",

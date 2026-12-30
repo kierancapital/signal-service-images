@@ -1,5 +1,6 @@
 {
   "slug": "handoff",
+  "quiz_first": ["run", "start"],
   "keyword": "HANDOFF",
   "name": "Chat handoff prompt guide",
   "checked": "6 Dec 2026",

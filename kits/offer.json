@@ -1,5 +1,6 @@
 {
   "slug": "offer",
+  "quiz_first": ["seeker", "job"],
   "keyword": "OFFER",
   "name": "Job offer check guide",
   "checked": "16 Dec 2026",

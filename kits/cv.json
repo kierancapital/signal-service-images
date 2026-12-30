@@ -1,5 +1,6 @@
 {
   "slug": "cv",
+  "quiz_first": ["seeker", "job"],
   "keyword": "CV",
   "name": "CV guide",
   "checked": "6 Nov 2026",

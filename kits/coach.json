@@ -1,5 +1,6 @@
 {
   "slug": "coach",
+  "quiz_first": ["start", "run"],
   "keyword": "COACH",
   "name": "First 100 customers skills guide",
   "checked": "2 Dec 2026",

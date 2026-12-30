@@ -1,5 +1,6 @@
 {
   "slug": "youtube",
+  "quiz_first": ["creator", "run"],
   "keyword": "YOUTUBE",
   "name": "YouTube team guide",
   "checked": "29 Dec 2026",

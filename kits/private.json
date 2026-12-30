@@ -1,5 +1,6 @@
 {
   "slug": "private",
+  "quiz_first": ["run", "start"],
   "keyword": "PRIVATE",
   "name": "ChatGPT privacy codes guide",
   "checked": "16 Dec 2026",

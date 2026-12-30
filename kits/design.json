@@ -1,5 +1,6 @@
 {
   "slug": "design",
+  "quiz_first": ["run", "start", "creator"],
   "keyword": "DESIGN",
   "name": "Impeccable setup guide",
   "checked": "20 Nov 2026",

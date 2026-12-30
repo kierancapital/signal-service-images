@@ -1,5 +1,6 @@
 {
   "slug": "map",
+  "quiz_first": ["run", "start"],
   "keyword": "MAP",
   "name": "Book mind map code guide",
   "checked": "16 Dec 2026",

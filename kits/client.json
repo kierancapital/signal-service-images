@@ -1,5 +1,6 @@
 {
   "slug": "client",
+  "quiz_first": ["start", "run"],
   "keyword": "CLIENT",
   "name": "First client prompt guide",
   "checked": "22 Nov 2026",

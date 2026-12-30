@@ -1,5 +1,6 @@
 {
   "slug": "apply",
+  "quiz_first": ["seeker", "job"],
   "keyword": "APPLY",
   "name": "Career Ops setup guide",
   "checked": "19 Nov 2026",

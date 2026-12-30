@@ -1,5 +1,6 @@
 {
   "slug": "watch",
+  "quiz_first": ["creator", "run"],
   "keyword": "WATCH",
   "name": "YouTube to skill guide",
   "checked": "15 Nov 2026",

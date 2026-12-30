@@ -1,5 +1,6 @@
 {
   "slug": "once",
+  "quiz_first": ["run", "job"],
   "keyword": "ONCE",
   "name": "Learn my job from one example guide",
   "checked": "29 Dec 2026",

@@ -1,5 +1,6 @@
 {
   "slug": "connect",
+  "quiz_first": ["run", "start"],
   "keyword": "CONNECT",
   "name": "Claude connectors guide",
   "checked": "16 Dec 2026",

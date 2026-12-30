@@ -1,5 +1,6 @@
 {
   "slug": "search",
+  "quiz_first": ["run", "marketer"],
   "keyword": "SEARCH",
   "name": "AI search setup guide",
   "checked": "19 Nov 2026",

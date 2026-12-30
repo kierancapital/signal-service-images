@@ -1,5 +1,6 @@
 {
   "slug": "cancel",
+  "quiz_first": ["run", "start"],
   "keyword": "CANCEL",
   "name": "Forgotten subscriptions guide",
   "checked": "16 Dec 2026",

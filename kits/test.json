@@ -1,5 +1,6 @@
 {
   "slug": "test",
+  "quiz_first": ["run", "marketer", "start"],
   "keyword": "TEST",
   "name": "Ad test guide",
   "checked": "29 Dec 2026",

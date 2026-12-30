@@ -1,5 +1,6 @@
 {
   "slug": "idea",
+  "quiz_first": ["start", "run"],
   "keyword": "IDEA",
   "name": "100 customers guide",
   "checked": "13 Nov 2026",

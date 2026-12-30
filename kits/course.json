@@ -1,5 +1,6 @@
 {
   "slug": "course",
+  "quiz_first": ["job", "seeker"],
   "keyword": "COURSE",
   "name": "Free AI courses guide",
   "checked": "20 Nov 2026",

@@ -1,5 +1,6 @@
 {
   "slug": "deploy",
+  "quiz_first": ["job", "seeker"],
   "keyword": "DEPLOY",
   "name": "Forward deployed engineer plan guide",
   "checked": "16 Dec 2026",

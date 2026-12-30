@@ -1,5 +1,6 @@
 {
   "slug": "views",
+  "quiz_first": ["creator", "start"],
   "keyword": "VIEWS",
   "name": "Paid per view clipping guide",
   "checked": "16 Dec 2026",

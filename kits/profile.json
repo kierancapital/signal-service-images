@@ -1,5 +1,6 @@
 {
   "slug": "profile",
+  "quiz_first": ["seeker", "job"],
   "keyword": "PROFILE",
   "name": "LinkedIn profile test guide",
   "checked": "16 Dec 2026",

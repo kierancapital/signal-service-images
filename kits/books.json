@@ -1,5 +1,6 @@
 {
   "slug": "books",
+  "quiz_first": ["run", "marketer", "start"],
   "keyword": "BOOKS",
   "name": "Seven marketing books guide",
   "checked": "29 Dec 2026",

@@ -1,5 +1,6 @@
 {
   "slug": "asking",
+  "quiz_first": ["run", "start"],
   "keyword": "ASKING",
   "name": "Customer finder guide",
   "checked": "29 Dec 2026",

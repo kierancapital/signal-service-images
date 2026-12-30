@@ -1,5 +1,6 @@
 {
   "slug": "clone",
+  "quiz_first": ["start", "creator"],
   "keyword": "CLONE",
   "name": "Replica Skill setup guide",
   "checked": "20 Nov 2026",

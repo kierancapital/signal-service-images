@@ -1,5 +1,6 @@
 {
   "slug": "trade",
+  "quiz_first": ["run", "start"],
   "keyword": "TRADE",
   "name": "Day trader skills guide",
   "checked": "18 Nov 2026",

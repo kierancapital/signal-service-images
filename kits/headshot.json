@@ -1,5 +1,6 @@
 {
   "slug": "headshot",
+  "quiz_first": ["seeker", "job"],
   "keyword": "HEADSHOT",
   "name": "Headshot prompt guide",
   "checked": "22 Nov 2026",

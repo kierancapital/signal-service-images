@@ -1,5 +1,6 @@
 {
   "slug": "start",
+  "quiz_first": ["run", "start"],
   "keyword": "START",
   "name": "Business file guide",
   "checked": "29 Dec 2026",

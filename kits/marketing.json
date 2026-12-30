@@ -1,5 +1,6 @@
 {
   "slug": "marketing",
+  "quiz_first": ["run", "marketer", "start"],
   "keyword": "MARKETING",
   "name": "marketing guide",
   "checked": "12 Nov 2026",

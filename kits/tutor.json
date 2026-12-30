@@ -1,5 +1,6 @@
 {
   "slug": "tutor",
+  "quiz_first": ["seeker", "job"],
   "keyword": "TUTOR",
   "name": "Strict tutor prompt guide",
   "checked": "20 Nov 2026",

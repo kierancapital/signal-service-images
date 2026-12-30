@@ -1,5 +1,6 @@
 {
   "slug": "house",
+  "quiz_first": ["run", "start"],
   "keyword": "HOUSE",
   "name": "Floor plan to 3D house guide",
   "checked": "2 Dec 2026",

@@ -1,5 +1,6 @@
 {
   "slug": "customers",
+  "quiz_first": ["run", "start", "marketer"],
   "keyword": "CUSTOMERS",
   "name": "Customer finder guide",
   "checked": "17 Nov 2026",

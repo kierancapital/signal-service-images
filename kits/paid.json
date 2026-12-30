@@ -1,5 +1,6 @@
 {
   "slug": "paid",
+  "quiz_first": ["seeker", "job"],
   "keyword": "PAID",
   "name": "Claude Corps application guide",
   "checked": "16 Dec 2026",

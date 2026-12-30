@@ -1,5 +1,6 @@
 {
   "slug": "indeed",
+  "quiz_first": ["seeker", "job"],
   "keyword": "INDEED",
   "name": "Indeed job match prompt guide",
   "checked": "2 Dec 2026",

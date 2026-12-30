@@ -1,5 +1,6 @@
 {
   "slug": "jarvis",
+  "quiz_first": ["run", "start"],
   "keyword": "JARVIS",
   "name": "OpenJarvis setup guide",
   "checked": "19 Nov 2026",

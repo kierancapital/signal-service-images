@@ -1,5 +1,6 @@
 {
   "slug": "five",
+  "quiz_first": ["run", "start"],
   "keyword": "FIVE",
   "name": "Five tested prompts guide",
   "checked": "20 Nov 2026",

@@ -1,5 +1,6 @@
 {
   "slug": "staff",
+  "quiz_first": ["run", "start"],
   "keyword": "STAFF",
   "name": "Five departments guide",
   "checked": "29 Dec 2026",

@@ -1,5 +1,6 @@
 {
   "slug": "exam",
+  "quiz_first": ["seeker", "job"],
   "keyword": "EXAM",
   "name": "Notes to practice exam guide",
   "checked": "6 Dec 2026",

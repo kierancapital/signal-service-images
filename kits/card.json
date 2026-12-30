@@ -1,5 +1,6 @@
 {
   "slug": "card",
+  "quiz_first": ["run", "start"],
   "keyword": "CARD",
   "name": "Pokémon card value guide",
   "checked": "16 Dec 2026",
