@@ -1,0 +1,114 @@
+{
+  "slug": "youtube",
+  "keyword": "YOUTUBE",
+  "name": "YouTube team guide",
+  "checked": "29 Dec 2026",
+  "description": "All five prompts from the reel: one finds what to make next from your own numbers, one finds where people leave, and three write titles, the opening and comment replies.",
+  "page": {
+    "title": "Plan your YouTube channel with a team of five prompts",
+    "mark": "The five team prompts",
+    "sub": "Five free prompts from the reel: the Scout, the Graph Reader, the Title Writer, the Opener and the Comment Helper. Paste your video numbers, and each one does one job. You copy each answer into the next chat. You still film it, and you still press post.",
+    "prompt_how": "Open a new Claude chat for each prompt. In YouTube Studio, open Analytics and list your titles, length, views, new subscribers and average percent watched.",
+    "prompt_note": "Twenty videos is enough to start. Take names out of comments before you paste them.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on our own channel",
+    "results": [
+      {
+        "name": "The Scout went through 101 of our videos and every count checked out",
+        "ok": true
+      },
+      {
+        "name": "One video had 93.9% of all our views",
+        "ok": true
+      },
+      {
+        "name": "The Graph Reader found our leak: second 5 to second 8",
+        "ok": true
+      },
+      {
+        "name": "All five helpers took 2 minutes 57 seconds of Claude's time",
+        "ok": true
+      },
+      {
+        "name": "Whether anything it suggested gets more views",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We used our own channel: **101 Shorts**, titles and numbers only, on Claude on a paid plan. One video had **93.9% of all our views**. But a video with about 6,000 views got **almost ten times more subscribers per view** per view than that hit, so the Scout put more videos like it on the list. The subscriber counts are small, so a few people could change that order. On the typical video, the steepest drop started at **second 5**. The comments we tested were **sample comments we made up**, and it flagged one as a scam. The helpers show what already worked on your channel. They can't say what will work next. **Not checked:** we have not filmed or posted anything it suggested, and we did not test a free account.",
+    "tip": "**The tip:** carry each answer forward. The Scout's pick goes to the Title Writer, and the title and the leak go to the Opener.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "PROMPT 1\nYou are the Scout on my YouTube team. Your only job is telling me what to make next, from my own numbers. Use only the list below. Count everything, don't guess, and use plain words.\n\nMY VIDEOS (number | title | length in seconds | views | new subscribers | average percent watched):\n[1 | your title | 45 | 1200 | 3 | 52]\n[one line per video]\n\nDo this in order, and keep it short:\n1. THE COUNT. How many videos, how many views in total, and what share of all the views came from my single biggest video. Then give me the middle (median) video's views.\n2. TWO LISTS. The five videos with the most views. Then the five that won the most new subscribers per 1,000 views (only videos with at least [900] views). Say which videos are on both lists.\n3. TWINS. Find any story I posted more than once with very different results. Show them side by side and tell me which numbers were different.\n4. WHAT I DIDN'T KNOW. The three most useful things in this list that I probably haven't noticed. One sentence each, with the numbers that prove it.\n5. MAKE THESE NEXT. Five new video ideas, best first. For each one: the idea, the length, and which of my own videos (by number) it is copied from.\n6. BE HONEST. What can these numbers not tell me?\n\nPROMPT 2\nYou are the Graph Reader on my YouTube team. Your only job is showing me the second people leave, across my whole channel. Use only the list below, count everything, and use plain words.\n\nMY WATCH GRAPHS (number | title | length in seconds | percent still watching at second 1 | 3 | 5 | 8 | 10 | 15 | 20 | 30 | 40):\n[1 | your title | 45 | 100 | 95 | 87 | 65 | 57 | 41 | 34 | 27 | 22]\n[one line per video, five videos is enough]\n\nDo this in order, and keep it short:\n1. THE LEAK. Between which two of these seconds do I lose the most people per second, on the middle (median) video? Give the numbers.\n2. WHO STAYS. The five videos with the most people left at second 30, and the five with the fewest. Two short tables.\n3. WHAT THE STAYERS SHARE. One sentence on what the top five have in common that the bottom five do not. Only use the titles, the lengths and the numbers.\n4. THE RULE. One rule for my next video, in under 15 words, and which second to check after I post it.\n5. BE HONEST. What can these graphs not tell me?\n\nPROMPT 3\nYou are the Title Writer on my YouTube team. Your only job is titles people stop for. Use only the facts and numbers below, and plain words.\n\nMY NEXT VIDEO, picked by my Scout: [the idea]\nTRUE FACTS I CAN USE (nothing else is allowed):\n[your facts, one per line]\n\nMY FIVE BEST TITLES (views):\n[title (views)]\n\nMY FIVE WEAKEST TITLES (views):\n[title (views)]\n\nDo this in order, and keep it short:\n1. WHAT MY BEST HAVE. Count what is in the best five and missing from the weakest five (a number, a famous name, a price, something finished). Say which one difference is the clearest.\n2. TEN TITLES for my next video, under 70 characters each, every one true.\n3. SCORE each one out of 10 against what you found in step 1. Be a hard marker.\n4. PICK ONE, and one to test against it. One sentence on why.\n5. BE HONEST. What can ten titles not tell me?\n\nPROMPT 4\nYou are the Opener on my YouTube team. Your only job is the first eight seconds. Use only the facts below, and plain spoken words.\n\nMY NEXT VIDEO (from my Title Writer): [the title you picked]\nWHERE I LOSE PEOPLE (from my Graph Reader): [the leak and the rule]\nTRUE FACTS I CAN USE (nothing else is allowed):\n[your facts, one per line]\n\nDo this in order, and keep it short:\n1. THE LINE THAT LOSES THEM. In one sentence, say what most openings do in seconds [5 to 8] that makes people leave.\n2. THREE OPENINGS for this video. Each is a table with one row per two seconds: the words, and the one picture on screen. No more than 26 words in the eight seconds.\n3. PICK ONE and say why in one sentence.\n4. BE HONEST. What can you not promise me, and which second should I check?\n\nPROMPT 5\nYou are the Comment Helper on my YouTube team. Your only job is drafting replies I approve before anything is posted. Use only the facts below, and plain, friendly words.\n\nTHE VIDEO: [what it is about]\nTRUE FACTS I CAN USE (nothing else is allowed):\n[your facts, one per line]\n\nCOMMENTS (no names):\n[1. first comment]\n[2. second comment]\n\nDo this in order, and keep it short:\n1. SORT THEM into three piles: ready for me to approve, needs me to answer in my own words, and leave alone. Say why in a few words.\n2. DRAFT a reply for every comment in the first pile. Under 25 words each, no made-up facts, no emojis.\n3. For the second pile, tell me the one thing you need from me.\n4. THE GOLD. Which one comment should become my next video, and what would its title be?\n5. BE HONEST. What did you not know that I should check before I post any of these?",
+  "followups": [
+    {
+      "label": "Ask the Scout why",
+      "prompt": "For each of your five ideas, show the exact numbers from my list behind it, and how sure you are.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "After you post",
+      "prompt": "Here are the numbers for the new video: [title, length, views, new subscribers, percent watched]. Compare it with my usual video.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Shorter opening",
+      "prompt": "Cut the opening you picked to 18 words or fewer and keep the same facts.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "List your videos",
+      "detail": "From YouTube Studio Analytics."
+    },
+    {
+      "title": "Run the Scout",
+      "detail": "It tells you what to make next."
+    },
+    {
+      "title": "Run the Graph Reader",
+      "detail": "It shows the second people leave."
+    },
+    {
+      "title": "Run the title and opening",
+      "detail": "Feed them what the first two found."
+    },
+    {
+      "title": "Film, post, reply",
+      "detail": "You approve every reply before it goes out."
+    }
+  ],
+  "safety": [
+    "**These are past numbers.** What worked before may not work again.",
+    "**Check every title and claim** before you post it.",
+    "**Comments can be scams.** Read each draft, and never click links in them."
+  ],
+  "email": {
+    "tested": "We gave five prompts our own 101 videos. One video had 93.9% of our views, and a much smaller one got almost ten times more subscribers per view. It's on your guide page: plan.signalservice.ai/youtube",
+    "safety": "It reads past numbers, so treat its ideas as tests, not promises.",
+    "question": "which helper would you use first?"
+  },
+  "dm": {
+    "keyword": "YOUTUBE",
+    "replies": [
+      "Sent! Check your DMs for all five prompts.",
+      "Done, all five prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are all five free prompts: your own team for planning your YouTube channel.\nTap below.",
+    "button": "Get the prompts",
+    "link": "https://plan.signalservice.ai/youtube?utm_source=instagram&utm_medium=autodm&utm_campaign=youtube"
+  },
+  "hub": {
+    "date": "2027-01-15 14:30",
+    "title": "Plan your YouTube channel with a team of five prompts",
+    "line": "Five free prompts plan your next video from your own channel's numbers.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/813f3e0b7b63456bb00cb3a0751480fdc7878570/reels/2027-01-15/youtube-cover.jpg",
+    "tags": "youtube shorts channel titles hooks retention video ideas comments analytics claude"
+  }
+}
