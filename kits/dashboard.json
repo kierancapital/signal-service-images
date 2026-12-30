@@ -1,0 +1,114 @@
+{
+  "slug": "dashboard",
+  "keyword": "DASHBOARD",
+  "name": "Money dashboard guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste numbers from your store, Instagram, email and ads and get one clickable page that shows where the money comes from. The finished example page comes with it.",
+  "page": {
+    "title": "See where your money really comes from",
+    "mark": "The one page dashboard",
+    "sub": "One free prompt from the reel, with the finished example page from our made up candle shop. Copy your weekly numbers out of each app and paste them in. Claude builds one page with the most expensive problem at the top, a chart you can click and a side by side of numbers that do not match.",
+    "prompt_how": "Paste this into a new Claude chat with your numbers, then save the code as a file ending in .html and open it.",
+    "prompt_note": "Take out customer names and email addresses before you paste.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made up candle shop",
+    "results": [
+      {
+        "name": "One working page in under 4 minutes, twice out of two",
+        "ok": true
+      },
+      {
+        "name": "Every week and source figure matched our answer key",
+        "ok": true
+      },
+      {
+        "name": "The repeated week counted once, the missing week left blank",
+        "ok": true
+      },
+      {
+        "name": "It noticed nobody new had joined the email list",
+        "ok": true
+      },
+      {
+        "name": "Real exports, two apps only or a free Claude account",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a candle shop with six weeks of numbers, and **we planted a loss in the ads**, so it is not a real shop's result. In **under 4 minutes** Claude built a working page on a paid plan, twice. The ads manager showed **93 sales** and the store counted **44**, so one view says the ads made money and the store says they lost **$982** before product costs. Two apps counting differently does not prove either one is wrong. It also found that **nobody new had joined the email list in six weeks**. Our numbers were tidy. **Not checked:** messy exports, or whether it updates itself. It does not: you paste again.",
+    "tip": "**The tip:** read \"What I found in your numbers\" first, then check two totals against your store.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Turn four apps into one page that shows me where my money really comes from. Do not use any connectors or outside apps.\n\nMy business: [name, what you sell, city]. Below are [six] weeks of numbers, pasted straight out of my store, Instagram, email and ads.\n\nBuild ONE complete HTML file, ready to save and open in a browser. Nothing loaded from outside: no libraries, no fonts, no images. It must look good on a laptop and on a phone. On the page, from top to bottom:\n1. FIX THIS FIRST. One sentence in big type: the most expensive problem in my numbers, with the figures that prove it.\n2. FOUR BIG NUMBERS. Sales after refunds, orders, average order, and what my ads brought in minus what they cost, going by my store.\n3. SALES BY WEEK. A bar chart. When I click a week, everything else on the page changes to that week. A button takes me back to all [six] weeks.\n4. WHERE THE MONEY CAME FROM. Each source with orders, sales, and share of sales.\n5. WHO IS TELLING THE TRUTH? Any place where one app says something my store doesn't agree with. Show both numbers side by side.\n6. WHAT I FOUND IN YOUR NUMBERS. Anything missing, repeated or odd, and what you did about it.\n\nRules: use only my numbers. My store is the truth for money. Work everything out in the code from the raw rows, so I can paste new weeks in later. If a number is missing, write \"no data\", never zero and never a guess.\nGive me the whole file in one code block. Under it, in five lines or fewer, tell me what you found.\n\nMY NUMBERS\n\nSTORE (sales by week and by where the customer came from; refunds at the end)\n[paste]\n\nINSTAGRAM (weekly insights)\n[paste]\n\nEMAIL (one line per send)\n[paste]\n\nADS (from the ads manager)\n[paste]",
+  "followups": [
+    {
+      "label": "Add a week",
+      "prompt": "Here are next week's rows: [paste them]. Add them to the page and give me the whole file again.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Explain the gap",
+      "prompt": "Why might my ads app count more sales than my store? List what I should check, without guessing which is right.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "One action",
+      "prompt": "Based only on my page, what is the one thing to change this week, and how will I know if it worked?",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Copy your numbers",
+      "detail": "Weekly, from each app, with no customer details."
+    },
+    {
+      "title": "Paste and send",
+      "detail": "Give it a few minutes."
+    },
+    {
+      "title": "Save the file",
+      "detail": "End the name in .html and open it."
+    },
+    {
+      "title": "Check two totals",
+      "detail": "Compare them with your store."
+    },
+    {
+      "title": "Update weekly",
+      "detail": "Paste new rows under the old ones."
+    }
+  ],
+  "safety": [
+    "**Check the totals before you act.** A page can look right and be wrong.",
+    "**Different counts are not proof of a problem app.** Apps count sales in different ways.",
+    "**It only knows what you paste.** Sales after ad spend is not profit."
+  ],
+  "email": {
+    "tested": "We pasted six weeks of made up shop numbers into Claude and got one clickable page in under 4 minutes. The prompt is on your guide page: plan.signalservice.ai/dashboard",
+    "safety": "It only knows what you paste, so check the totals against your store.",
+    "question": "which number would you look at first?"
+  },
+  "dm": {
+    "keyword": "DASHBOARD",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt and our finished example page.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/dashboard?utm_source=instagram&utm_medium=autodm&utm_campaign=dashboard"
+  },
+  "hub": {
+    "date": "2027-01-07 19:30",
+    "title": "See where your money really comes from",
+    "line": "Paste your store, ads and email numbers and get one page about your money.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/921c78d59885c809a8508d45987bb316fb0d858e/reels/2027-01-07/dashboard-cover.jpg",
+    "tags": "dashboard sales ads email instagram store numbers money small business claude"
+  }
+}
