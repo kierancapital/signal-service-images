@@ -1,0 +1,114 @@
+{
+  "slug": "zero",
+  "keyword": "ZERO",
+  "name": "Safe AI web page guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: Claude helps you write one useful web page from only what you know, following Google's rules on AI content.",
+  "page": {
+    "title": "Write one web page with AI the safe way",
+    "mark": "The one page prompt",
+    "sub": "One free prompt from the reel. Tell Claude what you do, one question customers ask, and what you know from doing the job. It writes one short page and leaves gaps where it needs a fact from you. It also lists what to check before you publish.",
+    "prompt_how": "Paste this into a new Claude chat and fill in the brackets.",
+    "prompt_note": "Fill every gap marked ADD and check every fact before the page goes live.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up gutter business",
+    "results": [
+      {
+        "name": "It answered the question in the first two sentences",
+        "ok": true
+      },
+      {
+        "name": "It left six gaps for us to fill instead of making things up",
+        "ok": true
+      },
+      {
+        "name": "It said no to making 100 more pages like it for other towns",
+        "ok": true
+      },
+      {
+        "name": "It added some points of its own and listed them to check",
+        "ok": true
+      },
+      {
+        "name": "Whether the page ranks on Google",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "**The story in the reel:** a site owner shared a graph that went from about **1,200 clicks a day to zero** in two days, after adding **100 pages copied from another site**. A Google spam update ran over those days. That link is our reading of the dates, and Google has said nothing about this site. Google says using AI is fine. The problem is lots of pages that help nobody. **Our test:** one message to Claude on a paid plan, for a **made-up gutter company**, took about **24 seconds**. It left **six gaps** and said **no** to 100 more pages. It did add four small points and one offer of its own, though we told it not to, and it listed them to check. **Not checked:** we did not publish the page, and nobody can promise it will show up on Google.",
+    "tip": "**The tip:** add your own photo. It is something no copied page has.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Help me write ONE page for my website that a real person would thank me for, and that follows Google's own rules on AI content. My business is [what you do and where]. The page answers this one question my customers ask: \"[the question]\" Here is what I know from doing the job, that other websites don't have: [your numbers, real jobs, mistakes you see, stories]. Rules: use only my facts above. Do not copy or reword what other websites say. Do not invent numbers, prices, reviews or stories: where you need something from me, write [ADD: what you need]. Answer the question in the first two sentences. Keep it under 350 words in plain American English. After the page, give me three short lists: every fact I must check myself before I publish, three things only I can add that would make this page better (a photo, a number, a story), and one honest sentence for the bottom of the page saying how AI was used. Finish with one line: should I make 100 more pages like this for other towns, yes or no, and why.",
+  "followups": [
+    {
+      "label": "Fill the gaps",
+      "prompt": "Here are the missing facts: [your answers]. Put them into the page and tell me if any gap is left.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the page",
+      "prompt": "List every sentence on this page that did not come from my facts.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Next real question",
+      "prompt": "From these facts, what other question do my customers really ask that deserves its own page? If none, say none.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "One page, one question",
+      "detail": "A real one your customers ask."
+    },
+    {
+      "title": "Add what only you know",
+      "detail": "Jobs, numbers, photos."
+    },
+    {
+      "title": "Never copy another site",
+      "detail": "Not even reworded."
+    },
+    {
+      "title": "Check every fact",
+      "detail": "The title too."
+    },
+    {
+      "title": "Say how AI helped",
+      "detail": "If a reader would wonder. Google suggests it."
+    }
+  ],
+  "safety": [
+    "**Don't publish pages in bulk** that only swap town names.",
+    "**Check every fact yourself,** including the lines Claude added.",
+    "**No promises about Google.** A good page can still not rank, and coming back from a drop can take months."
+  ],
+  "email": {
+    "tested": "We asked Claude to write one page for a made-up gutter company. It left six gaps for real facts and said no to making 100 more. It's on your guide page: plan.signalservice.ai/zero",
+    "safety": "Check every fact before the page goes live.",
+    "question": "what question do your customers ask most?"
+  },
+  "dm": {
+    "keyword": "ZERO",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: write one useful web page with AI, from only what you know.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/zero?utm_source=instagram&utm_medium=autodm&utm_campaign=zero"
+  },
+  "hub": {
+    "date": "2027-01-10 14:30",
+    "title": "Write one web page with AI the safe way",
+    "line": "One free prompt writes a useful web page from what only you know.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ba2382cf0f4e3bd9ddb7e7e504fa1a5c1eea411f/reels/2027-01-10/zero-cover.jpg",
+    "tags": "google spam update website seo ai content web page small business traffic claude"
+  }
+}
