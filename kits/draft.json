@@ -1,0 +1,114 @@
+{
+  "slug": "draft",
+  "keyword": "DRAFT",
+  "name": "Second draft guide",
+  "checked": "29 Dec 2026",
+  "description": "The two prompts from the reel: make Claude score its own work like a picky buyer, then start again from a blank page and fix every point.",
+  "page": {
+    "title": "Make Claude fix its own first draft",
+    "mark": "Score it, then fix it",
+    "sub": "Two free prompts from the reel. Get a first draft of anything like an ad, then paste the first prompt so Claude marks it like your pickiest buyer. Paste the second and it starts over, fixes the list and scores the new one the same way.",
+    "prompt_how": "After your first draft, paste prompt 1 in the same chat, then prompt 2.",
+    "prompt_note": "They are written for an ad. Run them once, then give it real facts and a real photo.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made up hot sauce ad",
+    "results": [
+      {
+        "name": "It scored its own first ad 22 out of 50 and listed 12 weak points",
+        "ok": true
+      },
+      {
+        "name": "The new ad scored 32 out of 50 by its own marking",
+        "ok": true
+      },
+      {
+        "name": "4 against 8 simulated buyers, twice, with the order swapped",
+        "ok": true
+      },
+      {
+        "name": "A second round added only one point",
+        "ok": true
+      },
+      {
+        "name": "Real buyers, other kinds of work or a free Claude account",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a hot sauce shop and asked for an ad. Claude gave its own first try **22 out of 50** and listed **12 weak points**. The new one scored **32**. Then fresh chats showed both ads to 100 simulated customers each: **4 bought from the first and 8 from the new one**, and the same again with the order swapped. Those are small numbers from the same AI, so never expect double sales. The simulated buyers also spotted a capped bottle sitting in a puddle of sauce. It said 8 points were fixed and 4 only partly. It ran on a paid plan. **Not checked:** real buyers, or the prompts on emails or web pages.",
+    "tip": "**The tip:** once is enough. Running both again moved the score by only one point.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "PROMPT 1\nStop being the designer. Be the pickiest buyer in that audience, thumb already moving. Score your own ad out of 10 on five things: stops my scroll, clear in one second, makes me want it, gives me a reason to buy now, looks like a real brand. Give me the total out of 50. Then list everything that is weak, worst first, quoting the exact words or naming the exact part of the design. Do not defend it. Do not fix it yet.\n\nPROMPT 2\nNow make a new version that fixes every point on that list. Start from a blank card, do not patch the old one. Use only the facts I gave you: no made-up reviews, awards, discounts or numbers. Give me the full HTML file. Then score the new one the same tough way and show the old score next to the new score.",
+  "followups": [
+    {
+      "label": "Get a first draft",
+      "prompt": "Make an Instagram ad for my small business as one square HTML card, 1080 by 1080 pixels, all in one HTML file with no outside images. Business: [your business]. Product: [product, price, offer]. Who it's for: [your buyers].",
+      "note": "We ran this with a made up hot sauce shop."
+    },
+    {
+      "label": "Words instead of a design",
+      "prompt": "Stop being the writer. Be my pickiest reader. Score this out of 10 for: makes me open it, clear in one second, makes me want it, a reason to reply now, sounds like a real person. List what is weak. Do not fix it yet.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Ask what is missing",
+      "prompt": "List the facts and photos you would need from me to make this much better.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Get a first draft",
+      "detail": "Ask for the ad, page or email."
+    },
+    {
+      "title": "Paste prompt 1",
+      "detail": "Let it mark its own work."
+    },
+    {
+      "title": "Paste prompt 2",
+      "detail": "It starts from a blank page."
+    },
+    {
+      "title": "Open the file",
+      "detail": "For an ad, save the code as a .html file and open it."
+    },
+    {
+      "title": "Add the real things",
+      "detail": "Your facts and a photo of your product."
+    }
+  ],
+  "safety": [
+    "**Its score is only its opinion.** It moved by 2 points when we asked again.",
+    "**Check every claim.** A line about taste or results must be true.",
+    "**Use only real reviews, awards and discounts.** Never let it make them up."
+  ],
+  "email": {
+    "tested": "We ran two prompts on a made up hot sauce ad. Claude scored its first try 22 out of 50 and the new one 32. The prompts are on your guide page: plan.signalservice.ai/draft",
+    "safety": "Its score is its own opinion, so check every claim in the new version.",
+    "question": "what draft would you fix first?"
+  },
+  "dm": {
+    "keyword": "DRAFT",
+    "replies": [
+      "Sent! Check your DMs for the prompts.",
+      "Done, the prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are both free prompts: make Claude score its own draft, then fix every point.\nTap below.",
+    "button": "Get the prompts",
+    "link": "https://plan.signalservice.ai/draft?utm_source=instagram&utm_medium=autodm&utm_campaign=draft"
+  },
+  "hub": {
+    "date": "2027-01-08 14:30",
+    "title": "Make Claude fix its own first draft",
+    "line": "Two prompts make Claude mark its own work and do it again.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/98eab3d586791912de43a0be1d12a507a4512ba9/reels/2027-01-08/draft-cover.jpg",
+    "tags": "ads draft feedback rewrite design prompts small business claude"
+  }
+}
