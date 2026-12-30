@@ -1,0 +1,114 @@
+{
+  "slug": "casino",
+  "keyword": "CASINO",
+  "name": "Keep them watching script guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste your video script and your true facts, and Claude rewrites it so there is always one question left open. It uses a four step loop from a creator called Kallaway.",
+  "page": {
+    "title": "Rewrite your video script so people keep wondering what comes next",
+    "mark": "The script loop",
+    "sub": "One free prompt from the reel. Paste your script and your true facts. Claude marks where your script gives viewers nothing to wonder about, then rewrites it with a four step loop: stakes, big question, headfake, rehook. The loop is the idea of the creator Kallaway (@kallawaymarketing). It is about curiosity in a video, not about gambling.",
+    "prompt_how": "Paste this into a new Claude chat. Fill in your script, your true facts and the length in seconds.",
+    "prompt_note": "Write every true fact and number you have. The prompt tells Claude to use nothing else.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on one of our own flops",
+    "results": [
+      {
+        "name": "It labeled every line of the old and new script with a step, or none",
+        "ok": true
+      },
+      {
+        "name": "It found about 22 seconds in our old script with no open question",
+        "ok": true
+      },
+      {
+        "name": "It caught a promise in our video that we never answered",
+        "ok": true
+      },
+      {
+        "name": "The rewrite came in at the same length, with four loops",
+        "ok": true
+      },
+      {
+        "name": "Whether the new script gets more views. It was not filmed",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We gave Claude one of our own videos that did badly: **348 views on Instagram after 21 days**. It was one message, and the reply took **84.5 seconds**, on Claude on a paid plan. By Claude's count, **8 of the 10 lines did none of the four steps**, and there were about **22 seconds** with nothing to wonder about. It also saw that we said the advice told a business which jobs not to chase, and then never said which. We checked, and it was right. In the rewrite, the longest gap was **4.3 seconds**. Those scores are Claude judging its own writing. The business in our script, two window cleaners, is made up. **Not checked:** the rewritten script was never filmed or posted, so we don't know if it keeps more people watching.",
+    "tip": "**The tip:** read the last part of the answer first. It names the line Claude is least sure about.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my script editor. Rewrite my video script so it works like a casino table: the next hand is dealt before you can stand up.\n\nThe loop has four steps (the idea is Kallaway's):\nSTAKES: someone to root for, something they could lose, and a clock.\nBIG QUESTION: just enough detail that one question pops into the viewer's head.\nHEADFAKE: the answer is not the one they expected.\nREHOOK: before that answer cools down, open the next question.\n\nMY SCRIPT:\n[paste your script]\n\nTRUE THINGS I CAN USE (nothing else is allowed):\n[your real facts, results and numbers, one per line]\n\nHOW LONG: [seconds]\n\nDo this in order, and keep it short:\n1. SCORE THE OLD ONE. A table: each line, the second it starts (count 3 words a second), and which of the four steps it does, or NONE. Then tell me how many questions are open in the viewer's head at second 5 and at second 10, and the longest stretch in seconds with no open question.\n2. REWRITE IT with at least three loops. Same length, spoken words only. Put the step in front of every line, like [STAKES]. Open the next question before you close the last one. Every question must get its answer inside the video. Never invent a person, a number or a result.\n3. SCORE THE NEW ONE the same way, honestly.\n4. THE OPENING, SIDE BY SIDE: the first 10 seconds, old and new.\nEnd with the one line you are least sure about, and why.",
+  "followups": [
+    {
+      "label": "A truer opening",
+      "prompt": "My new opening promises more than my facts say. Rewrite only the first line so it is strictly true.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Cut it shorter",
+      "prompt": "Cut the new script to [number] seconds. Keep at least two loops, and keep every answer in the video.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the promises",
+      "prompt": "List every question my script opens and the exact line that answers it. Flag any that never gets an answer.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Paste your script",
+      "detail": "Use the words you actually say on camera."
+    },
+    {
+      "title": "List your true facts",
+      "detail": "One per line. Real numbers and results only."
+    },
+    {
+      "title": "Send it",
+      "detail": "Ours took about a minute and a half."
+    },
+    {
+      "title": "Read it out loud",
+      "detail": "Cut anything you would not say."
+    },
+    {
+      "title": "Check every answer",
+      "detail": "Each question you open needs a real answer in the video."
+    }
+  ],
+  "safety": [
+    "**Check every claim.** A tight hook can stretch the truth. Ours did, and Claude said so.",
+    "**This is a rewrite, not a result.** Nobody can promise more views.",
+    "**Leave private details out.** Don't paste customer names or anything you would not put in a video."
+  ],
+  "email": {
+    "tested": "We gave Claude one of our own videos that got 348 views on Instagram. It found about 22 seconds with nothing left to wonder about, and rewrote it. The new script has not been filmed. It's on your guide page: plan.signalservice.ai/casino",
+    "safety": "Check every claim in your new script before you say it on camera.",
+    "question": "which video of yours would you fix first?"
+  },
+  "dm": {
+    "keyword": "CASINO",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste your video script and Claude rewrites it so viewers keep wondering what comes next. The loop is Kallaway's idea.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/casino?utm_source=instagram&utm_medium=autodm&utm_campaign=casino"
+  },
+  "hub": {
+    "date": "2027-01-08 19:30",
+    "title": "Rewrite your video script so people keep wondering what comes next",
+    "line": "One free prompt rewrites your video script so there is always a question left open.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/43d6a8c8bb6bd7d6d976adf3b568483ca52e6207/reels/2027-01-08/casino-cover.jpg",
+    "tags": "video script hook retention rewrite reels shorts tiktok curiosity loop kallaway claude"
+  }
+}
