@@ -1,0 +1,114 @@
+{
+  "slug": "breakdown",
+  "keyword": "BREAKDOWN",
+  "name": "Video script guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste a YouTube transcript and Claude times every move, then writes the same structure for your own business.",
+  "page": {
+    "title": "Get the script structure behind a viral video",
+    "mark": "The script coach",
+    "sub": "One free prompt from the reel. Paste the transcript of a YouTube video with its times, plus one line about your business. Claude shows the hook, the pace, the wait and a timed map, then writes a fill in the blanks script and your own version.",
+    "prompt_how": "On YouTube on a computer, open the description, press \"Show transcript\", copy it and paste it into this prompt in Claude.",
+    "prompt_note": "Claude cannot watch the video. It reads the words and times only, and some videos have no transcript.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a MrBeast Short",
+    "results": [
+      {
+        "name": "The hook, promise and wait timed in under a minute",
+        "ok": true
+      },
+      {
+        "name": "24 of 46 seconds spent waiting for the answer",
+        "ok": true
+      },
+      {
+        "name": "The key times checked against the video by us",
+        "ok": true
+      },
+      {
+        "name": "It caught a likely mistake in YouTube's own transcript",
+        "ok": true
+      },
+      {
+        "name": "Filming the plumber script, or any view count",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We used the public transcript of a **46 second MrBeast Short with 1.2 billion views**. In about **59 seconds** Claude found the hook ends at second 3, the big promise lands around **second 12** and **more than half the video is waiting**: 24 seconds between the risk and the answer. We checked those times against the video. It also guessed YouTube had written \"and\" where the video likely said \"or\". Then it wrote the same structure for a made up plumber with a **$100** prize. We ran it on a paid Claude plan. **Not checked:** nobody filmed the new script, and we tested one short video only.",
+    "tip": "**The tip:** say exactly what can be won and lost, then stop talking and let people wait.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my script coach. Below is the transcript of a video that went viral. You can't see the video, only the words and their times, so never guess what is on screen.\n\nTHE VIDEO: [title, who made it, how long it is, how many views]\nMY BUSINESS: [what you do and where]\nTHE TRANSCRIPT, WITH TIMES:\n[paste it from YouTube]\n\nGive me these six things in order. Keep it short and use real numbers.\n\n1. THE HOOK. What the first line does, the second it ends, and the question it opens in the viewer's head.\n2. THE PACE. Total words, words a minute (show the sum), the second the big promise lands, and the longest stretch where nobody talks.\n3. THE TURN. The second the promise can still go wrong, the second it is settled, and how many seconds they make us wait.\n4. THE MAP. A table: start and end second, the job of that part, and its share of the video in percent.\n5. THE FILL-IN-THE-BLANKS SCRIPT. The same structure with [blanks] and a time on every line. Teach the structure, never copy the words: no more than three words in a row from the original.\n6. MY VERSION. Fill it in for my business as a script I can film this week on a phone: same length, about the same number of words, a time on every line, and a prize I can really afford. Don't invent facts about my business. Put [brackets] where I need to add my own number.\n\nEnd with one line: the single move in this video most worth stealing.",
+  "followups": [
+    {
+      "label": "Make it shorter",
+      "prompt": "Cut my version to [30] seconds, keep the same structure and put a time on every line.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "No prize version",
+      "prompt": "Rewrite my version without any money or giveaway, keeping a reason to wait for the answer.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the giveaway",
+      "prompt": "I want to film this giveaway in [state]. List the rules and permissions I should check first.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick a video",
+      "detail": "It needs a \"Show transcript\" button. For a Short, change /shorts/ in the address to /watch?v=."
+    },
+    {
+      "title": "Copy the lines",
+      "detail": "Keep the times."
+    },
+    {
+      "title": "Paste and fill in",
+      "detail": "Add the title, views and your business."
+    },
+    {
+      "title": "Film your version",
+      "detail": "Take the structure, never the words."
+    },
+    {
+      "title": "Check giveaway rules",
+      "detail": "Get permission from the shop and check your state."
+    }
+  ],
+  "safety": [
+    "**Take the structure, never the words.** The other creator's lines are theirs.",
+    "**No views are promised.** A famous creator and a big prize are a large part of why that video worked.",
+    "**Check the rules before a giveaway.** Keep it free to enter and get permission to film."
+  ],
+  "email": {
+    "tested": "We pasted the transcript of a MrBeast Short into Claude. More than half of the video turned out to be waiting. The prompt is on your guide page: plan.signalservice.ai/breakdown",
+    "safety": "Copy the structure, never the words, and do not expect his views.",
+    "question": "which video would you break down first?"
+  },
+  "dm": {
+    "keyword": "BREAKDOWN",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste a video transcript and get the script structure for your business.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/breakdown?utm_source=instagram&utm_medium=autodm&utm_campaign=breakdown"
+  },
+  "hub": {
+    "date": "2027-01-05 14:30",
+    "title": "Get the script structure behind a viral video",
+    "line": "Paste a video transcript and get its structure for your business.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6d48dcdfe21fadde3a9fb7feaba558150b5392ed/reels/2027-01-05/breakdown-cover.jpg",
+    "tags": "youtube script viral video transcript hook content shorts claude"
+  }
+}
