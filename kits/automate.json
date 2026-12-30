@@ -1,0 +1,114 @@
+{
+  "slug": "automate",
+  "keyword": "AUTOMATE",
+  "name": "Five jobs by hand guide",
+  "checked": "29 Dec 2026",
+  "description": "All five prompts from the reel: receipts into a table, meeting notes into a to-do list, a shift schedule, a price list clean-up and a check of a supplier's bill.",
+  "page": {
+    "title": "Hand Claude five jobs you still do by hand",
+    "mark": "The five job prompts",
+    "sub": "Five free prompts from the reel. One turns a photo of receipts into a table. One turns meeting notes into a to-do list. The others build a shift schedule, clean up a price list and check a supplier's bill against your order. Use one new chat for each job.",
+    "prompt_how": "Open claude.ai, start a new chat, add your photo with the + button if the job has one, and paste that job's prompt. For the bill, add the order photo first and the bill second.",
+    "prompt_note": "We changed a few words in the prompts from our run so they fit any business. Cover card numbers and customer names before you take a photo. For shifts, write each day someone is off on its own, like \"off all day Monday\".",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on papers from a made-up hardware store",
+    "results": [
+      {
+        "name": "12 receipts into one table, $583.84, with a repeat and a personal one set aside",
+        "ok": true
+      },
+      {
+        "name": "28 of 28 shift places filled with no rules broken",
+        "ok": true
+      },
+      {
+        "name": "All 3 planted mistakes on a supplier's bill caught, $178.60",
+        "ok": true
+      },
+      {
+        "name": "All five jobs in 1 minute 20 seconds of Claude's time",
+        "ok": true
+      },
+      {
+        "name": "Crumpled receipts, messy handwriting and a free account",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a hardware store and its papers, so we knew the right answers. Claude on a paid plan did **all five jobs in 1 minute 20 seconds**, not counting our photos and pasting. The receipts added to **$583.84**, one repeat was skipped and the dog food was set aside. The meeting note gave **10 of 10 tasks** right. The schedule had **0 rules broken**. The price list went from **40 lines to 30 products**. The bill check found **$178.60 overcharged**, including 12 tarps nobody ordered. An earlier wording of the bill prompt miscounted the matching lines, so we added a line asking for a count, and it came out right. We estimate that just typing the five results would take about **28 minutes**. That is an estimate of typing time only, and we did not time a person doing these jobs. **Not checked:** our papers were clean and made up. Faded or crumpled receipts and real handwriting are harder.",
+    "tip": "**The tip:** check the totals yourself before you pay anything or send an email.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "PROMPT 1\nHere is a photo of my receipts for [month]. I run [your business] in [your city]. Put every receipt in one table: the date, the store, what it was for, a category and the total. Don't count the same receipt twice. Set aside anything that looks personal and don't add it in. If you can't read something, say so, don't guess. Then give me the total for each category, the final total, and how many receipts you counted, skipped and set aside. Keep it short.\n\nPROMPT 2\nHere is a photo of my notes from our meeting on [day and date]. Turn them into one to-do list in a table: the task, who does it, and the date it is due. Use only what is written. If a task has no name or no date next to it, write \"nobody yet\" or \"no date\", don't guess. Put the most urgent first. Then tell me which tasks still need a name, anything that has to happen before something else, and anything you left out and why. Keep it short.\n\nPROMPT 3\nMake next week's shift schedule for my [business]. The week: [first day and date] to [last day and date]. The shifts: [days and hours of each shift]. People needed: [number] on every shift[, but [number] on [busy day]]. Someone with [a key] must be on every shift. [Names] have [a key]. What my team told me: [Name]: [when they can't work, one day at a time], [number] shifts at most. [Name]: [same again for each person]. The rules: nobody works two shifts in one day, and nobody works the last shift one day and the first shift the next day. Give me 1) the schedule in one table, 2) how many shifts and hours each person gets, 3) every rule checked, and tell me if any is broken. If it can't be done, say so. Keep it short.\n\nPROMPT 4\nClean up my price list. I run [your business]. Merge the lines that are the same product, fix the spelling, and write every name and size the same way. Never pick a price for me: if one product has two prices, or no price, keep it out of the clean list and put it in a second list for me to decide. Give me 1) the clean list as a table in A to Z order: product, size, price, 2) the list that needs my decision, 3) the count: lines in, products out, lines merged. Check that the count adds up. The list, one product per line:\n[paste your list]\n\nPROMPT 5\nThe first picture is what I ordered, and we received [all of it / all of it except ...]. The second picture is the bill my supplier sent. Check the bill against the order, line by line. Tell me 1) every line that doesn't match, with what I ordered, what I was billed and the difference in dollars, 2) what I should pay and how much I was overcharged, 3) a short, polite email to the supplier asking for a corrected bill. If something could have a fair reason, say so, don't guess. End with a count of the lines on the bill: how many there are, how many match, how many don't. Keep it short.",
+  "followups": [
+    {
+      "label": "For your accountant",
+      "prompt": "Put the receipts table in a form I can paste into a spreadsheet. Mark any row where the category is a guess.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Swap a shift",
+      "prompt": "[Name] can't work [day and shift] after all. Change as little as possible and check every rule again.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check next month",
+      "prompt": "Here is a new order and a new bill. Check them the same way and tell me if the same items were priced wrong again.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick one job",
+      "detail": "Start with receipts or a supplier bill."
+    },
+    {
+      "title": "Start a new chat",
+      "detail": "One job per chat."
+    },
+    {
+      "title": "Add the photo",
+      "detail": "Flat, well lit, about 12 receipts at a time."
+    },
+    {
+      "title": "Fill in the brackets",
+      "detail": "Then paste and send."
+    },
+    {
+      "title": "Check the result",
+      "detail": "Compare totals with your papers before you act."
+    }
+  ],
+  "safety": [
+    "**Cover private details** before you take a photo: card numbers and customer names.",
+    "**Check the money.** Read every total and difference against the paper.",
+    "**Claude does not send or file anything.** You send the email, and you or your accountant decide what counts as a business cost."
+  ],
+  "email": {
+    "tested": "We gave Claude five jobs from a made-up hardware store. It did all five in 1 minute 20 seconds and caught $178.60 overcharged on a supplier's bill. It's on your guide page: plan.signalservice.ai/automate",
+    "safety": "Check the totals before you pay or send anything.",
+    "question": "which of the five takes you longest today?"
+  },
+  "dm": {
+    "keyword": "AUTOMATE",
+    "replies": [
+      "Sent! Check your DMs for all five prompts.",
+      "Done, all five prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are all five free prompts: receipts, meeting notes, shift schedules, price lists and supplier bills.\nTap below.",
+    "button": "Get the prompts",
+    "link": "https://plan.signalservice.ai/automate?utm_source=instagram&utm_medium=autodm&utm_campaign=automate"
+  },
+  "hub": {
+    "date": "2027-01-11 19:30",
+    "title": "Hand Claude five jobs you still do by hand",
+    "line": "Five free prompts for receipts, meeting notes, shifts, price lists and supplier bills.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/bbae662bbffa4a988f5faee448b1113f0d011f04/reels/2027-01-11/automate-cover.jpg",
+    "tags": "receipts meeting notes shift schedule price list supplier bill invoice admin small business automate claude"
+  }
+}
