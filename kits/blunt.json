@@ -1,0 +1,114 @@
+{
+  "slug": "blunt",
+  "keyword": "BLUNT",
+  "name": "Blunt feedback guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: ask Claude to be blunt about your ad, with no compliments, and get a score out of 10 and a list of problems.",
+  "page": {
+    "title": "Get the truth about your ad instead of a compliment",
+    "mark": "The blunt prompt",
+    "sub": "One free prompt from the reel. Paste your ad word for word. Claude skips the praise, scores it out of 10 and lists what is wrong. Swap the word ad for email, web page or flyer. We only tested the ad version.",
+    "prompt_how": "Start a new Claude chat and paste this. Put your own words between the quote marks.",
+    "prompt_note": "Use a new chat, so Claude has not already been nice about your work.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up cleaning ad",
+    "results": [
+      {
+        "name": "Asked politely, the ad scored 4 out of 10 all three times",
+        "ok": true
+      },
+      {
+        "name": "Asked to be blunt, it scored 2, 3 and 2",
+        "ok": true
+      },
+      {
+        "name": "All three polite replies opened with a compliment. No blunt one did",
+        "ok": true
+      },
+      {
+        "name": "With please added back to the blunt words, it scored 3 all three times",
+        "ok": true
+      },
+      {
+        "name": "Whether a fixed ad sells more, and any AI besides Claude",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We wrote a bland ad for a **made-up cleaning company** and asked about it in **nine new chats**, three for each wording, on Claude on a paid plan. Asked nicely, it got **4 out of 10** every time and 7 problems. Asked to be blunt, it got **2, 3 and 2**, with 8 or 9 problems. One reply said: \"Swap in any other cleaning company's name and nothing else would need to change.\" Then we put every please and thank you back in but kept the word blunt. It scored **3 every time**, so the manners were not the problem. A small study by two Penn State researchers found ChatGPT 4o got more quiz answers right when asked rudely: 84.8% against 80.8% when asked very politely, on 50 questions. That tested quiz answers, not feedback. **Not checked:** other AI tools, a free account, or whether a fixed ad brings more customers.",
+    "tip": "**The tip:** you don't have to be rude. The words that matter are be blunt and no compliments.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Be blunt about my [ad]. No compliments. No softening. Score it out of 10 and list any problems you find. My [ad]: \"[paste it here, word for word]\"",
+  "followups": [
+    {
+      "label": "Fix the top problem",
+      "prompt": "Fix only the biggest problem you found. Change nothing else, and do not invent any facts about my business.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Ask what is missing",
+      "prompt": "What would a customer need to know before calling me that this ad does not say? List only the questions.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Score it again",
+      "prompt": "Be blunt about my [ad]. No compliments. No softening. Score it out of 10 and list any problems you find. My [ad]: \"[paste the new version]\"",
+      "note": "Paste it into a new chat. We did not test a fixed version."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Open a new chat",
+      "detail": "A fresh one, with nothing said about your work yet."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "Change the word ad if it is something else."
+    },
+    {
+      "title": "Paste your words",
+      "detail": "Word for word, the way customers see them."
+    },
+    {
+      "title": "Fix the top problem",
+      "detail": "One change at a time."
+    },
+    {
+      "title": "Ask again",
+      "detail": "Use a new chat and see if the score goes up."
+    }
+  ],
+  "safety": [
+    "**The score is an opinion.** It is Claude's view, not a measure of how much you will sell.",
+    "**Don't invent proof.** If it asks for reviews or numbers, use only real ones.",
+    "**Leave private details out.** No customer names or addresses."
+  ],
+  "email": {
+    "tested": "We asked Claude nicely about a made-up cleaning ad and it got 4 out of 10. Asked to be blunt, it got 2, 3 and 2. It's on your guide page: plan.signalservice.ai/blunt",
+    "safety": "The score is Claude's opinion, so use the problem list and keep your facts true.",
+    "question": "what will you paste in first?"
+  },
+  "dm": {
+    "keyword": "BLUNT",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: it tells Claude to be blunt about your ad and score it out of 10.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/blunt?utm_source=instagram&utm_medium=autodm&utm_campaign=blunt"
+  },
+  "hub": {
+    "date": "2027-01-13 14:30",
+    "title": "Get the truth about your ad instead of a compliment",
+    "line": "One free line gets you a blunt score and a problem list for your ad.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/b4bb48557bd64a1ee07c5b4d61c32a1cbed0162b/reels/2027-01-13/blunt-cover.jpg",
+    "tags": "honest feedback ad review blunt critique marketing copy flyer email claude"
+  }
+}
