@@ -1,0 +1,114 @@
+{
+  "slug": "outlier",
+  "keyword": "OUTLIER",
+  "name": "What to post next guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste the titles and views from a few YouTube channels and Claude finds the posts that beat their account's normal, then picks three for you to film.",
+  "page": {
+    "title": "Find your next post from what already worked",
+    "mark": "The outlier finder",
+    "sub": "One free prompt from the reel. Copy titles and views from YouTube Shorts pages in your trade. Claude works out what is normal for each channel, ranks the Shorts that beat it, and gives you three to film. It shows what already worked. It can't say what will go viral.",
+    "prompt_how": "Paste your copied channel pages into a new Claude chat, then add this with the brackets filled in. Start with 2 or 3 channels, because it is a long paste.",
+    "prompt_note": "Copy from each channel's Shorts tab. A private window keeps your own subscriptions out of the copy.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on eight plumbing channels",
+    "results": [
+      {
+        "name": "It went through 1,470 Shorts in 3 minutes 16 seconds",
+        "ok": true
+      },
+      {
+        "name": "A script check matched every count, median and top pick",
+        "ok": true
+      },
+      {
+        "name": "It found a small account with a post at 2,000 times its normal",
+        "ok": true
+      },
+      {
+        "name": "It gave three Shorts to film, each with a first line",
+        "ok": true
+      },
+      {
+        "name": "A free account, Instagram pages, and how the videos look",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We pasted the Shorts pages of **eight real plumbing channels** for a **made-up plumbing company**, on Claude on a paid plan. It went through **1,470 Shorts**, titles and views only, and **288** got at least 3 times their channel's normal. An account with about 5,000 subscribers normally gets 1,100 views. One Short, a tape trick, got **2.2 million**: **2,000 times its normal**. That is a one-off; its next best was 67 times. A famous channel with about 736,000 subscribers got **13,000** on its best recent Short. We also went through our own research file of **1,855 Instagram reels**, and **159** got at least 10 times their account's normal. **Not checked:** Claude did not watch any video. We did not time copying by hand, or test a free account.",
+    "tip": "**The tip:** look at times normal, not views. Copy the idea, never the words.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Find my next post from what already worked. Attached is the text I copied from the YouTube Shorts pages of [number and kind of channels], big and small, one after the other. Each Short is a title, then its views (1.1k means 1,100 and 2.2m means 2,200,000). My business: [what you do and where]. Do not use any connectors or outside apps. Work only from the text I pasted, and count with care. Step 1: read every Short and tell me how many you read in total. Step 2: for each channel give me one table row: channel, subscribers, how many Shorts you read, its normal views (the median, the middle one when you sort them), its best Short, that Short's views, and how many times its own normal that is. Step 3: tell me how many Shorts got at least 3 times their own channel's normal, then list the top 15 by that multiple, not by views, with no more than 4 from any one channel. Step 4: name the small channel with the biggest multiple and the famous channel it beat, with both numbers. Step 5: read the titles of the winners and tell me what they have in common that the normal ones don't. Only say what the titles and numbers can show; you have not seen the videos. Step 6: give me 3 Shorts to film this week for my business, each with the first line to say and the real Short it is based on. Real numbers, short sentences, plain English.",
+  "followups": [
+    {
+      "label": "Why that one",
+      "prompt": "Pick the top three by times normal. What could I copy about each idea, and what can the titles not tell me?",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Your own channel",
+      "prompt": "Here are my own titles and views: [paste them]. What is my normal, and which posts beat it?",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Another three",
+      "prompt": "Give me three more Shorts to film, each based on a different real Short from my list.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick the channels",
+      "detail": "Start with 2 or 3 in your trade, small and famous."
+    },
+    {
+      "title": "Copy the Shorts tab",
+      "detail": "Scroll down, then copy titles and views."
+    },
+    {
+      "title": "Paste and add the prompt",
+      "detail": "In one new chat."
+    },
+    {
+      "title": "Film one idea",
+      "detail": "In your own words."
+    },
+    {
+      "title": "Compare after a week",
+      "detail": "Against your own normal views."
+    }
+  ],
+  "safety": [
+    "**Copy ideas, not videos.** Never reuse someone's words or footage.",
+    "**Past hits are not a promise.** It can't predict what will go viral.",
+    "**Numbers can be off.** YouTube rounds views, and paid views don't show."
+  ],
+  "email": {
+    "tested": "Claude went through 1,470 plumbing Shorts and found an account with a post at 2,000 times its normal views. It's on your guide page: plan.signalservice.ai/outlier",
+    "safety": "It reads titles and numbers, not videos, so check a video before you copy its idea.",
+    "question": "which channels would you paste in?"
+  },
+  "dm": {
+    "keyword": "OUTLIER",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste a few channels and Claude finds what already worked and picks what to film.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/outlier?utm_source=instagram&utm_medium=autodm&utm_campaign=outlier"
+  },
+  "hub": {
+    "date": "2027-01-10 19:30",
+    "title": "Find your next post from what already worked",
+    "line": "One free prompt finds the posts that beat normal and picks your next three.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/bd858b27492de5d6693f8be4176abc9b5b773da9/reels/2027-01-10/outlier-cover.jpg",
+    "tags": "what to post content ideas outlier youtube shorts reels views research claude"
+  }
+}
