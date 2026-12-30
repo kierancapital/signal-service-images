@@ -1,0 +1,114 @@
+{
+  "slug": "filter",
+  "keyword": "FILTER",
+  "name": "First line test guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: Claude tests ten opening lines on 100 simulated strangers and 100 simulated people who need what you sell, and counts watching and buying separately.",
+  "page": {
+    "title": "Test your video's first line on simulated buyers",
+    "mark": "The video testing panel",
+    "sub": "The buyers here are simulated: Claude makes them up. No real person is asked anything. Paste ten first lines. Claude tries each on 100 pretend strangers and 100 pretend people who need what you sell, then counts who kept watching and who booked. Use it to choose what to film first, not to guess sales.",
+    "prompt_how": "Paste this into a new Claude chat. Fill in your business, ten first lines, and who needs what you sell.",
+    "prompt_note": "Make about half your lines to get attention, and half that name the problem, price or place.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up floor repair company",
+    "results": [
+      {
+        "name": "In three runs, the most watched line booked nobody",
+        "ok": true
+      },
+      {
+        "name": "The plain price line got the most bookings every time",
+        "ok": true
+      },
+      {
+        "name": "A script recount matched Claude's tables in those runs",
+        "ok": true
+      },
+      {
+        "name": "Two more runs on Claude's Sonnet model: price line still won",
+        "ok": true
+      },
+      {
+        "name": "Any real viewer or buyer, and how a filmed video does",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We used a **made-up company** that fixes squeaky floors, at $180 a room. **Every buyer is simulated.** In three runs on Claude on a paid plan, the most watched line got **zero bookings**, and the price line got the most. In one run, **49** pretend viewers watched \"I've been under a thousand floors. This one scared me.\" and **none booked**. Only **31** watched the price line, and **7 booked**. We then ran it twice more on Claude's Sonnet model. Across all five runs, the most watched lines got **256 viewers and 1 booking**, and the price line got **55 bookings**. The most watched line was not always the same one, and counts moved from run to run. **Not checked:** no real person saw any line, and Claude read words only. No video, voice or footage was tested.",
+    "tip": "**The tip:** run it again with the lines in a different order. If the same line wins twice, trust it more.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my video testing panel. My business: [business, city, what you do and the price]. Here are ten opening lines for my next short video, each one spoken in the first three seconds: A: [line 1] B: [line 2] C: [line 3] D: [line 4] E: [line 5] F: [line 6] G: [line 7] H: [line 8] I: [line 9] J: [line 10] Step 1: invent 200 different people. Numbers 1 to 100 are STRANGERS: random American adults scrolling, any age, any city. Numbers 101 to 200 are PEOPLE WHO NEED IT: [who needs it, where they live, and the problem they have right now]. Step 2: every person hears all ten lines on their own, as ten separate videos. For each line they either keep watching or scroll away. Then each person either books the job because of ONE line, or books nothing. Be tough: real people scroll past most videos, most strangers have no reason to book, and plenty of people who need it still won't pay. Step 3: show me all 200 in one table, one row each: number, name, age and job, letters of the lines they kept watching, letter of the line that made them book (or none), and what they said in 8 words at most. Step 4: count the rows with care, then give me one table with a row for each line: strangers who kept watching, people who need it who kept watching, total viewers, and total bookings. Step 5: tell me which line got the most viewers, which line got the most bookings, and the one word or phrase in the winning line that brought the buyers. Last, rewrite the most-watched line so it brings buyers too, changing as few words as you can. Real numbers, short sentences, plain English.",
+  "followups": [
+    {
+      "label": "Ten new lines",
+      "prompt": "Write ten new first lines like the one that got the most bookings, using only my true facts.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Why they left",
+      "prompt": "For the line with the most viewers, list why viewers did not book, grouped into three reasons.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Film plan",
+      "prompt": "Give me a plan to film the rewrite and the line with the most bookings, as two short videos.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Write ten lines",
+      "detail": "Half for attention, half naming problem, price or place."
+    },
+    {
+      "title": "Run it",
+      "detail": "One new chat."
+    },
+    {
+      "title": "Run it again",
+      "detail": "New chat, lines in a different order."
+    },
+    {
+      "title": "Compare two columns",
+      "detail": "Total viewers and total bookings."
+    },
+    {
+      "title": "Test for real",
+      "detail": "Film the best two and compare calls and bookings."
+    }
+  ],
+  "safety": [
+    "**These people are made up.** Never quote them as customer reviews or feedback.",
+    "**No sales forecast.** The counts can't tell you what you will sell.",
+    "**Count the rows** if a number matters. Claude can slip."
+  ],
+  "email": {
+    "tested": "We tested ten first lines on simulated buyers. The most watched line often booked nobody, and the plain price line booked the most. It's on your guide page: plan.signalservice.ai/filter",
+    "safety": "The buyers are simulated, so test the winning line with a real video.",
+    "question": "what is your best first line?"
+  },
+  "dm": {
+    "keyword": "FILTER",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: test ten first lines on simulated buyers before you film.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/filter?utm_source=instagram&utm_medium=autodm&utm_campaign=filter"
+  },
+  "hub": {
+    "date": "2027-01-14 19:30",
+    "title": "Test your video's first line on simulated buyers",
+    "line": "One free prompt tests your first lines on simulated buyers.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/4ab46b68ed56a85912aa2074cae6393a3a9a56ac/reels/2027-01-14/filter-cover.jpg",
+    "tags": "video hook first line test fake buyers simulated panel reels shorts tiktok sales claude"
+  }
+}
