@@ -1,5 +1,229 @@
 [
   {
+    "slug": "once",
+    "date": "2027-01-15 19:30",
+    "title": "Show Claude one finished job and let it do the next ones",
+    "line": "One finished example teaches Claude how you price a job.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/909faea3d2c95195f0ea9c042fac2b45942b8220/reels/2027-01-15/once-cover.jpg",
+    "tags": "quotes pricing replies learn from example small business estimate email claude"
+  },
+  {
+    "slug": "youtube",
+    "date": "2027-01-15 14:30",
+    "title": "Plan your YouTube channel with a team of five prompts",
+    "line": "Five free prompts plan your next video from your own channel's numbers.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/813f3e0b7b63456bb00cb3a0751480fdc7878570/reels/2027-01-15/youtube-cover.jpg",
+    "tags": "youtube shorts channel titles hooks retention video ideas comments analytics claude"
+  },
+  {
+    "slug": "filter",
+    "date": "2027-01-14 19:30",
+    "title": "Test your video's first line on simulated buyers",
+    "line": "One free prompt tests your first lines on simulated buyers.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/4ab46b68ed56a85912aa2074cae6393a3a9a56ac/reels/2027-01-14/filter-cover.jpg",
+    "tags": "video hook first line test fake buyers simulated panel reels shorts tiktok sales claude"
+  },
+  {
+    "slug": "buyers",
+    "date": "2027-01-14 14:30",
+    "title": "Find the Google searches that sound ready to buy",
+    "line": "One free prompt sorts real Google searches and finds the ones that sound ready to buy.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/5eee57d29b67c6d4097900c6f64616fc25d20b55/reels/2027-01-14/buyers-cover.jpg",
+    "tags": "google searches buyers autocomplete people also ask local business page seo leads claude"
+  },
+  {
+    "slug": "books",
+    "date": "2027-01-13 19:30",
+    "title": "Get advice from seven marketing books at once",
+    "line": "One free prompt puts your business problem through seven marketing books.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/09da8f2cf2e7e33f49eb676f7db80835f2b4a7fb/reels/2027-01-13/books-cover.jpg",
+    "tags": "marketing books influence storybrand offers positioning purple cow contagious made to stick pricing advice claude"
+  },
+  {
+    "slug": "blunt",
+    "date": "2027-01-13 14:30",
+    "title": "Get the truth about your ad instead of a compliment",
+    "line": "One free line gets you a blunt score and a problem list for your ad.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/b4bb48557bd64a1ee07c5b4d61c32a1cbed0162b/reels/2027-01-13/blunt-cover.jpg",
+    "tags": "honest feedback ad review blunt critique marketing copy flyer email claude"
+  },
+  {
+    "slug": "ready",
+    "date": "2027-01-12 19:30",
+    "title": "Have Claude shop your website like a real customer",
+    "line": "A prompt and a four-point check to find what is costing you sales on your website.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/99e485f59d04fdb4a65e301914514583aeb59fe9/reels/2027-01-12/ready-cover.jpg",
+    "tags": "website check online shop checkout cart shipping returns customer test claude in chrome"
+  },
+  {
+    "slug": "query",
+    "date": "2027-01-12 14:30",
+    "title": "See what ChatGPT searches before it picks a business",
+    "line": "Five clicks show what ChatGPT searched, and one prompt turns it into a to-do list.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/f058f9177907011eea589f206f007de3bcefd7b7/reels/2027-01-12/query-cover.jpg",
+    "tags": "chatgpt hidden search queries local business found by ai seo reviews inspect network claude"
+  },
+  {
+    "slug": "automate",
+    "date": "2027-01-11 19:30",
+    "title": "Hand Claude five jobs you still do by hand",
+    "line": "Five free prompts for receipts, meeting notes, shifts, price lists and supplier bills.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/bbae662bbffa4a988f5faee448b1113f0d011f04/reels/2027-01-11/automate-cover.jpg",
+    "tags": "receipts meeting notes shift schedule price list supplier bill invoice admin small business automate claude"
+  },
+  {
+    "slug": "script",
+    "date": "2027-01-11 14:30",
+    "title": "Rewrite the five seconds where people leave your video",
+    "line": "One free prompt finds where people leave your video and rewrites that line.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/7a7914e94c24b67381ba9b28cec38bb24f44b5c7/reels/2027-01-11/script-cover.jpg",
+    "tags": "retention graph video script youtube shorts drop off rewrite editor claude"
+  },
+  {
+    "slug": "outlier",
+    "date": "2027-01-10 19:30",
+    "title": "Find your next post from what already worked",
+    "line": "One free prompt finds the posts that beat normal and picks your next three.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/bd858b27492de5d6693f8be4176abc9b5b773da9/reels/2027-01-10/outlier-cover.jpg",
+    "tags": "what to post content ideas outlier youtube shorts reels views research claude"
+  },
+  {
+    "slug": "zero",
+    "date": "2027-01-10 14:30",
+    "title": "Write one web page with AI the safe way",
+    "line": "One free prompt writes a useful web page from what only you know.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ba2382cf0f4e3bd9ddb7e7e504fa1a5c1eea411f/reels/2027-01-10/zero-cover.jpg",
+    "tags": "google spam update website seo ai content web page small business traffic claude"
+  },
+  {
+    "slug": "campaign",
+    "date": "2027-01-09 19:30",
+    "title": "Make a marketing campaign with Google's free marketing agent",
+    "line": "Two prompts turn Google's free Pomelli tool into posts for your next holiday campaign.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6c28469fda9d78c736b91c5e43dc052c9253c31d/reels/2027-01-09/campaign-cover.jpg",
+    "tags": "google pomelli marketing agent campaign social posts small business holiday valentine brand free"
+  },
+  {
+    "slug": "reviews",
+    "date": "2027-01-09 14:30",
+    "title": "Turn your customer reviews into your next ad",
+    "line": "Your customers already wrote your next ad. One prompt finds it.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ca1eb404df1c9fc15d03bfc40081d985a1297c0e/reels/2027-01-09/reviews-cover.jpg",
+    "tags": "reviews ad headlines customers marketing etsy amazon google small business claude"
+  },
+  {
+    "slug": "casino",
+    "date": "2027-01-08 19:30",
+    "title": "Rewrite your video script so people keep wondering what comes next",
+    "line": "One free prompt rewrites your video script so there is always a question left open.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/43d6a8c8bb6bd7d6d976adf3b568483ca52e6207/reels/2027-01-08/casino-cover.jpg",
+    "tags": "video script hook retention rewrite reels shorts tiktok curiosity loop kallaway claude"
+  },
+  {
+    "slug": "draft",
+    "date": "2027-01-08 14:30",
+    "title": "Make Claude fix its own first draft",
+    "line": "Two prompts make Claude mark its own work and do it again.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/98eab3d586791912de43a0be1d12a507a4512ba9/reels/2027-01-08/draft-cover.jpg",
+    "tags": "ads draft feedback rewrite design prompts small business claude"
+  },
+  {
+    "slug": "dashboard",
+    "date": "2027-01-07 19:30",
+    "title": "See where your money really comes from",
+    "line": "Paste your store, ads and email numbers and get one page about your money.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/921c78d59885c809a8508d45987bb316fb0d858e/reels/2027-01-07/dashboard-cover.jpg",
+    "tags": "dashboard sales ads email instagram store numbers money small business claude"
+  },
+  {
+    "slug": "insta",
+    "date": "2027-01-07 14:30",
+    "title": "Plan a week of Instagram with four prompts",
+    "line": "Four prompts find what worked, write hooks, check captions and plan the week.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/f982882dd7b20c2bbb98000726849e1a5489803c/reels/2027-01-07/insta-cover.jpg",
+    "tags": "instagram reels content plan hooks caption social media creator claude"
+  },
+  {
+    "slug": "found",
+    "date": "2027-01-06 19:30",
+    "title": "What ChatGPT's top picks have that you do not",
+    "line": "See what ChatGPT's top picks show online that you do not.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/40ee9fac8141dba04b73851f31531d97e870aa80/reels/2027-01-06/found-cover.jpg",
+    "tags": "chatgpt recommendations competitors reviews local business website seo claude"
+  },
+  {
+    "slug": "staff",
+    "date": "2027-01-06 14:30",
+    "title": "Five departments for your business, one link each",
+    "line": "Marketing, sales, finance, hiring and legal, one link each.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ac861376646cd3b7f9c5333d27d6484bb3eb8ea6/reels/2027-01-06/staff-cover.jpg",
+    "tags": "plugins marketing sales finance hiring legal contract small business claude"
+  },
+  {
+    "slug": "voice",
+    "date": "2027-01-05 19:30",
+    "title": "Posts that actually sound like you",
+    "line": "Ten old posts teach Claude to write like you.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/1a595c2ecc59c585f77fda3d7be572f8b1895ab8/reels/2027-01-05/voice-cover.jpg",
+    "tags": "writing voice posts captions social media ghostwriter facebook small business claude"
+  },
+  {
+    "slug": "breakdown",
+    "date": "2027-01-05 14:30",
+    "title": "Get the script structure behind a viral video",
+    "line": "Paste a video transcript and get its structure for your business.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6d48dcdfe21fadde3a9fb7feaba558150b5392ed/reels/2027-01-05/breakdown-cover.jpg",
+    "tags": "youtube script viral video transcript hook content shorts claude"
+  },
+  {
+    "slug": "website",
+    "date": "2027-01-04 19:30",
+    "title": "A website that does not look like AI made it",
+    "line": "One paragraph in your prompt gives your website its own look.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/0b4619b1cd73629bb0c73f21b25b2b0da59fd694/reels/2027-01-04/website-cover.jpg",
+    "tags": "website design landing page html look small business claude"
+  },
+  {
+    "slug": "google",
+    "date": "2027-01-04 14:30",
+    "title": "See the questions people typed before they saw you",
+    "line": "One pasted line shows the questions people typed before they saw you.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/d336777a292dd8294033ca101db3fdb33470b80c/reels/2027-01-04/google-cover.jpg",
+    "tags": "google search console seo questions website posts blog small business claude"
+  },
+  {
+    "slug": "asking",
+    "date": "2027-01-03 19:30",
+    "title": "Find people already asking for what you sell",
+    "line": "One prompt finds people already asking in public for what you sell.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/eb796f6a26f662cb53b127252465def59503daf1/reels/2027-01-03/asking-cover.jpg",
+    "tags": "leads customers requests proposals reddit subscope web design small business claude"
+  },
+  {
+    "slug": "start",
+    "date": "2027-01-03 14:30",
+    "title": "Claude learns your business in ten questions",
+    "line": "Ten questions, one page of rules, and replies that sound like you.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/cc1d4d32d03fbe2ca0bd47983adbb14bafef9c3c/reels/2027-01-03/start-cover.jpg",
+    "tags": "customer service replies business file rules small business questions claude"
+  },
+  {
+    "slug": "marketer",
+    "date": "2027-01-02 19:30",
+    "title": "Five free marketing certificates for your resume",
+    "line": "Five free marketing certificates, with links, times and pass marks.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/be5a9db3e5cb886ca83bb61d98dc9a2bfc7f3425/reels/2027-01-02/marketer-cover.jpg",
+    "tags": "marketing certificates resume google hubspot amazon microsoft semrush free courses career"
+  },
+  {
+    "slug": "test",
+    "date": "2027-01-02 14:30",
+    "title": "Test your ad on 100 fake customers before you spend",
+    "line": "One prompt tries your ad on 100 fake customers before you spend.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/499e97326b047a1bbf8c28919cb62848993cb751/reels/2027-01-02/test-cover.jpg",
+    "tags": "ads ad test marketing customers facebook instagram small business claude"
+  },
+  {
     "slug": "backtest",
     "date": "2027-01-01 19:30",
     "title": "Test a trading rule on ten years of real prices",
