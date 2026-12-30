@@ -1,0 +1,114 @@
+{
+  "slug": "once",
+  "keyword": "ONCE",
+  "name": "Learn my job from one example guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste one finished job that shows its working, and Claude works out your rules and does the next ones your way.",
+  "page": {
+    "title": "Show Claude one finished job and let it do the next ones",
+    "mark": "The one example prompt",
+    "sub": "One free prompt from the reel. Paste one customer message and exactly what you sent back, then your new messages. Claude works out your rules, writes each reply, totals them and tells you what it had to guess. You check the replies and send them yourself.",
+    "prompt_how": "Paste this into a new Claude chat. Fill in your name, business, the one example and the new messages.",
+    "prompt_note": "Use an example that shows its working, line by line. A single total does not show your prices. We changed a few words from our run so it fits any number of messages.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up gutter cleaner",
+    "results": [
+      {
+        "name": "One example in, nine quotes out, in 31 to 33 seconds",
+        "ok": true
+      },
+      {
+        "name": "8 of 9 right to the dollar, in all three runs",
+        "ok": true
+      },
+      {
+        "name": "It flagged the one it got wrong and asked the right question",
+        "ok": true
+      },
+      {
+        "name": "After one answer from us, 9 of 9 were right",
+        "ok": true
+      },
+      {
+        "name": "A messy real quote, or an example with only a total",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up Walt, a gutter cleaner, and his customers. **The example showed its working:** \"Gutters, 190 ft: $304\", \"Blocked downspouts, 3: $45\", a repeat discount, \"Drive, 12 miles past my usual 15: $24\", then \"Call it $335\". From that, Claude on a paid plan worked out **five pricing rules**, including 10% off for repeat customers and always rounding down. **8 of 9 quotes were right**, three runs out of three. The miss was a tiny job at $55, because the example could not show a minimum charge. Claude said to hold that reply and asked for the least we charge. We said $150, and in about **4 seconds** all nine were right. We wrote the example so five rules could be worked out, so this is a small test, not a success rate. **Not checked:** real quotes, which are often messier, and a free account.",
+    "tip": "**The tip:** read what it had to guess first, and answer its one question in the same chat.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Learn my job from one finished example, then do the rest the way I would. Do not use any connectors or outside apps.\n\nI'm [first name]. I run [business and city]. My job here: [what comes in, and what you send back].\n\nTHE ONE EXAMPLE\nThe customer wrote:\n\"[paste the message]\"\nI sent back:\n\"[paste exactly what you sent]\"\n\nNOW DO THESE\n1. \"[new message]\"\n2. \"[new message]\"\n3. \"[and so on]\"\n\nWork in this order:\n1. MY RULES. Work out how I price from the example alone. One short line for each rule, with the numbers from the example that prove it.\n2. THE REPLIES. Write each one exactly the way I would send it, ready to copy.\n3. THE TOTALS. A table: number, customer, total.\n4. WHAT ONE EXAMPLE CAN'T TELL YOU. List everything you had to guess, which replies it could change, and the one question you would ask me first.\nDon't ask me anything before you start.",
+  "followups": [
+    {
+      "label": "Give the missing rule",
+      "prompt": "My minimum is $150. Show me only the replies that change, and the new totals table.",
+      "note": "We ran this, and all nine totals were then right."
+    },
+    {
+      "label": "Save your rules",
+      "prompt": "Write my rules as a short list I can paste into a new chat next time.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Try another job",
+      "prompt": "Here is one refund reply I wrote, and three new requests: [paste them]. Answer them the way I would, and tell me what you had to guess.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick one finished job",
+      "detail": "With several parts and the working shown."
+    },
+    {
+      "title": "Remove private details",
+      "detail": "Names and addresses."
+    },
+    {
+      "title": "Paste and add new requests",
+      "detail": "In one new chat."
+    },
+    {
+      "title": "Read the guesses",
+      "detail": "Answer its question."
+    },
+    {
+      "title": "Check and send",
+      "detail": "Add up the numbers, then send them yourself."
+    }
+  ],
+  "safety": [
+    "**Check every price** before you send it. One example can't show every rule.",
+    "**Take out private details** of real customers.",
+    "**It does not send anything** and it forgets in a new chat unless you paste your rules."
+  ],
+  "email": {
+    "tested": "We gave Claude one old quote from a made-up gutter cleaner. It got 8 of the next 9 right to the dollar and flagged the one it missed. It's on your guide page: plan.signalservice.ai/once",
+    "safety": "Check every number before you send a quote.",
+    "question": "which job would you show it once?"
+  },
+  "dm": {
+    "keyword": "ONCE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste one finished job and Claude does the next ones your way.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/once?utm_source=instagram&utm_medium=autodm&utm_campaign=once"
+  },
+  "hub": {
+    "date": "2027-01-15 19:30",
+    "title": "Show Claude one finished job and let it do the next ones",
+    "line": "One finished example teaches Claude how you price a job.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/909faea3d2c95195f0ea9c042fac2b45942b8220/reels/2027-01-15/once-cover.jpg",
+    "tags": "quotes pricing replies learn from example small business estimate email claude"
+  }
+}
