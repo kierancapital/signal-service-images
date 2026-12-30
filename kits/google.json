@@ -1,0 +1,114 @@
+{
+  "slug": "google",
+  "keyword": "GOOGLE",
+  "name": "Google questions guide",
+  "checked": "29 Dec 2026",
+  "description": "The line from the reel that shows only the questions people typed into Google before they saw your website, plus the prompt that turns them into a post.",
+  "page": {
+    "title": "See the questions people typed before they saw you",
+    "mark": "The question line",
+    "sub": "One line to paste into Google Search Console and one free prompt for Claude. The line hides every search that does not start with a question word. The prompt turns what is left into a title, a short answer, an outline and a social post.",
+    "prompt_how": "In Search Console: Performance, Add filter, Query, open the menu, Custom (regex), paste line 1, Apply. Paste prompt 2 into Claude.",
+    "prompt_note": "This only shows searches where your own website came up, and you need to prove the site is yours first.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on our own website",
+    "results": [
+      {
+        "name": "28 different searches cut to 4 real questions",
+        "ok": true
+      },
+      {
+        "name": "Google accepted the line as written",
+        "ok": true
+      },
+      {
+        "name": "Claude made a title, answer, outline and post in 37 seconds",
+        "ok": true
+      },
+      {
+        "name": "Google's own AI button wrote a line that found the same 4",
+        "ok": true
+      },
+      {
+        "name": "Whether answering these questions brings more visitors",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We used our own website, which was about three weeks old: **21 clicks, shown 280 times, 28 different searches**. The line cut those to **4 questions**, shown 6 times with no clicks. Claude grouped them into two real questions and wrote a title, a two sentence answer, an outline and a post in **37 seconds**. Google's small AI button beside Add filter also wrote a line when we typed \"Show me only the searches that are questions\". Ours is stricter: on 7 made up searches ours got 7 right and Google's got 2. That button is marked as an experiment and may not be on every account. **Not checked:** whether posting the answers brings traffic, and a bigger website.",
+    "tip": "**The tip:** set the dates to 16 months first if you want everything Google has.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "PROMPT 1 (paste into Search Console)\n^(who|what|when|where|why|how|which|can|could|should|would|will|do|does|did|is|are|was|were)\\b\n\nPROMPT 2 (paste into Claude)\nTurn real Google searches into posts for me. My business is [WHAT YOU DO AND WHERE], and my customers are [WHO THEY ARE]. Below are real questions people typed into Google when my website showed up, copied from Google Search Console, with how many times each one was seen: [PASTE YOUR QUESTIONS AND THEIR NUMBERS]. First, group the questions that are really asking the same thing and say in one line what the person actually wants to know. Then pick the one to answer first and say why in one line. For that one, write: a title that uses the words people typed, a two-sentence plain answer for the top of the page, a five-point outline, and one social post under 60 words that answers the question straight away. Do not invent facts, numbers or quotes: where you need a fact from me, write [ADD: what you need]. Finish with three more questions the same people are likely to ask next, marked as your guess.",
+  "followups": [
+    {
+      "label": "Let Google write it",
+      "prompt": "Show me only the searches that are questions",
+      "note": "We tried this in Search Console's AI button. Its line was looser than ours."
+    },
+    {
+      "label": "Find buyers",
+      "prompt": "\\b(buy|price|cost|cheap|best|near me|quote|book|hire|deal|discount)\\b",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the post",
+      "prompt": "Here is a post I am about to publish: [paste it]. List every fact in it I should check and where I could check it.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Add your website",
+      "detail": "Go to search.google.com/search-console and prove the site is yours. It is free."
+    },
+    {
+      "title": "Wait a few days",
+      "detail": "Google needs time to collect searches."
+    },
+    {
+      "title": "Paste the line",
+      "detail": "Performance, Add filter, Query, Custom (regex), Apply."
+    },
+    {
+      "title": "Copy the questions",
+      "detail": "Take the ones you can answer, with how often each was seen."
+    },
+    {
+      "title": "Check, then post",
+      "detail": "Fill in every [ADD] yourself and check the facts."
+    }
+  ],
+  "safety": [
+    "**Check every fact before you publish.** Claude wrote ours from a quick web read and told us to check.",
+    "**Do not expect every search.** Google hides some for privacy.",
+    "**No promise of traffic.** This finds questions. We did not test that answers bring visitors."
+  ],
+  "email": {
+    "tested": "We pasted one line into Google Search Console and our 28 searches became 4 real questions. Claude turned them into a post in 37 seconds. The prompts are on your guide page: plan.signalservice.ai/google",
+    "safety": "It only shows searches where your site came up, and you should check every fact before you post.",
+    "question": "what question would your customers type?"
+  },
+  "dm": {
+    "keyword": "GOOGLE",
+    "replies": [
+      "Sent! Check your DMs for the prompts.",
+      "Done, the prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free line for Google Search Console and the prompt that turns questions into posts.\nTap below.",
+    "button": "Get the prompts",
+    "link": "https://plan.signalservice.ai/google?utm_source=instagram&utm_medium=autodm&utm_campaign=google"
+  },
+  "hub": {
+    "date": "2027-01-04 14:30",
+    "title": "See the questions people typed before they saw you",
+    "line": "One pasted line shows the questions people typed before they saw you.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/d336777a292dd8294033ca101db3fdb33470b80c/reels/2027-01-04/google-cover.jpg",
+    "tags": "google search console seo questions website posts blog small business claude"
+  }
+}
