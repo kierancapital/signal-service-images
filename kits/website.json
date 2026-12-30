@@ -1,0 +1,114 @@
+{
+  "slug": "website",
+  "keyword": "WEBSITE",
+  "name": "Website look guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: ask Claude for a one page website and name a real world look, so it does not come out looking like everyone else's.",
+  "page": {
+    "title": "A website that does not look like AI made it",
+    "mark": "The named look prompt",
+    "sub": "One free prompt from the reel. Paste your business, prices and contact details, then change the paragraph that sets the look to something from your trade. Claude writes the whole page as one file, with drawings made in code.",
+    "prompt_how": "Paste this into a new Claude chat, then save the code as a file called index.html and open it.",
+    "prompt_note": "The words in brackets in the look paragraph are from our surf shop. Swap them for yours.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made up surf shop",
+    "results": [
+      {
+        "name": "A poster style page with a giant board, drawn in code",
+        "ok": true
+      },
+      {
+        "name": "One paragraph of 93 words made the clear difference",
+        "ok": true
+      },
+      {
+        "name": "All 19 links on the page went somewhere real",
+        "ok": true
+      },
+      {
+        "name": "Anthropic's design guide barely changed the plain version",
+        "ok": true
+      },
+      {
+        "name": "Putting the site online or sending a booking email",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a surfboard shop. The plain request gave a nice page that could have been anyone's. Adding **one 93 word paragraph** that named a look, a 1970s surf movie poster, gave a page with sunset stripes, fat letters and **a giant board drawn in code**. It took about **4 minutes** on a paid Claude plan. We also tried Anthropic's free design guide and you could barely tell it apart from the plain page. One run each. The booking form came out as a coupon for us, but it may come out as a plain box for you. **Not checked:** we did not publish the site or test booking emails, and only the surf shop look was run.",
+    "tip": "**The tip:** pick one thing from the real world that fits your trade, then say the colors, the letters and one giant object.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Build a one-page website for my small business. Put everything in one HTML file. No outside images: draw whatever you need in the code. Google Fonts are fine. It has to look great on a phone and on a computer, and every button and link has to work. My business: [name, town, what you do]. What I sell: [each thing, its price, how long it takes]. The one thing I want people to do: [book a call, order or visit]. My details: [phone, email, opening hours]. The look: a [1970s surf movie poster]. Thick [sunset stripes in orange, mustard, cream and chocolate brown] running across the whole first screen, [huge fat curvy letters], and one giant [surfboard] standing upright in front of the stripes. It should feel printed on paper, not made on a computer. Carry that look through every section. Do not use any of these: blue or purple backgrounds, soft color fades behind text, three matching cards in a row, everything centered, emoji, small line icons, grey drop shadows, pill-shaped buttons, a tiny label above every heading. Give me the full code.",
+  "followups": [
+    {
+      "label": "Pick a look for me",
+      "prompt": "My business is [what you do and where]. Suggest three looks from the real world that fit it, each with colors, lettering and one giant object.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Fix the phone view",
+      "prompt": "On a phone, [describe the problem]. Fix it and give me the full file again.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the words",
+      "prompt": "List every claim about my business on this page that I did not give you, so I can check or remove it.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Fill the brackets",
+      "detail": "Your business, prices, details and look."
+    },
+    {
+      "title": "Save the file",
+      "detail": "Name it index.html and open it."
+    },
+    {
+      "title": "Try it on a phone",
+      "detail": "Make sure nothing runs off the side."
+    },
+    {
+      "title": "Check every word",
+      "detail": "Claude may write claims you did not give it."
+    },
+    {
+      "title": "Put it online",
+      "detail": "You need a host. We did not test that step."
+    }
+  ],
+  "safety": [
+    "**Read every line before it goes live.** Claude can add claims about your business.",
+    "**Test the booking form.** Ours opens the visitor's email app and checks no calendar.",
+    "**Do not copy another company's brand.** Name a style, not someone's logo or characters."
+  ],
+  "email": {
+    "tested": "We made up a surf shop and added one paragraph naming a look. Claude built a 1970s poster style page, drawn in code. The prompt is on your guide page: plan.signalservice.ai/website",
+    "safety": "We did not publish the site or test booking emails, so check both.",
+    "question": "what look fits your business?"
+  },
+  "dm": {
+    "keyword": "WEBSITE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free website prompt, with the one paragraph that sets the look.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/website?utm_source=instagram&utm_medium=autodm&utm_campaign=website"
+  },
+  "hub": {
+    "date": "2027-01-04 19:30",
+    "title": "A website that does not look like AI made it",
+    "line": "One paragraph in your prompt gives your website its own look.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/0b4619b1cd73629bb0c73f21b25b2b0da59fd694/reels/2027-01-04/website-cover.jpg",
+    "tags": "website design landing page html look small business claude"
+  }
+}
