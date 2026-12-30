@@ -1,0 +1,114 @@
+{
+  "slug": "books",
+  "keyword": "BOOKS",
+  "name": "Seven marketing books guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: tell Claude one business problem and get advice from seven well known marketing books at once.",
+  "page": {
+    "title": "Get advice from seven marketing books at once",
+    "mark": "The seven books prompt",
+    "sub": "One free prompt from the reel. Tell Claude what you sell and what is going wrong. It gives what each of seven books would tell you to do, where they agree, where they clash, and three things to do on Monday. Claude works from what it already knows about the books. You don't upload them.",
+    "prompt_how": "Paste this into a new Claude chat and fill in the two brackets.",
+    "prompt_note": "We added one line after our run: \"Work out what I would bring in if I matched their price and every customer came back.\" Delete it if price is not your problem.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up dog grooming shop",
+    "results": [
+      {
+        "name": "All seven books answered in one reply, in 24 seconds",
+        "ok": true
+      },
+      {
+        "name": "It showed where two books clash and picked one",
+        "ok": true
+      },
+      {
+        "name": "The price math was right",
+        "ok": true
+      },
+      {
+        "name": "It wrote three Monday jobs with the exact words",
+        "ok": true
+      },
+      {
+        "name": "Each idea against the books themselves, and any real shop",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a dog groomer in Phoenix that charges **$75**. A chain opened nearby at **$49** and bookings dropped **30%**. One message to Claude on a paid plan took **24 seconds**. Positioning said be known for one thing. $100M Offers said stack on extras. Claude picked the first and borrowed the guarantee. It also worked out that **100 grooms at $49 is $4,900**, less than **70 grooms at $75, which is $5,250**. So matching the price means **$350 less for 30 more dogs**. Those are sales, not profit. Claude did that math on its own in our run. We added a line to the prompt afterward so you get it too, and we have not run it with that line. **Not checked:** we compared the book ideas with summaries online, except Purple Cow, not with the books. No real shop tried the advice.",
+    "tip": "**The tip:** put in one real number and one thing you do that others don't. That makes the answer about you.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Give me advice on one business problem from seven marketing books at once: Influence (Robert Cialdini), Building a StoryBrand (Donald Miller), $100M Offers (Alex Hormozi), Positioning (Al Ries and Jack Trout), Purple Cow (Seth Godin), Contagious (Jonah Berger) and Made to Stick (Chip Heath and Dan Heath). My business: [what you sell, where, your price, and one thing you do that others don't]. My problem: [what is going wrong, since when, and what changed, with one number]. Work out what I would bring in if I matched their price and every customer came back. Use each book's main idea in your own words and don't quote the books. Keep it short and in plain words, and answer in exactly these five parts. 1. SEVEN ANSWERS: a table with each book, its main idea in one plain sentence, and the one thing it would tell me to do about this problem. 2. WHERE THEY AGREE: the one move most of them point to, and how many of the seven back it. 3. WHERE THEY DISAGREE: the two books whose advice clashes the most on my problem, what each one says, which one I should follow, and why. 4. MONDAY MORNING: three things to do on Monday, in order, each under an hour, with the exact words to use. 5. WHAT YOU DON'T KNOW: the one fact about my business that would change this advice.",
+  "followups": [
+    {
+      "label": "Answer its question",
+      "prompt": "Here is the fact you said would change your advice: [your answer]. Update the plan.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Swap a book",
+      "prompt": "Do the same again, but replace [one book] with [another book]. Tell me what changes.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Sound like me",
+      "prompt": "Rewrite the Monday words the way I talk. Here is something I wrote: [paste it].",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Write your problem",
+      "detail": "With one number."
+    },
+    {
+      "title": "Send the prompt",
+      "detail": "Swap any book you like."
+    },
+    {
+      "title": "Read where they disagree",
+      "detail": "That is the real choice."
+    },
+    {
+      "title": "Do the Monday jobs",
+      "detail": "Change the words so they sound like you."
+    },
+    {
+      "title": "Read the book that helped",
+      "detail": "A short summary is not the book."
+    }
+  ],
+  "safety": [
+    "**This is Claude's reading of the books.** The authors never saw your business.",
+    "**Check the math** and remember sales are not profit.",
+    "**Keep customer names out** of what you paste."
+  ],
+  "email": {
+    "tested": "We asked Claude for advice from seven marketing books on a made-up dog groomer. Two of the books disagreed, and it picked one. It's on your guide page: plan.signalservice.ai/books",
+    "safety": "It works from memory of the books, so read the one that helps.",
+    "question": "which problem would you give it?"
+  },
+  "dm": {
+    "keyword": "BOOKS",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: get advice on your business problem from seven marketing books at once.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/books?utm_source=instagram&utm_medium=autodm&utm_campaign=books"
+  },
+  "hub": {
+    "date": "2027-01-13 19:30",
+    "title": "Get advice from seven marketing books at once",
+    "line": "One free prompt puts your business problem through seven marketing books.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/09da8f2cf2e7e33f49eb676f7db80835f2b4a7fb/reels/2027-01-13/books-cover.jpg",
+    "tags": "marketing books influence storybrand offers positioning purple cow contagious made to stick pricing advice claude"
+  }
+}
