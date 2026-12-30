@@ -1,0 +1,114 @@
+{
+  "slug": "query",
+  "keyword": "QUERY",
+  "name": "Hidden ChatGPT search guide",
+  "checked": "29 Dec 2026",
+  "description": "The five clicks and the prompt from the reel: see the words ChatGPT searched before it named a business, then have Claude turn them into a to-do list.",
+  "page": {
+    "title": "See what ChatGPT searches before it picks a business",
+    "mark": "The five clicks and the prompt",
+    "sub": "Five clicks in Chrome on a computer show the words ChatGPT searched behind the page. Copy them into the free prompt below. Claude breaks the search into what it was looking for and gives you up to 7 honest jobs to do. You are only looking, and nothing here changes your account.",
+    "prompt_how": "Do the five clicks below in Chrome, then paste the prompt into Claude with web search on.",
+    "prompt_note": "Don't paste anything into the Inspect panel, even if a website or video tells you to. If ChatGPT did name you, change that sentence in the prompt.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on searches for local businesses",
+    "results": [
+      {
+        "name": "The hidden search words were in the data Chrome receives",
+        "ok": true
+      },
+      {
+        "name": "ChatGPT added words we never typed, like Reddit and customer reviews",
+        "ok": true
+      },
+      {
+        "name": "In 3 of 5 tests it typed business names before seeing any result",
+        "ok": true
+      },
+      {
+        "name": "Claude turned one search into 7 jobs in about 66 seconds",
+        "ok": true
+      },
+      {
+        "name": "The five clicks by hand, and whether the jobs get you named",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We asked ChatGPT for the three best businesses in five trades and cities, on a paid account. The page never showed its search words, but **the data behind the page did**. For Denver plumbers it searched for customer reviews, Reddit and **three company names we never typed**. In **three of our five tests** it named businesses in its search before it had seen a result, and in those three, **7 of its 9 picks** were on that list. We gave the plumber search to Claude on a paid plan, for a **made-up plumbing company**. About **66 seconds** later we had **seven jobs**. Being in the search does not mean a business gets picked. ChatGPT can change this any day. **Not checked:** we read the data with our own tools and have not done the five clicks by hand. We did not test a free account or check each job.",
+    "tip": "**The tip:** open Inspect before you ask. It only records what happens after it is open.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I own [business name], a [size] [trade] company in [city, state]. We have [number] Google reviews and [describe your website and what it shows]. I asked ChatGPT \"[your question]\" and it did not name us. I looked at what it searched for before it answered. Its search, word for word, was: [paste the hidden search]. The sites it read included [sites it listed]. Do three things. First, break that search into the separate things ChatGPT was looking for, and tell me in one short line each what it means for a business like mine. Second, run that search yourself and tell me which pages come up, and which of them a business like mine could honestly get onto. Third, give me a to-do list of at most 7 jobs in the order you would do them, in a table: the job, which words in the search it answers, how long it takes me, and the first step I can do today. Honest jobs only: no fake reviews, and no posting on Reddit pretending to be a customer. Say plainly what you cannot promise. Use plain words, no marketing terms.",
+  "followups": [
+    {
+      "label": "Other questions",
+      "prompt": "Here are the hidden searches for [number] questions my customers ask: [paste them]. Which words show up again and again, and what should I do about each?",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Your web page",
+      "prompt": "Here is the text of my home page: [paste it]. Which parts of the search does it answer, and which are missing? Use only facts I give you.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Ask for reviews",
+      "prompt": "Write a short, honest message asking every customer for a Google review, happy or not.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "The five clicks",
+  "checklist": [
+    {
+      "title": "1. Right click",
+      "detail": "In a new ChatGPT chat in Chrome on a computer, right click an empty part of the page."
+    },
+    {
+      "title": "2. Choose Inspect",
+      "detail": "A panel opens beside the page."
+    },
+    {
+      "title": "3. Open Network",
+      "detail": "Click Network at the top of the panel and leave it open. Then ask ChatGPT: Who are the 3 best [your trade] in [your city, state]? Wait for the whole answer."
+    },
+    {
+      "title": "4. Search the panel",
+      "detail": "Click inside the panel, press Cmd + F (Ctrl + F on Windows), type queries and press Enter."
+    },
+    {
+      "title": "5. Click the found line",
+      "detail": "The words in quote marks after queries are what ChatGPT searched. Copy them."
+    }
+  ],
+  "safety": [
+    "**Only look.** Never paste code or anything else into the Inspect panel.",
+    "**Honest jobs only.** No fake reviews and no posing as a customer.",
+    "**Nothing is promised.** No list can get you named, and these words can move or disappear."
+  ],
+  "email": {
+    "tested": "We looked behind ChatGPT's page and found the words it searched before naming plumbers. Claude turned them into seven jobs. It's on your guide page: plan.signalservice.ai/query",
+    "safety": "Only look in the Inspect panel, and never paste anything into it.",
+    "question": "what did ChatGPT search for your trade?"
+  },
+  "dm": {
+    "keyword": "QUERY",
+    "replies": [
+      "Sent! Check your DMs for the prompt and the five clicks.",
+      "Done, the prompt and the five clicks are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are the five clicks that show what ChatGPT searched, and the free prompt that turns it into a to-do list.\nTap below.",
+    "button": "Get the steps",
+    "link": "https://plan.signalservice.ai/query?utm_source=instagram&utm_medium=autodm&utm_campaign=query"
+  },
+  "hub": {
+    "date": "2027-01-12 14:30",
+    "title": "See what ChatGPT searches before it picks a business",
+    "line": "Five clicks show what ChatGPT searched, and one prompt turns it into a to-do list.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/f058f9177907011eea589f206f007de3bcefd7b7/reels/2027-01-12/query-cover.jpg",
+    "tags": "chatgpt hidden search queries local business found by ai seo reviews inspect network claude"
+  }
+}
