@@ -1,0 +1,114 @@
+{
+  "slug": "marketer",
+  "keyword": "MARKETER",
+  "name": "Marketing certificates guide",
+  "checked": "29 Dec 2026",
+  "description": "All five links from the reel: free marketing certificates from Semrush, HubSpot, Google, Amazon and Microsoft, with how long each takes, what you need to pass and how to show it is real.",
+  "page": {
+    "title": "Five free marketing certificates for your resume",
+    "mark": "The 5 certificates",
+    "sub": "All five links are below, in the order we would take them. Each one is free, including the exam and the certificate, when we read the official pages. You get the time each takes where the company says it, the pass mark where it is published and how to share your proof.",
+    "prompt_how": "There is nothing to paste into an AI. Open the first link, sign up free on that site and start.",
+    "prompt_note": "Every one needs a free account on its own site, and they expire: Semrush and Google after one year, HubSpot and Amazon after two.",
+    "tested_label": "what we checked",
+    "tested_title": "We checked it ourselves, on the official pages",
+    "results": [
+      {
+        "name": "All five say the exam and certificate are free",
+        "ok": true
+      },
+      {
+        "name": "HubSpot, Google and Amazon together: 10 hours 56 minutes",
+        "ok": true
+      },
+      {
+        "name": "Four of the five give a link an employer can open",
+        "ok": true
+      },
+      {
+        "name": "Amazon gives a PDF with a completion ID instead",
+        "ok": true
+      },
+      {
+        "name": "We did not sign up, take the courses or pass the exams",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We opened each official page. **All five are free, exam and certificate included.** HubSpot takes **3 hours 24 minutes**, Google **3 hours 40 minutes** and Amazon **3 hours 52 minutes**. Semrush lists 18 video lessons and no total time, and Microsoft only says hours. Google, Amazon and Microsoft need **80% to pass**. **Four of the five come with a link an employer can open**, and Semrush adds a QR code to the certificate. Amazon gives a PDF with an ID number instead. **Not checked:** we did not take any course or exam, and Microsoft does not publish how long its certificate lasts on any page we could open.",
+    "tip": "**The tip:** add one line per certificate to your resume, with the name, the company, the year and the link.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "1. AI Visibility from Semrush (18 video lessons)\nCourse: https://academy.semrush.com/ai-seo-course\nExam: https://academy.semrush.com/exam-ai-seo\n\n2. Digital Marketing from HubSpot (3 hr 24 min)\nhttps://academy.hubspot.com/courses/digital-marketing\n\n3. Google Ads Search (3 h 40 min, 80% to pass)\nhttps://skillshop.docebosaas.com/learn/courses/8692/google-ads-search-certification\n\n4. Sponsored Ads from Amazon (3 h 52 min, 80% to pass)\nhttps://advertising.amazon.com/academy/student/path/1535\n\n5. Microsoft Advertising Search (80% to pass)\nhttps://about.ads.microsoft.com/en/resources/training-certification/learning-lab",
+  "followups": [
+    {
+      "label": "Which one first?",
+      "prompt": "I want to work in [job or field]. Here are five free marketing certificates: [paste the list from this page]. Tell me which one to take first and why, in three sentences.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Put it on my resume",
+      "prompt": "I finished [certificate name] from [company] in [year]. Write one line for my resume and one for my LinkedIn, saying what I learned in plain words. No big claims.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Use it this week",
+      "prompt": "I just finished [certificate name]. Give me three small ways to use it this week for [my business or job].",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Do it in five steps",
+  "checklist": [
+    {
+      "title": "Start with Semrush",
+      "detail": "In My Profile, use View certificate, then Copy verify url."
+    },
+    {
+      "title": "Then HubSpot",
+      "detail": "Use Show certificate, Share your achievement, turn on sharing, then Copy link."
+    },
+    {
+      "title": "Then Google",
+      "detail": "Claim the badge from the email, then set it to public. It is private until you do."
+    },
+    {
+      "title": "Then Amazon",
+      "detail": "If you already know it, go straight to the exam. Download the PDF from My achievements."
+    },
+    {
+      "title": "Microsoft last",
+      "detail": "It is the same skill as Google. Share the Credly badge link."
+    }
+  ],
+  "safety": [
+    "**Check the free wording before you start.** Prices and courses can change, so read the page you land on.",
+    "**Only list what you passed.** Do not add a certificate until you have it.",
+    "**A certificate is not a job.** It shows you learned the basics, nothing more."
+  ],
+  "email": {
+    "tested": "We opened the official pages for five free marketing certificates from Semrush, HubSpot, Google, Amazon and Microsoft. The links are on your guide page: plan.signalservice.ai/marketer",
+    "safety": "We did not take the courses ourselves, so check each page before you start.",
+    "question": "which one will you take first?"
+  },
+  "dm": {
+    "keyword": "MARKETER",
+    "replies": [
+      "Sent! Check your DMs for the links.",
+      "Done, the links are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are all five links to the free marketing certificates, in the order to take them.\nTap below.",
+    "button": "Get the links",
+    "link": "https://plan.signalservice.ai/marketer?utm_source=instagram&utm_medium=autodm&utm_campaign=marketer"
+  },
+  "hub": {
+    "date": "2027-01-02 19:30",
+    "title": "Five free marketing certificates for your resume",
+    "line": "Five free marketing certificates, with links, times and pass marks.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/be5a9db3e5cb886ca83bb61d98dc9a2bfc7f3425/reels/2027-01-02/marketer-cover.jpg",
+    "tags": "marketing certificates resume google hubspot amazon microsoft semrush free courses career"
+  }
+}
