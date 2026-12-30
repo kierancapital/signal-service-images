@@ -429,7 +429,7 @@ const q = new URLSearchParams(location.search);
 // It replaced the SparkLoop version planned on 2 Dec (SparkLoop declined the application; that page is kept in versions/).
 // RECS_ON false = switched off: none of the pop-up code loads or runs.
 // BEEHIIV_PUB is the publication ID in beehiiv's own widget script (Website > Settings > Recommendations). It is public, not a secret.
-const RECS_ON = true;
+const RECS_ON = false;
 const BEEHIIV_PUB = "803dd314-871f-405f-95c5-eb72ccbac17e";
 const RECS_FOR_EXISTING = false; // false = new sign-ups only. An email already on our list just gets its guide.
 const utm = {utm_source: q.get("utm_source") || "kit", utm_medium: q.get("utm_medium") || "", utm_campaign: q.get("utm_campaign") || KIT};
