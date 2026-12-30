@@ -1,0 +1,114 @@
+{
+  "slug": "buyers",
+  "keyword": "BUYERS",
+  "name": "Ready to buy searches guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: copy real Google suggestions for your job and city, and Claude sorts which ones sound ready to buy and writes a page for the best one.",
+  "page": {
+    "title": "Find the Google searches that sound ready to buy",
+    "mark": "The search sorter",
+    "sub": "One free prompt from the reel. Copy what Google suggests when you type your job and city. Claude sorts every search into four groups, picks the one to answer first and writes a short page for it. It shows what people type when they sound close to buying. It can't show who bought.",
+    "prompt_how": "Type your job and city into Google without pressing enter, and copy the suggestions. Do the same with your job plus cost, best and should i hire. Then paste them all into Claude.",
+    "prompt_note": "Fill in your real prices. Claude is told to use nothing else. We changed a few words from our run so it fits any job.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on house cleaning in Phoenix",
+    "results": [
+      {
+        "name": "It sorted all 70 real searches, and the counts added up",
+        "ok": true
+      },
+      {
+        "name": "About 20 landed in the ready to buy group, in three runs",
+        "ok": true
+      },
+      {
+        "name": "It picked the same search to win all three times",
+        "ok": true
+      },
+      {
+        "name": "It wrote a page with the price in the first line",
+        "ok": true
+      },
+      {
+        "name": "Whether those searchers bought, or the page shows up on Google",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We copied **70 real Google suggestions** about house cleaning in Phoenix and ran the prompt **three times** on Claude on a paid plan, for a **made-up company with made-up prices**. It put **20, 21 and 22** in the ready to buy group, so say about twenty. Each run took about half a minute. It picked **\"move out cleaning phoenix\"** every time, because those people usually have a date to meet. **Only one of the 18 searches asking about cost or rates** went in the ready to buy group, and it was the one about moving out. One search was for a house cleaner costume. **Not checked:** Claude sorted by the words alone. Nobody checked that anyone bought, Google does not show how often each is searched, and we did not publish the page.",
+    "tip": "**The tip:** ask every new customer what they typed into Google to find you.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my search reader. Below are real searches I copied by hand from Google's own free pages: the suggestions under the search box, \"People also ask\" and \"People also search for\". Show me which ones come from someone about to buy, then write one page for them. Use plain words.\n\nMY BUSINESS: [name, what you do, city and state]\nTRUE FACTS YOU CAN USE (nothing else is allowed):\n[your prices]\n[what is included, when you are free, how people book]\n\nTHE SEARCHES:\n[paste them all, one per line, numbered]\n\nDo this in order, and keep it short:\n1. SORT EVERY SEARCH into one of four groups: ABOUT TO BUY (would book someone this week), STILL DECIDING (might book, but not this week), JUST CURIOUS (wants to do it themselves), and NEVER MY CUSTOMER (looking for a job, another city, one particular company, or something else entirely). Give me a table: the group, how many, and the search numbers. The counts must add up to [how many searches you pasted].\n2. THE GIVEAWAY. Which words in a search tell you someone is about to buy? Quote them from this list.\n3. THE ODD ONE. The search on this list that looks like a customer and isn't.\n4. THE ONE TO WIN. The one search I should answer first, and why, in one sentence.\n5. THE PAGE. Write it for that searcher, under 150 words: a title in their own words, the price in the first line, three short lines on what they get, and one button. Where you need a fact from me, write [ADD: what you need].\n6. BE HONEST. What can these searches not tell me?",
+  "followups": [
+    {
+      "label": "The next page",
+      "prompt": "Write a second page for the next best search in the ready to buy group. Use only my true facts.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "The deciders",
+      "prompt": "Write five short answers for the searches in the still deciding group. Mark any fact you need from me.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check the page",
+      "prompt": "List every claim on the page that is not in my true facts.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Type, don't press enter",
+      "detail": "Your job and city. Copy the suggestions."
+    },
+    {
+      "title": "Try more starts",
+      "detail": "Cost, best, should i hire, and one urgent job."
+    },
+    {
+      "title": "Copy the extra questions",
+      "detail": "People also ask and People also search for."
+    },
+    {
+      "title": "Paste and send",
+      "detail": "Number the searches, one per line."
+    },
+    {
+      "title": "Fill the gaps and publish",
+      "detail": "Then ask new customers what they typed."
+    }
+  ],
+  "safety": [
+    "**The groups are guesses** from the words, not proof anyone buys.",
+    "**Check every price and claim** on the page before you publish.",
+    "**Lists differ by place.** Drop searches for other cities before you act."
+  ],
+  "email": {
+    "tested": "Claude sorted 70 real searches for house cleaning in Phoenix. About twenty sounded ready to book. It's on your guide page: plan.signalservice.ai/buyers",
+    "safety": "Claude judges by the words alone, so ask your customers what they really typed.",
+    "question": "what do you think your buyers type?"
+  },
+  "dm": {
+    "keyword": "BUYERS",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: see which Google searches for your job sound ready to buy, and get a page for the best one.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/buyers?utm_source=instagram&utm_medium=autodm&utm_campaign=buyers"
+  },
+  "hub": {
+    "date": "2027-01-14 14:30",
+    "title": "Find the Google searches that sound ready to buy",
+    "line": "One free prompt sorts real Google searches and finds the ones that sound ready to buy.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/5eee57d29b67c6d4097900c6f64616fc25d20b55/reels/2027-01-14/buyers-cover.jpg",
+    "tags": "google searches buyers autocomplete people also ask local business page seo leads claude"
+  }
+}
