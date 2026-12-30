@@ -1,0 +1,114 @@
+{
+  "slug": "found",
+  "keyword": "FOUND",
+  "name": "ChatGPT comparison guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste ChatGPT's top three answer into Claude and see what those businesses show online that you do not.",
+  "page": {
+    "title": "What ChatGPT's top picks have that you do not",
+    "mark": "The comparison prompt",
+    "sub": "First ask ChatGPT for the three best businesses like yours and copy its answer. Then paste it into this free prompt for Claude with a few facts about you. You get where each reason came from, a table of what they show and you do not, and three gaps you can close first. It shows gaps, not why ChatGPT chose them.",
+    "prompt_how": "Ask ChatGPT in a temporary chat first, then paste this into Claude with web search on.",
+    "prompt_note": "We added the last line, \"Do not use any connectors\", after our run.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made up plumber",
+    "results": [
+      {
+        "name": "Five things all three plumbers had and ours did not",
+        "ok": true
+      },
+      {
+        "name": "9 of ChatGPT's 17 reasons traced to the plumbers' own websites",
+        "ok": true
+      },
+      {
+        "name": "The same prompt finished in under 2 minutes",
+        "ok": true
+      },
+      {
+        "name": "A wider test of 30 businesses found no single cause",
+        "ok": true
+      },
+      {
+        "name": "That closing these gaps gets ChatGPT to name you",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a plumber in Denver and compared it with the three ChatGPT named. All three had **five things ours did not**, such as customer reviews on their own website and a page for each main service. Of ChatGPT's **17 reasons, 9 came from the businesses' own websites**. We also compared 15 businesses ChatGPT named with 15 it did not, and **no single thing explained who got picked**. Best of lists mentioned them 12 times against 11. Claude ran on a paid plan and ChatGPT in temporary chats. One of the three websites would not open for our own check. **Not checked:** whether closing any gap changes what ChatGPT says.",
+    "tip": "**The tip:** fix what you control first: a full page for your main job and a review link sent to every customer.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "My business is [business name], a [type of business] in [city, state], open [number] years. What people can see about us: [number] Google reviews at [rating] stars, [what is on your website, and any guides or forums that name you, or none that you know of]. I asked ChatGPT \"Who are the 3 best [your trade] in [city, state]?\" and it did not name us. This is what it said. [paste ChatGPT's whole answer]\n\nCompare us with those three. First, take every reason ChatGPT gave and say whether it comes from the business's own website or from somebody else (reviews, guides, forums, the Better Business Bureau). Then open the three websites and search the web for each name. Make one table with one row for each thing you checked, and a yes or no for each of the three and for us. Put the rows where all three say yes and we say no at the top. Then give me the 3 gaps I can honestly close first, with the first step for each. Do not guess, do not sell me one magic trick, and tell me plainly what you cannot know about why ChatGPT chose them. Do not use any connectors.",
+  "followups": [
+    {
+      "label": "Write the missing page",
+      "prompt": "Write a page for my [main service] using only these facts: [facts]. Mark anything you still need from me.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Ask for reviews",
+      "prompt": "Write a short, polite text asking a customer for an honest review after a job. No rewards offered.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check again",
+      "prompt": "I asked ChatGPT the same question again and it said: [paste]. What changed since this first answer: [paste]?",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Ask ChatGPT",
+      "detail": "\"Who are the 3 best [trade] in [city, state]?\" in a temporary chat."
+    },
+    {
+      "title": "Copy the answer",
+      "detail": "All of it, with the reasons."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "Fill the brackets and turn on web search."
+    },
+    {
+      "title": "Close one gap",
+      "detail": "Start with rows where all three say yes and you say no."
+    },
+    {
+      "title": "Ask again later",
+      "detail": "Answers change, so ask again in a month."
+    }
+  ],
+  "safety": [
+    "**This shows gaps, not causes.** Nobody can promise you the top spot.",
+    "**Never fake reviews** or post as a customer.",
+    "**Check the rows yourself.** A search can miss a page or read it wrong."
+  ],
+  "email": {
+    "tested": "We compared a made up plumber with the three ChatGPT named. Claude found five things all three had and ours did not. The prompt is on your guide page: plan.signalservice.ai/found",
+    "safety": "This shows the gaps, not why ChatGPT picked them, and it promises nothing.",
+    "question": "what would ChatGPT say about your business?"
+  },
+  "dm": {
+    "keyword": "FOUND",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: compare your business with the ones ChatGPT recommends.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/found?utm_source=instagram&utm_medium=autodm&utm_campaign=found"
+  },
+  "hub": {
+    "date": "2027-01-06 19:30",
+    "title": "What ChatGPT's top picks have that you do not",
+    "line": "See what ChatGPT's top picks show online that you do not.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/40ee9fac8141dba04b73851f31531d97e870aa80/reels/2027-01-06/found-cover.jpg",
+    "tags": "chatgpt recommendations competitors reviews local business website seo claude"
+  }
+}
