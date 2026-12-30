@@ -1,0 +1,114 @@
+{
+  "slug": "campaign",
+  "keyword": "CAMPAIGN",
+  "name": "Free marketing campaign guide",
+  "checked": "29 Dec 2026",
+  "description": "The link and both prompts from the reel: Google's free Pomelli tool builds your brand profile from one message, then makes a holiday campaign from a second one.",
+  "page": {
+    "title": "Make a marketing campaign with Google's free marketing agent",
+    "mark": "The two campaign prompts",
+    "sub": "The link and two prompts from the reel. The tool is Pomelli, from Google Labs, at labs.google.com/pomelli. The first message tells it about your business, and it builds your brand profile. The second asks for a campaign, and it makes the posts. You don't need a website, a logo or a photo to start.",
+    "prompt_how": "Sign in at labs.google.com/pomelli with a Google account (18 or older). No website? Press No website yet, then From scratch. Paste prompt 1 to the Pomelli Agent and prompt 2 in the Campaigns box.",
+    "prompt_note": "Read every word on every post before you use it. It can write promises you never made.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up chocolate shop",
+    "results": [
+      {
+        "name": "One message filled in the whole business profile in 37.6 seconds",
+        "ok": true
+      },
+      {
+        "name": "Four finished posts in 97.5 seconds",
+        "ok": true
+      },
+      {
+        "name": "3 minutes 36 seconds from first message to fourth post",
+        "ok": true
+      },
+      {
+        "name": "2 of the 4 posts guaranteed delivery, which we never said",
+        "ok": true
+      },
+      {
+        "name": "A real shop, the website route, and publishing a post",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We used Google's Pomelli, not Claude, with a **made-up chocolate shop** that had no website, logo or photos. One message built the profile in **37.6 seconds**. One campaign request made **four finished posts in 97.5 seconds**. From the first message to the fourth post took **3 minutes 36 seconds**, including our typing. It made the chocolates and the boxes itself, as AI pictures. **2 of the 4 posts said delivery was guaranteed**, and we only said to order before February 10. It also made up \"limited-edition\" and \"premium ingredients\". We retyped one post to fix it. Google says you can use Pomelli at no charge for now, and it calls it an experiment. It works in English, in the US, UK and many other countries. **Not checked:** a real shop, pasting in a website, other tools inside Pomelli, or publishing anything.",
+    "tip": "**The tip:** add your own product photos with the Images button, so people get what they see.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "PROMPT 1\nBuild my whole Business Profile from this message and fill in every field yourself. Business name: [name]. What we sell: [your product, in one line]. Where: [your city, and whether you ship]. Who buys: [your customer]. Our style: [three or four words]. Our colors: [your colors]. What I want more of: [the thing you want people to buy]. We have no [website, logo, phone number or social accounts] yet, so leave those blank. Don't ask me questions: choose the tagline, fonts, values, look and tone yourself, then tell me when it's ready.\n\nPROMPT 2\nA [holiday or season] campaign for our [product]. Goal: [what you want people to do, and by when]. Show [what the picture should show]. One short, playful headline per post, no discounts, no people.",
+  "followups": [
+    {
+      "label": "Another season",
+      "prompt": "A [holiday or season] campaign for our [product]. Goal: [what you want people to do, and by when]. Show [what the picture should show]. One short, playful headline per post, no discounts, no people, and no promises about delivery.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "One product",
+      "prompt": "A campaign for our [one product] only, using the photo I added. Goal: [what you want people to do]. One short headline per post, no discounts.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Plain facts only",
+      "prompt": "A campaign for our [product]. Use only these facts: [your facts]. Do not promise delivery, stock or ingredients I did not list.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Open Pomelli",
+      "detail": "labs.google.com/pomelli, signed in with Google."
+    },
+    {
+      "title": "Paste prompt 1",
+      "detail": "Wait for 100% complete, then press Let's go."
+    },
+    {
+      "title": "Open Campaigns",
+      "detail": "Add your own product photo with Images."
+    },
+    {
+      "title": "Paste prompt 2",
+      "detail": "Check the brief, then press Confirm."
+    },
+    {
+      "title": "Read and fix each post",
+      "detail": "Retype any line you can't promise, then download it."
+    }
+  ],
+  "safety": [
+    "**Check every promise.** Delivery dates, guarantees, limited edition and ingredients can all be invented.",
+    "**The pictures are made by AI.** A customer must get what the post shows, so use your own photos.",
+    "**Only upload what you have the rights to.** That includes website photos and logos."
+  ],
+  "email": {
+    "tested": "We gave Google's Pomelli one message about a made-up chocolate shop. It made four Valentine's posts, 3 minutes 36 seconds from start to finish. Two promised delivery we never promised. It's on your guide page: plan.signalservice.ai/campaign",
+    "safety": "Read every word on every post before you publish it.",
+    "question": "what would your first campaign be for?"
+  },
+  "dm": {
+    "keyword": "CAMPAIGN",
+    "replies": [
+      "Sent! Check your DMs for the link and both prompts.",
+      "Done, the link and both prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the link and both prompts: Google's free Pomelli tool builds your brand from one message, then makes your campaign.\nTap below.",
+    "button": "Get the prompts",
+    "link": "https://plan.signalservice.ai/campaign?utm_source=instagram&utm_medium=autodm&utm_campaign=campaign"
+  },
+  "hub": {
+    "date": "2027-01-09 19:30",
+    "title": "Make a marketing campaign with Google's free marketing agent",
+    "line": "Two prompts turn Google's free Pomelli tool into posts for your next holiday campaign.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6c28469fda9d78c736b91c5e43dc052c9253c31d/reels/2027-01-09/campaign-cover.jpg",
+    "tags": "google pomelli marketing agent campaign social posts small business holiday valentine brand free"
+  }
+}
