@@ -1,0 +1,114 @@
+{
+  "slug": "staff",
+  "keyword": "STAFF",
+  "name": "Five departments guide",
+  "checked": "29 Dec 2026",
+  "description": "All five links from the reel: add Anthropic's marketing, sales, finance, hiring and legal plugins to Claude, with the job we gave each one.",
+  "page": {
+    "title": "Five departments for your business, one link each",
+    "mark": "The 5 departments",
+    "sub": "Five links from the reel and the job we gave each one. Open a link, add that department to Claude, then paste its job with your own details in the brackets. You get a campaign, sales emails, a money check, interview questions and a first read of a contract.",
+    "prompt_how": "Open a link, click \"Add to Claude\", start a new chat and paste only that department's job.",
+    "prompt_note": "We pasted Anthropic's public instructions into the chat and did not press an install button, so we removed the line \"Follow the skill pasted here\" from each job.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made up taco truck",
+    "results": [
+      {
+        "name": "All five jobs done in 2 minutes 23 seconds",
+        "ok": true
+      },
+      {
+        "name": "Finance found 40 pounds of brisket we planted as unexplained",
+        "ok": true
+      },
+      {
+        "name": "Legal caught all 3 traps we hid in a contract, twice",
+        "ok": true
+      },
+      {
+        "name": "The campaign came to exactly $400",
+        "ok": true
+      },
+      {
+        "name": "The installed add ons, or a free Claude account",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a taco truck in Austin and ran one job for each department on a paid Claude plan. **All five finished in 2 minutes 23 seconds.** Marketing planned a campaign costing **exactly $400**. Finance found **40 pounds of brisket** nobody could explain. We hid **three traps** in a contract and legal caught all three, including one that would have banned the truck from its own spot. We planted these, so it is a small test. Anthropic's help page says plugins are on all plans. **Not checked:** the installed versions, and nothing was connected to an inbox, bank or customer list.",
+    "tip": "**The tip:** if you only add one, Anthropic also has a Small Business plugin that covers several of these: claude.com/marketplace/plugins/small-business (not run by us).",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "PROMPT 1: MARKETING\nAdd it here: https://claude.com/marketplace/plugins/marketing\nYou are my marketing department. The job: plan a [four]-week campaign to get [who you want to do what]. Dates: [start to end]. Total budget: $[amount]. About us: [what you sell, where, your prices]. Don't ask me questions, and don't invent reviews, numbers or awards. Keep it to one page: 1) the one-line message, 2) a calendar table with the date, the piece, the channel and the cost, 3) the budget added up so it matches mine exactly, 4) the first three pieces written in full, ready to post. End with one line: how many pieces, and the total cost.\n\nPROMPT 2: SALES\nAdd it here: https://claude.com/marketplace/plugins/sales\nYou are my sales department. The job: write three short emails to win one customer, [who they are and why they need you]. I have never spoken to them. The ask is [one small first step]. About us: [what you sell, where, your prices]. Don't ask me questions, and don't invent reviews, numbers or customers. For each email give me the day to send it, the subject line, the email itself in under 100 words, and the word count. Then list the two objections you expect and a one-line answer to each. End with one line: how many emails, and the total number of words.\n\nPROMPT 3: FINANCE\nAdd it here: https://claude.com/marketplace/plugins/finance\nYou are my finance department. The job: we sold [more or less] in [this month] than in [last month], but there was [less or more] money left at the end. Tell me why. About us: [what you sell, where, your prices]. Our numbers, [last month first, then this month: units sold, prices, stock, staff hours and pay, rent, fees]. Don't ask me questions, and don't guess at anything the numbers don't show. Keep it short and in plain words: 1) sales, costs and what was left, for both months, in one table, 2) where the extra cost came from, biggest first, in dollars, adding up exactly to the total, 3) anything in the numbers I probably haven't noticed, 4) the first three things to do. End with one line: the change in sales and the change in what was left.\n\nPROMPT 4: HIRING\nAdd it here: https://claude.com/marketplace/plugins/human-resources\nYou are my hiring department. The job: get me ready to interview for one [job], [days and hours], $[pay] an hour. I am the only interviewer and each interview is 20 minutes. About us: [what you sell, where, your prices]. Don't ask me questions. Keep it to one page in plain words: 1) the four things this person must be good at, 2) eight questions to ask everyone, in order, with what a good answer sounds like, 3) a scorecard from 1 to 4 for each of the four things, with the passing score, 4) five questions I must not ask, because in the US they can get an employer in trouble, and what I can ask instead. End with one line: how many questions, and the top score possible.\n\nPROMPT 5: LEGAL, a first read only\nAdd it here: https://claude.com/marketplace/plugins/legal\nYou are my legal department, for a first read only. The job: read this contract before I sign it. I am the [your side, for example Vendor]. About us: [what you sell, where, your prices]. Don't ask me questions, and use plain words, no legal talk. Keep it short: 1) what I would be agreeing to, in three lines, 2) every part that could hurt me, worst first, with the clause number, the exact words from the contract, what it could cost me, and the sentence I should ask for instead, 3) the clause numbers that are normal, so I don't argue about those, 4) the questions to take to a real lawyer. End with one line: sign it, ask for changes first, or walk away. The contract: [paste the contract]",
+  "followups": [
+    {
+      "label": "Double check the money",
+      "prompt": "Show your sums for every number in that answer and mark anything you assumed.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Questions for a lawyer",
+      "prompt": "Turn the problems you found in this contract into a one page note I can take to a lawyer.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Make it weekly",
+      "prompt": "Turn that plan into a simple checklist for this week, with one task a day.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick a department",
+      "detail": "Start with the one that costs you the most time."
+    },
+    {
+      "title": "Add it",
+      "detail": "Open its link and click \"Add to Claude\"."
+    },
+    {
+      "title": "Paste the job",
+      "detail": "Fill in the brackets with real details."
+    },
+    {
+      "title": "Check the numbers",
+      "detail": "Redo the sums before you act on them."
+    },
+    {
+      "title": "Ask a person",
+      "detail": "Use a lawyer for contracts and an accountant for money."
+    }
+  ],
+  "safety": [
+    "**Legal is a first read, not a lawyer.** Take any contract that matters to a real one.",
+    "**Check the work before you use it.** Numbers and wording change from run to run.",
+    "**Keep private details out.** Remove customer and staff names, bank numbers and ID numbers."
+  ],
+  "email": {
+    "tested": "We gave five Claude departments one job each on a made up taco truck. All five finished in 2 minutes 23 seconds, and legal caught three hidden traps. The links are on your guide page: plan.signalservice.ai/staff",
+    "safety": "Legal is a first read, not a lawyer, so check the work before you rely on it.",
+    "question": "which department do you need most?"
+  },
+  "dm": {
+    "keyword": "STAFF",
+    "replies": [
+      "Sent! Check your DMs for the links.",
+      "Done, the links are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are all five links, plus the job to give each department first.\nTap below.",
+    "button": "Get the links",
+    "link": "https://plan.signalservice.ai/staff?utm_source=instagram&utm_medium=autodm&utm_campaign=staff"
+  },
+  "hub": {
+    "date": "2027-01-06 14:30",
+    "title": "Five departments for your business, one link each",
+    "line": "Marketing, sales, finance, hiring and legal, one link each.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/ac861376646cd3b7f9c5333d27d6484bb3eb8ea6/reels/2027-01-06/staff-cover.jpg",
+    "tags": "plugins marketing sales finance hiring legal contract small business claude"
+  }
+}
