@@ -1,0 +1,114 @@
+{
+  "slug": "voice",
+  "keyword": "VOICE",
+  "name": "Writing voice guide",
+  "checked": "29 Dec 2026",
+  "description": "The prompt from the reel: paste ten of your old posts and Claude learns how you write, bans the words that sound like AI and writes a new post your way.",
+  "page": {
+    "title": "Posts that actually sound like you",
+    "mark": "The voice prompt",
+    "sub": "One free prompt from the reel. Paste ten posts, captions or emails you wrote yourself, then the facts for the new post. Claude counts how you write, makes a ban list of AI sounding words, writes the post and checks its own work.",
+    "prompt_how": "Paste this into a new Claude chat with your ten posts and the new facts.",
+    "prompt_note": "It is for short posts, and you still read every word before you post.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made up bakery owner",
+    "results": [
+      {
+        "name": "It counted the writing right: 57 sentences, 395 words",
+        "ok": true
+      },
+      {
+        "name": "A blind judge scored ours 9 out of 10, the plain post 2",
+        "ok": true
+      },
+      {
+        "name": "\"Make it sound human\" scored 3 or 4",
+        "ok": true
+      },
+      {
+        "name": "It caught a number it had made up in its first try",
+        "ok": true
+      },
+      {
+        "name": "Human readers, long writing or an AI detector",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We wrote ten old posts for a **made up bakery owner in Nashville** who was selling soup. The plain post read like an event listing. Ours kept the short lines and the dry joke. We asked fresh Claude chats which one the owner wrote, three times: ours got **9 out of 10** each time, the plain one **2**, and \"make it sound human\" **3 or 4**. The judge was Claude, not people. Claude also added a joke we never gave it, so read it first. It ran on a paid Claude plan. **Not checked:** real readers, a real owner, long writing or any AI detector.",
+    "tip": "**The tip:** use posts you wrote before you used AI. Ten of them is what we tested.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my ghostwriter. First learn how I write, then write one new post for me.\n\nMY OLD POSTS (I wrote these myself, before I used AI):\n[paste ten of your old posts, captions or emails]\n\nTHE NEW POST:\n[what it needs to say, with the facts: what, when, price]\n\nDo these four steps in order and show me each one.\n\n1. MY VOICE CARD. Read all ten and count, don't guess: how many words my sentences usually have, how I open, how I sign off, the words and phrases I repeat (with how many times), what I joke about, and what I never do (exclamation marks, emojis, hashtags, dashes, big adjectives). Quote my own words as proof for each line. Finish with the one habit that makes it mine.\n\n2. MY BAN LIST. List 25 words and patterns that give AI writing away, for example: \"elevate\", \"delve\", \"unlock\", \"nestled\", \"crafted\", \"look no further\", \"we're thrilled\", \"whether you're X or Y\", \"it's not just X, it's Y\", \"no X, no Y, just Z\", questions as openers, neat groups of three, long dashes, emojis, hashtags, a big friendly ending. If I really use one in my old posts, take it off the list and say so.\n\n3. THE POST. Write it the way I would. Use only the facts I gave you. Never make up a person, a story, a quote or a number. Keep it about as long as my old posts.\n\n4. THE CHECK. Compare your post with my voice card and my ban list, line by line, and fix what fails. Then tell me: how many banned words or patterns were in your first try, how many are in the final one, and which of my habits you used. End with the final post on its own, ready to copy.",
+  "followups": [
+    {
+      "label": "Next post",
+      "prompt": "New post: [what it needs to say, with the facts]",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Softer version",
+      "prompt": "Same post, same voice, a bit gentler. Do not add any facts.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Email version",
+      "prompt": "Write the same news as a short email to my customers, using my voice card and ban list.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Find ten posts",
+      "detail": "Ones you wrote yourself."
+    },
+    {
+      "title": "Paste them in",
+      "detail": "Put the new facts underneath."
+    },
+    {
+      "title": "Read the voice card",
+      "detail": "Fix anything that does not sound like you."
+    },
+    {
+      "title": "Read the post",
+      "detail": "Check every fact and every joke."
+    },
+    {
+      "title": "Post it yourself",
+      "detail": "In the same chat, say \"New post:\" for the next one."
+    }
+  ],
+  "safety": [
+    "**Read every word first.** It can add jokes or details you did not give it.",
+    "**Only paste your own writing.** Do not copy someone else's voice.",
+    "**Remove private details.** Take out customer names before you paste old messages."
+  ],
+  "email": {
+    "tested": "We gave Claude ten posts from a made up bakery owner. A blind Claude judge scored its new post 9 out of 10 for sounding like the owner. The prompt is on your guide page: plan.signalservice.ai/voice",
+    "safety": "It is for short posts, so read every word before you post.",
+    "question": "what word would you never write?"
+  },
+  "dm": {
+    "keyword": "VOICE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt: paste ten old posts and Claude writes new ones that sound like you.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/voice?utm_source=instagram&utm_medium=autodm&utm_campaign=voice"
+  },
+  "hub": {
+    "date": "2027-01-05 19:30",
+    "title": "Posts that actually sound like you",
+    "line": "Ten old posts teach Claude to write like you.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/1a595c2ecc59c585f77fda3d7be572f8b1895ab8/reels/2027-01-05/voice-cover.jpg",
+    "tags": "writing voice posts captions social media ghostwriter facebook small business claude"
+  }
+}
