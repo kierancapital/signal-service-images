@@ -1,0 +1,133 @@
+{
+  "slug": "solo",
+  "keyword": "SOLO",
+  "quiz_first": [
+    "run",
+    "start",
+    "job"
+  ],
+  "name": "One AI website guide",
+  "checked": "30 Dec 2026",
+  "description": "The one message from the reel that turns messy notes into a finished one-page website, with one AI instead of two.",
+  "page": {
+    "title": "Turn messy notes into a web page with one AI, not two",
+    "mark": "The one-page website prompt",
+    "sub": "One free message from the reel. Pick ChatGPT or Claude, whichever you already have. Talk your notes out in any order, paste them under the message, and you get one finished page you can open in your browser. There is a second message below for a weekly report.",
+    "prompt_how": "Start a new chat in ChatGPT or Claude and paste this. Put your notes at the end.",
+    "prompt_note": "Don't tidy your notes. Your own words are what make the page sound like you.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up gift shop",
+    "results": [
+      {
+        "name": "Claude alone passed all 16 checks, both times, in about 2 minutes 17",
+        "ok": true
+      },
+      {
+        "name": "ChatGPT alone passed 15 of 16, both times. Some small print was too tiny for a phone",
+        "ok": true
+      },
+      {
+        "name": "ChatGPT planning and Claude building passed all 16, but took about 4 minutes 16",
+        "ok": true
+      },
+      {
+        "name": "All six pages caught two mistakes we hid in the notes",
+        "ok": true
+      },
+      {
+        "name": "Putting a page live on the internet, or a bigger website",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "There's a viral tip: let ChatGPT plan it, then let Claude build it. We tested it on a **made-up gift shop**, six times, on paid plans. The pair **tied with Claude alone at 16 out of 16**, but took **about twice as long**, before you count the copying. It did beat ChatGPT alone by one point. The plan also changed how the owner talks. The notes said the honey came **from a guy twenty minutes away**. After the plan it was **sourced from a producer**. **Not checked:** big jobs. Two AIs may help there.",
+    "tip": "**The tip:** whatever you use, hand it your own messy notes. The more steps in between, the less it sounds like you.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I run [your business, what it is, and where]. Below are my rambling notes. Build my website from them: one finished page. Give it to me as one HTML file with everything inside it and nothing loaded from anywhere else, so I can open it and see it finished.\n\nMY NOTES:\n[talk or type it all out, any order, no tidying]",
+  "followups": [
+    {
+      "label": "Check it with me",
+      "prompt": "List every place where my notes disagree with each other, or where you had to guess. Ask me about each one before I put this page live.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Keep my words",
+      "prompt": "Read my notes again. Where the page sounds smoother than I do, change it back to my own words.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Fix it for phones",
+      "prompt": "Make sure every word on this page is easy to read on a phone, small print included.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Talk your notes out",
+      "detail": "Hours, address, best sellers with prices, how to order."
+    },
+    {
+      "title": "Say what to leave out",
+      "detail": "Your cell number, staff names, anything private."
+    },
+    {
+      "title": "Pick one AI",
+      "detail": "The one you already pay for, or the free one you like."
+    },
+    {
+      "title": "Paste the message",
+      "detail": "Your notes go at the end."
+    },
+    {
+      "title": "Read it on your phone",
+      "detail": "Check the hours and prices before anybody else sees it."
+    }
+  ],
+  "safety": [
+    "**Check your hours and prices.** Our notes said two different things about Sunday, and only the owner could know which was right.",
+    "**Keep private numbers out**, or say clearly that they are private.",
+    "**The sign-up box is only a picture of one** until you connect it to an email tool."
+  ],
+  "email": {
+    "tested": "We tested a viral tip six times. ChatGPT planning and Claude building tied with Claude on its own, and took about twice as long. The one message is on your guide page: plan.signalservice.ai/solo",
+    "safety": "Check your hours and prices before you put the page live.",
+    "question": "which one do you use most, ChatGPT or Claude?"
+  },
+  "dm": {
+    "keyword": "SOLO",
+    "replies": [
+      "Sent! Check your DMs for the message.",
+      "Done, the message is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the one message that turns your messy notes into a finished web page, with one AI.\nTap below.",
+    "button": "Get the message",
+    "link": "https://plan.signalservice.ai/solo?utm_source=instagram&utm_medium=autodm&utm_campaign=solo"
+  },
+  "hub": {
+    "date": "2027-01-11 22:00",
+    "title": "Turn messy notes into a web page with one AI, not two",
+    "line": "One message turns your messy notes into a finished web page, with one AI instead of two.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/f01ddcf9d014cbf52d20d0423f2f6937a16135df/reels/2027-01-11/solo-cover.jpg",
+    "tags": "chatgpt vs claude together website one page small business notes plan build test"
+  },
+  "library": {
+    "label": "step 4 · one more",
+    "title": "The same idea for your weekly report",
+    "intro": "One AI, one message, your own messy notes.",
+    "items": [
+      {
+        "n": "02",
+        "name": "Weekly report",
+        "use": "notes and sales in, report out",
+        "prompt": "Turn my messy notes and last week's numbers into my weekly report. Give me two parts.\n\nPART 1, THE REPORT. For [who reads it], to read on a phone. Under [200] words. Money first, then what sold best, then the ONE thing to do on Monday and why. Plain words, no charts. Leave out anything private.\n\nPART 2, JUST FOR ME. Any number that looks wrong and what you did about it. Anywhere my notes and the numbers disagree. Anything I need to do myself this week.\n\nDo the sums yourself. Never fill a gap with a guess: ask me in part 2.\n\nMY NOTES:\n[talk or type it all out, any order, no tidying]\n\nTHE NUMBERS:\n[paste last week's sales, straight from the sheet]",
+        "note": "We ran this once on each. Both passed all 12 checks. It also gives you a private list of anything that looked wrong."
+      }
+    ]
+  }
+}
