@@ -1,0 +1,118 @@
+{
+  "slug": "advice",
+  "keyword": "ADVICE",
+  "quiz_first": [
+    "start",
+    "run"
+  ],
+  "name": "Business plan check guide",
+  "checked": "30 Dec 2026",
+  "description": "The prompt from the reel: Claude checks your plan before you sign, and shows you the costs you left out.",
+  "page": {
+    "title": "Find the costs you left out before you sign",
+    "mark": "The plan check prompt",
+    "sub": "One free prompt from the reel. Tell Claude the decision, your numbers and your plan. It says yes or no, takes off every cost you missed, and shows what happens if sales are 20% lower. Then it tells you what has to be true before you sign.",
+    "prompt_how": "Start a new Claude chat and paste this. The coffee shop is our made-up example: swap every part in [brackets] for your own.",
+    "prompt_note": "Use your real monthly numbers. Rough is fine, but say when you are guessing.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up coffee shop",
+    "results": [
+      {
+        "name": "All three runs found the missing manager and the missing loan payment",
+        "ok": true
+      },
+      {
+        "name": "The plan said $5,700 more a month. Every run said it loses at least $900",
+        "ok": true
+      },
+      {
+        "name": "With sales 20% lower, the owner takes home nothing from both shops, every time",
+        "ok": true
+      },
+      {
+        "name": "We redid the sums in all three answers, and they were right",
+        "ok": true
+      },
+      {
+        "name": "A real shop, a real lease, or whether the plan would work",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a coffee shop owner who wants a **second shop** and expects **$5,700 more a month**. We ran the prompt **three times** on Claude on a paid plan. It took **under a minute** each time and said no each time. The owner already works 55 hours a week, so the second shop needs a **manager, about $4,600 a month**. The **loan is $2,018 a month**. That turns the $5,700 into a **loss of $918**. **Not checked:** the manager's pay is an estimate, and we have not tried it on a real business.",
+    "tip": "**The tip:** look at the part called Your guesses first. Those are the numbers to check with a real person.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Check my plan before I sign anything. Be straight with me, even if the answer is no.\n\nTHE DECISION: [Should I open a second location of my coffee shop?]\n\nMY BUSINESS TODAY: [Copper Finch Coffee in Raleigh, North Carolina. It sells $46,000 a month. Coffee, milk and food cost $13,800, staff $15,200, rent $3,600 and everything else $6,500. That leaves $6,900 a month, which is what I live on. I run the shop myself, about 55 hours a week.]\n\nWHAT I WANT TO ADD: [A second shop 12 minutes away. Rent is $4,800 a month. Building it out costs $165,000: $70,000 from my savings and a $95,000 bank loan over 5 years at 10%.]\n\nMY PLAN: [The second shop sells the same $46,000 from the first month, with the same costs, just $1,200 more rent. That's another $5,700 a month, so I get my $165,000 back in 29 months.]\n\nAnswer in this order, on one page, in plain words:\n\n1. YES OR NO. My plan as it stands, in one sentence.\n2. WHAT I LEFT OUT. Start with the monthly profit in my plan. Take off every monthly cost I missed, one line each, and show what's really left.\n3. QUIETER OR BUSIER. A small table with three rows: sales 20% lower, sales as planned, sales 20% higher. For each, show what the new part makes a month, and what I take home in total from the old and the new together.\n4. WHAT TO DO INSTEAD. Work out how many dollars a month I'd gain by selling 10% more in the business I already have, with nothing new. Then the simplest way to get there.\n5. SIGN ONLY IF. The numbers that have to be true before I sign.\n6. YOUR GUESSES. Every number I didn't give you, and where you got it. Write \"estimate\" next to it wherever you use it.\n\nShow the sums so I can check them. Don't make slides or files.",
+  "followups": [
+    {
+      "label": "Try one change",
+      "prompt": "Change one thing: [the rent, the price, the hours]. Show me only the lines that move.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Get ready for the bank",
+      "prompt": "Which five questions will a bank ask me about this plan? Answer the ones you can from my numbers.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Take it to my accountant",
+      "prompt": "Put this on one page for my accountant. List what you want them to check first.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Pick one decision",
+      "detail": "A second shop, a new hire, a big order, a lease."
+    },
+    {
+      "title": "Get your monthly numbers",
+      "detail": "Sales, the main costs and what is left for you."
+    },
+    {
+      "title": "Write your plan down",
+      "detail": "Include the hours you already work."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "Swap every part in [brackets]."
+    },
+    {
+      "title": "Check the guesses",
+      "detail": "Then show it to an accountant before you sign."
+    }
+  ],
+  "safety": [
+    "**Not a real consultant.** It cannot visit the shop, read your lease or talk to the bank.",
+    "**Its guesses move the answer.** Check the pay and rent where you live.",
+    "**Leave private details out.** No account numbers or staff names."
+  ],
+  "email": {
+    "tested": "We gave Claude a made-up coffee shop's plan for a second shop. The owner expected $5,700 more a month. Every run said it would lose at least $900. It's on your guide page: plan.signalservice.ai/advice",
+    "safety": "The numbers it guesses are estimates, so check them before you sign.",
+    "question": "what decision are you stuck on?"
+  },
+  "dm": {
+    "keyword": "ADVICE",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt that checks your plan before you sign, and finds the costs you left out.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/advice?utm_source=instagram&utm_medium=autodm&utm_campaign=advice"
+  },
+  "hub": {
+    "date": "2027-01-07 22:00",
+    "title": "Find the costs you left out before you sign",
+    "line": "One free prompt finds the costs your plan left out, before you sign.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/9f3bc6c4b4db696783063be66d8ac9db33ea8c11/reels/2027-01-07/advice-cover.jpg",
+    "tags": "business plan consultant second location costs loan manager decision claude check"
+  }
+}
