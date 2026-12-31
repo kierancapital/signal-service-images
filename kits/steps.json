@@ -1,0 +1,119 @@
+{
+  "slug": "steps",
+  "keyword": "STEPS",
+  "quiz_first": [
+    "run",
+    "marketer",
+    "job"
+  ],
+  "name": "Four-step way to ask guide",
+  "checked": "30 Dec 2026",
+  "description": "The four short messages from the reel, in order, to use in one ChatGPT chat instead of one long prompt.",
+  "page": {
+    "title": "Ask ChatGPT in four steps instead of one long prompt",
+    "mark": "The four messages",
+    "sub": "Four short messages, one after another, in one chat. Say what you want. Ask it to research. Let it interview you. Answer, and show it one example you love. If you only do one, do the third.",
+    "prompt_how": "Start a new ChatGPT chat. Send these one at a time, and wait for each answer.",
+    "prompt_note": "Swap the parts in [brackets]. We tested it on one job, a bakery email, so the brackets are there for yours.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up bakery",
+    "results": [
+      {
+        "name": "It asked eight questions, including why customers had stopped coming",
+        "ok": true
+      },
+      {
+        "name": "100 simulated customers: 15 picked the four-step email, 5 the long prompt",
+        "ok": true
+      },
+      {
+        "name": "With the order swapped it was 12 against 3",
+        "ok": true
+      },
+      {
+        "name": "Once the long prompt knew the same facts, the last vote was 7 against 6",
+        "ok": true
+      },
+      {
+        "name": "Real customers, and any job besides this one email",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a bakery that wants old customers back, and asked for **one email** two ways: one long, careful prompt, and four short messages. Then we had ChatGPT play **100 simulated customers**. The four steps won **15 to 5**. The reason was one question: **\"Why do you think they stopped coming?\"** The answer was the Saturday line, and the long prompt had never mentioned it. When we gave the long prompt the same facts, the gap nearly closed: **7 against 6** in the last vote. So it wasn't the wording. It was the question. **Not checked:** real customers, or any other kind of job.",
+    "tip": "**The tip:** you probably don't need a better prompt. You need a better question, and step three makes ChatGPT ask it.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "MESSAGE 1\nI [own / run / work at] [business] in [city]. I want [the result you want, like \"customers who stopped coming to walk back in this January\"]. I'm going to [the one thing you'll make, like \"send them one email\"]. Don't write it yet.\n\nMESSAGE 2\nResearch it first. Look up what really [gets that result] for [a business like yours], and what makes [this kind of thing] get ignored. Give me the five things that matter most, one line each, with the link you got it from.\n\nMESSAGE 3\nNow interview me. Ask me up to eight questions, the ones whose answers would change [the thing] the most. Ask them all at once.\n\nMESSAGE 4\nMy answers:\n1. [answer]\n2. [answer, and so on. Rough is fine, and \"I don't know\" is fine]\n\nHere's one example of [the thing] I love, from [a different kind of business]. Match how it feels, don't copy it:\n\"[paste it]\"\n\nNow write my [thing].",
+  "followups": [
+    {
+      "label": "Only got a minute?",
+      "prompt": "Now interview me. Ask me up to eight questions, the ones whose answers would change [the thing] the most. Ask them all at once.",
+      "note": "This is message three on its own. We ran it as part of the four."
+    },
+    {
+      "label": "Ask what it still needs",
+      "prompt": "What do you still have to guess? List the guesses, biggest first.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Make a second version",
+      "prompt": "Write one more version that leads with a different one of my answers. Then tell me which you would send and why.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Say what you want",
+      "detail": "The result, not how to do it. End with: do not write it yet."
+    },
+    {
+      "title": "Ask it to research",
+      "detail": "Five things that matter most, with links."
+    },
+    {
+      "title": "Let it interview you",
+      "detail": "Up to eight questions, all at once."
+    },
+    {
+      "title": "Answer honestly",
+      "detail": "Rough is fine. I don't know is fine."
+    },
+    {
+      "title": "Show one example",
+      "detail": "From a different kind of business. Match how it feels, not the words."
+    }
+  ],
+  "safety": [
+    "**Open the links it gives you.** We did not check its research.",
+    "**The customers in our test were simulated.** Treat the numbers as a hint, not a promise.",
+    "**Leave private details out.** No customer names or addresses."
+  ],
+  "email": {
+    "tested": "We asked ChatGPT for one bakery email two ways. 100 simulated customers picked the four-step one 15 to 5, because it asked why people had stopped coming. It's on your guide page: plan.signalservice.ai/steps",
+    "safety": "The customers were simulated, so treat the numbers as a hint.",
+    "question": "what will you ask it for first?"
+  },
+  "dm": {
+    "keyword": "STEPS",
+    "replies": [
+      "Sent! Check your DMs for the messages.",
+      "Done, the messages are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are the four short messages to send ChatGPT, in order.\nTap below.",
+    "button": "Get the four messages",
+    "link": "https://plan.signalservice.ai/steps?utm_source=instagram&utm_medium=autodm&utm_campaign=steps"
+  },
+  "hub": {
+    "date": "2027-01-06 22:00",
+    "title": "Ask ChatGPT in four steps instead of one long prompt",
+    "line": "Four short messages to send ChatGPT instead of one long prompt.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6b8a8f19c70fbf23108ca0c4bc8a36ada3959d19/reels/2027-01-06/steps-cover.jpg",
+    "tags": "chatgpt prompt how to ask four steps interview me research example better prompts"
+  }
+}
