@@ -1,0 +1,161 @@
+{
+  "slug": "skills",
+  "keyword": "SKILLS",
+  "quiz_first": [
+    "run",
+    "start",
+    "job"
+  ],
+  "name": "Five Claude skills guide",
+  "checked": "30 Dec 2026",
+  "description": "The five free Claude skills from the reel, with the links, the steps and the exact message we sent with each one.",
+  "page": {
+    "title": "Five free Claude skills almost nobody is using",
+    "mark": "The five links",
+    "sub": "A skill is a page of instructions somebody has already written for Claude. You do not have to install these. Open the link, copy the text, paste it into a new Claude chat, then add your question. All five links are below, with the message we sent.",
+    "prompt_how": "These are the five links. Open one, copy the text, and paste it into a new Claude chat.",
+    "prompt_note": "Read a skill before you use it. If it asks for access to your files or accounts, leave that part out.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran all five ourselves, on a made-up candle shop",
+    "results": [
+      {
+        "name": "SOP Creator turned a messy voice note into 11 steps",
+        "ok": true
+      },
+      {
+        "name": "Payment Fraud Screener found 8 warning signs on one invoice",
+        "ok": true
+      },
+      {
+        "name": "Devil's Advocate showed a guaranteed deal would cost about $69,000 a year",
+        "ok": true
+      },
+      {
+        "name": "We read all five files before we used them",
+        "ok": true
+      },
+      {
+        "name": "Installing them for good, and real customers or real invoices",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a candle shop and gave each skill **one job**, on Claude on a paid plan. All five took about **two minutes of waiting in total**. The surprise was the hotel deal: **$5,400 a month, guaranteed**. It sounds great, but it uses 600 of the 700 candles the shop can make, at a much lower price. **Devil's Advocate** worked out that it leaves the shop about **$5,778 a month worse off**. Plain Claude got to the same main answers, so the skills save you the writing, not the thinking. **Not checked:** real invoices, real customers, or the version you install.",
+    "tip": "**The tip:** if you only try one, use Devil's Advocate on something you have already said yes to in your head.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "1. SOP Creator: writes the training sheet\nhttps://github.com/ognjengt/founder-skills/blob/main/skills/sop-creator/SKILL.md\n\n2. Payment Fraud Screener: checks an invoice\nhttps://github.com/VexloCa/toolbox/blob/main/skills/payment-fraud-screener/SKILL.md\n\n3. Machiavelli: shows who has the power\nhttps://github.com/charlie947/machiavelli/blob/main/skills/machiavelli/SKILL.md\n\n4. Customer Panel of Experts: made-up customers argue about your price\nhttps://github.com/OneWave-AI/claude-skills/blob/main/customer-panel-of-experts/SKILL.md\n\n5. Devil's Advocate: argues against you\nhttps://github.com/OneWave-AI/claude-skills/blob/main/devils-advocate/SKILL.md",
+  "followups": [
+    {
+      "label": "Ask what it missed",
+      "prompt": "What did you have to guess? List every guess, and the one fact that would change your answer the most.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Make it shorter",
+      "prompt": "Give me the same answer in five short lines I can act on today.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Save it for next time",
+      "prompt": "Turn the answers I gave you into a short \"About us\" paragraph I can paste in every time.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use one in five steps",
+  "checklist": [
+    {
+      "title": "Pick one skill",
+      "detail": "Start with the job you have today."
+    },
+    {
+      "title": "Open its link",
+      "detail": "Read the text. It is plain English."
+    },
+    {
+      "title": "Copy the text",
+      "detail": "Paste it into a new Claude chat."
+    },
+    {
+      "title": "Add the message",
+      "detail": "It is in the list below. Swap the parts in [brackets]."
+    },
+    {
+      "title": "Check the answer",
+      "detail": "Especially money and anything you are about to sign or pay."
+    }
+  ],
+  "safety": [
+    "**An invoice check is not proof.** Phone the supplier on a number you already have.",
+    "**The customers are made up.** They are good for finding doubts, not for predicting sales.",
+    "**Take out account numbers and passwords** before you paste anything."
+  ],
+  "email": {
+    "tested": "We gave five free Claude skills one job each for a made-up candle shop. One showed that a guaranteed deal would cost it about $69,000 a year. All five are on your guide page: plan.signalservice.ai/skills",
+    "safety": "Read a skill before you use it, and leave out any part that asks for access.",
+    "question": "which of the five will you try first?"
+  },
+  "dm": {
+    "keyword": "SKILLS",
+    "replies": [
+      "Sent! Check your DMs for the links.",
+      "Done, the links are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are all five Claude skills, with the links and the message to send with each one.\nTap below.",
+    "button": "Get the five links",
+    "link": "https://plan.signalservice.ai/skills?utm_source=instagram&utm_medium=autodm&utm_campaign=skills"
+  },
+  "hub": {
+    "date": "2027-01-09 22:00",
+    "title": "Five free Claude skills almost nobody is using",
+    "line": "Five free Claude skills, the links, and the exact message to send with each one.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/814df89d3de777e7a8a9a9fca9db6d34a9523024/reels/2027-01-09/skills-cover.jpg",
+    "tags": "claude skills free sop training invoice fraud negotiation pricing devils advocate customer panel"
+  },
+  "library": {
+    "label": "step 4 · the five messages",
+    "title": "The message to send with each skill",
+    "intro": "Paste the skill's text first, then this underneath.",
+    "items": [
+      {
+        "n": "01",
+        "name": "SOP Creator",
+        "use": "writes the training sheet",
+        "prompt": "A new [part-timer] starts [Monday]. Turn this into instructions they can follow without me. This is me talking into my phone:\n\n\"[Talk through the job. Ramble, any order, then paste it here.]\"\n\nAbout us: [your business, city, who does the work].\n\nDon't ask me questions first. Answer here.",
+        "note": "What came back: 11 steps, and 7 blanks where the owner had forgotten to say something."
+      },
+      {
+        "n": "02",
+        "name": "Payment Fraud Screener",
+        "use": "checks an invoice",
+        "prompt": "Should I pay this? It came [this morning].\n\n\"[Paste the email, with the sender's address. Take out any account numbers.]\"\n\nAbout us: [your business, who pays the bills and how].\n\nTheir last invoice: [number, date, amount, the address it came from, who signed it]. [Do you have a phone number for them on paper?]\n\nDon't ask me questions first and don't make files. Answer here.",
+        "note": "What came back: 8 warning signs, including one extra hyphen in the web address, and the advice to phone the supplier on a number you already have."
+      },
+      {
+        "n": "03",
+        "name": "Machiavelli",
+        "use": "shows who has the power",
+        "prompt": "What do I do about this email from my [landlord]? It came [today].\n\n\"[Paste the email.]\"\n\nAbout us: [your business and city].\n\n[What you pay now. How long you've been there. Your other option. What you'd like. The most you can pay.]\n\nDon't ask me questions first. Work from what's here.",
+        "note": "What came back: the landlord had a deadline too, and a reply ready to send."
+      },
+      {
+        "n": "04",
+        "name": "Customer Panel of Experts",
+        "use": "made-up customers argue about your price",
+        "prompt": "Should I raise the price of my [product] from [$24] to [$28] on [date]?\n\nAbout us: [your business, what it costs you, how many you sell a month, how long the price has been the same].\n\nWho buys: [three or four kinds of customer, and roughly how much of your sales each one is].\n\nI have no customer data to connect. Don't ask me questions first and don't make files. Answer here.",
+        "note": "What came back: four simulated customers and their votes. Before we tested it we took out the lines that ask for web, file and command access. Do the same: skip any request for access."
+      },
+      {
+        "n": "05",
+        "name": "Devil's Advocate",
+        "use": "argues against you",
+        "prompt": "Play devil's advocate. I've mostly decided to say yes to this: [the deal, with the amount, the price and how long].\n\nAbout us: [your business, what you sell it for, what it costs you, how many you sell a month, the most you can make a month].\n\nDon't ask me questions first. Work from what's here.",
+        "note": "What came back: the deal looked safe, but left the shop about $69,000 a year worse off."
+      }
+    ]
+  }
+}
