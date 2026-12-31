@@ -1,0 +1,160 @@
+{
+  "slug": "boost",
+  "keyword": "BOOST",
+  "quiz_first": [
+    "run",
+    "job"
+  ],
+  "name": "Five things to add to ChatGPT guide",
+  "checked": "30 Dec 2026",
+  "description": "The five free things from the reel to add before you use ChatGPT for work, with the words to paste for each one.",
+  "page": {
+    "title": "Add these five free things before you use ChatGPT for work",
+    "mark": "Start with this one",
+    "sub": "Two are settings ChatGPT already has. Two are free text files you paste in. One is a message you wrote yourself. All five cost nothing, and OpenAI lists the two settings on the free plan.",
+    "prompt_how": "Start here. In ChatGPT open Settings, then Personalization, and paste this. The other four are in the list below.",
+    "prompt_note": "Fill in every part in [brackets]. Leave out customer names and passwords.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran them ourselves, on a made-up dog groomer",
+    "results": [
+      {
+        "name": "With our prices added, a quote with four blanks became a correct $135",
+        "ok": true
+      },
+      {
+        "name": "Grill Me asked seven questions before it wrote a plan. Without it, none",
+        "ok": true
+      },
+      {
+        "name": "Offers kept the full $115 price both times. Without it, $20 off both times",
+        "ok": true
+      },
+      {
+        "name": "One text in the owner's own words took out four of five exclamation marks",
+        "ok": true
+      },
+      {
+        "name": "A free account, and a task left running every week",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a dog grooming shop and asked ChatGPT for the same jobs **with and without** each one, on a paid account. The surprise was number four. A **popular free tool** that makes AI sound human left all **five exclamation marks** and both emojis in our email. **One text in the owner's own words** cut that to **one and none**, both times. That was one email, so try it on yours. **Not checked:** the free account, real customers, or a task that runs every week.",
+    "tip": "**The tip:** if you only do one, do the first. It is the only one you never have to paste again.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I'm [name]. I run [business], a [what it is] in [city, state].\nOPEN: [days and hours]. Closed [days].\nPRICES: [your main prices].\nRULES: [cancellations, deposits, what you never do].\nWHO COMES: [your usual customers].\nHOW I WRITE: [short and warm]. No exclamation marks, no emojis. Sign off as [name].\nALWAYS: use my real prices and rules. If something about my business isn't here, say you don't know and ask me. Never guess.",
+  "followups": [
+    {
+      "label": "Test it",
+      "prompt": "A customer asks: \"[a question you get every week]\" Answer it for me, ready to send.",
+      "note": "We ran this kind of question with and without the instructions."
+    },
+    {
+      "label": "Find the gaps",
+      "prompt": "What do you still not know about my business that you would need to answer customers? List the questions.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Make it shorter",
+      "prompt": "Rewrite my custom instructions in under 1,500 characters. Keep every price and rule.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Add all five, in order",
+  "checklist": [
+    {
+      "title": "Save your prices",
+      "detail": "Custom instructions, in Settings."
+    },
+    {
+      "title": "Paste Grill Me",
+      "detail": "Before you ask for any plan."
+    },
+    {
+      "title": "Paste Offers",
+      "detail": "Before you cut a price."
+    },
+    {
+      "title": "Paste one real text",
+      "detail": "Before you ask for an email."
+    },
+    {
+      "title": "Schedule one task",
+      "detail": "Pick a job you do every week."
+    }
+  ],
+  "safety": [
+    "**Leave customer names and passwords out** of everything you paste or save.",
+    "**OpenAI can use your chats to train its models** unless you turn that off: Settings, Data controls, Improve the model for everyone.",
+    "**Check every price and promise** before it goes to a customer."
+  ],
+  "email": {
+    "tested": "We tried five free things on a made-up dog groomer. Without the third one, ChatGPT cut the price by $20 both times. With it, the price stayed the same. They're on your guide page: plan.signalservice.ai/boost",
+    "safety": "Leave customer names and passwords out of anything you paste.",
+    "question": "which one are you adding first?"
+  },
+  "dm": {
+    "keyword": "BOOST",
+    "replies": [
+      "Sent! Check your DMs for the list.",
+      "Done, the list is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are the five free things to add to ChatGPT, with the words to paste for each one.\nTap below.",
+    "button": "Get all five",
+    "link": "https://plan.signalservice.ai/boost?utm_source=instagram&utm_medium=autodm&utm_campaign=boost"
+  },
+  "hub": {
+    "date": "2027-01-04 22:00",
+    "title": "Add these five free things before you use ChatGPT for work",
+    "line": "Five free things to add to ChatGPT before you use it for work, with the words to paste.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/539b4b7bcb41a961f4b49bf293d4079954d40ed3/reels/2027-01-04/boost-cover.jpg",
+    "tags": "chatgpt custom instructions grill me offers voice scheduled task free work setup"
+  },
+  "library": {
+    "label": "step 4 · all five",
+    "title": "The words to paste for each one",
+    "intro": "Swap the parts in [brackets] for your own.",
+    "items": [
+      {
+        "n": "01",
+        "name": "Custom instructions",
+        "use": "it knows your prices and rules",
+        "prompt": "I'm [name]. I run [business], a [what it is] in [city, state].\nOPEN: [days and hours]. Closed [days].\nPRICES: [your main prices].\nRULES: [cancellations, deposits, what you never do].\nWHO COMES: [your usual customers].\nHOW I WRITE: [short and warm]. No exclamation marks, no emojis. Sign off as [name].\nALWAYS: use my real prices and rules. If something about my business isn't here, say you don't know and ask me. Never guess.",
+        "note": "Where: in ChatGPT, open Settings, then Personalization. Paste it, fill in the brackets, save. Keep it under 1,500 characters on the free plan."
+      },
+      {
+        "n": "02",
+        "name": "Grill Me",
+        "use": "it questions you first",
+        "prompt": "I want to [your idea]. Write me the plan to launch it.",
+        "note": "First open github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md, copy the text and paste it into a new chat. Then add this underneath."
+      },
+      {
+        "n": "03",
+        "name": "Offers",
+        "use": "it fixes the offer, not the price",
+        "prompt": "My business is [business]. [Your main service] costs [$ price]. [When you are slow, and how many empty slots].\nHere is the offer I want to send: \"[your offer]\"\nMake it a better offer. Give me the new offer in under 120 words, then the reason in three short lines.",
+        "note": "First open github.com/coreyhaines31/marketingskills/blob/main/skills/offers/SKILL.md, copy the text and paste it into a new chat. Then add this underneath. Check every promise before you send it."
+      },
+      {
+        "n": "04",
+        "name": "One text you really wrote",
+        "use": "it sounds like you",
+        "prompt": "Here is a text I wrote myself, so you can hear how I sound:\n\"[paste one real message you sent, with the customer's name changed]\"\nRewrite this so it sounds like me. Keep every fact.\n[paste the draft]",
+        "note": "Pick a real message you sent from your phone. Change the customer's name first."
+      },
+      {
+        "n": "05",
+        "name": "A scheduled task",
+        "use": "it does a weekly job",
+        "prompt": "Check the weather forecast for [city, state] for the next seven days. I run [business], open [days]. Tell me in three short lines which day will bring me the most [customers who need you] and why. Then write one short Instagram post for that day. Plain words, no emojis.",
+        "note": "Where: on the web, open Scheduled in the sidebar, choose New task, paste this and pick Monday morning. We ran the words once by hand. We did not leave a task running."
+      }
+    ]
+  }
+}
