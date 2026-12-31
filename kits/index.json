@@ -80,6 +80,14 @@
     "tags": "retention graph video script youtube shorts drop off rewrite editor claude"
   },
   {
+    "slug": "tools",
+    "date": "2027-01-10 22:00",
+    "title": "Plug ChatGPT into the marketing tools you already use",
+    "line": "Seven ChatGPT plugins for marketing, who makes each one, and the first question to ask.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/452ab4c7dce0906eac81de4e68303efc7f4d84f1/reels/2027-01-10/tools-cover.jpg",
+    "tags": "chatgpt plugins canva buffer mailchimp shopify hubspot gmail google drive marketing tools"
+  },
+  {
     "slug": "outlier",
     "date": "2027-01-10 19:30",
     "title": "Find your next post from what already worked",
@@ -166,6 +174,14 @@
     "line": "Four prompts find what worked, write hooks, check captions and plan the week.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/f982882dd7b20c2bbb98000726849e1a5489803c/reels/2027-01-07/insta-cover.jpg",
     "tags": "instagram reels content plan hooks caption social media creator claude"
+  },
+  {
+    "slug": "steps",
+    "date": "2027-01-06 22:00",
+    "title": "Ask ChatGPT in four steps instead of one long prompt",
+    "line": "Four short messages to send ChatGPT instead of one long prompt.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6b8a8f19c70fbf23108ca0c4bc8a36ada3959d19/reels/2027-01-06/steps-cover.jpg",
+    "tags": "chatgpt prompt how to ask four steps interview me research example better prompts"
   },
   {
     "slug": "found",
