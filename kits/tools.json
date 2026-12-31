@@ -1,0 +1,175 @@
+{
+  "slug": "tools",
+  "keyword": "TOOLS",
+  "quiz_first": [
+    "marketer",
+    "run",
+    "creator"
+  ],
+  "name": "ChatGPT marketing plugins guide",
+  "checked": "30 Dec 2026",
+  "description": "The seven plugins from the reel, who makes each one, and the first question to ask it.",
+  "page": {
+    "title": "Plug ChatGPT into the marketing tools you already use",
+    "mark": "The numbers prompt",
+    "sub": "The seven plugins from the reel are listed below, with the link, who makes it and the first thing to ask. You can also use the prompt here today with nothing connected: paste your numbers under it and ask what to do more of.",
+    "prompt_how": "No plugin needed. Paste this into ChatGPT with your own numbers under each source.",
+    "prompt_note": "Leave out customer names and emails. You only need the totals.",
+    "tested_label": "what we checked",
+    "tested_title": "What we checked, and what we ran",
+    "results": [
+      {
+        "name": "All seven are in the ChatGPT plugin list, from the maker shown",
+        "ok": true
+      },
+      {
+        "name": "Plugins are listed on every plan, free included",
+        "ok": true
+      },
+      {
+        "name": "In a made-up shop, a video with 48,200 views made $50 and one email made $1,551",
+        "ok": true
+      },
+      {
+        "name": "With all four sources, the advice changed to email first, in both runs",
+        "ok": true
+      },
+      {
+        "name": "The plugins working on a real account. We connected nothing",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We looked up all seven plugins and read who makes each one. Then we pasted numbers from a **made-up gift shop** into ChatGPT, with nothing connected. With Instagram only, it said to make more videos. With Instagram, email, ads and sales together, it said to **send more emails**: one video had **48,200 views and made $50**, while **one email made $1,551**, after the cost of the goods. Two runs, same answer. It got a few small figures wrong, so check the ones you use. **Not checked:** the plugins on a real account.",
+    "tip": "**The tip:** read the Developer line on the listing. The plugin with the right name is not always made by that company.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "I run [your business, what you sell and where]. Here are my numbers for [month] from Instagram, my emails, my ads and my online shop sales. I do all the marketing myself and have about [hours] a week for it. What should I do more of in [next month], and what should I stop? Give me your answer in one sentence first. Then one small table with the numbers that prove it. Then the one thing to do this week. If you can't tell something from what I gave you, say so.\n\nSOURCE 1, INSTAGRAM. Date | Post | Views | Likes | Saves | Link taps\n[paste]\n\nSOURCE 2, EMAIL. Date | Subject | Sent to | Opened | Clicked | Unsubscribed\n[paste]\n\nSOURCE 3, ADS. Ad | Where | Spent | Clicks\n[paste]\n\nSOURCE 4, ONLINE SHOP SALES. Where the buyer clicked from | Orders | Sales after discounts | Cost of making those goods\n[paste]",
+  "followups": [
+    {
+      "label": "Ask for next week",
+      "prompt": "From these numbers, write my plan for next week: three things to do and one to skip.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check a number",
+      "prompt": "Show me exactly which rows you added to get [number].",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Write the email",
+      "prompt": "Write the next email to my list based on what sold best. Under 120 words, no made-up facts.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Open Plugins",
+      "detail": "In ChatGPT, press Plugins and search the exact name."
+    },
+    {
+      "title": "Read the Developer line",
+      "detail": "If it is not the company you know, stop."
+    },
+    {
+      "title": "Connect one tool",
+      "detail": "Not seven. Start with the one you open most."
+    },
+    {
+      "title": "Set it to ask first",
+      "detail": "So it never changes anything without you."
+    },
+    {
+      "title": "Check one number",
+      "detail": "Against the tool itself, before you trust the rest."
+    }
+  ],
+  "safety": [
+    "**A plugin can read what you connect.** Only connect accounts you are happy for ChatGPT to see.",
+    "**Set it to ask before it acts.** Especially for sending and publishing.",
+    "**Some tools cost extra.** Shopify needs a store plan, Mailchimp is US only for now, and sending from Gmail needs ChatGPT Plus."
+  ],
+  "email": {
+    "tested": "We gave ChatGPT a made-up shop's numbers. A video with 48,200 views made $50. One email made $1,551. The prompt and all seven plugins are on your guide page: plan.signalservice.ai/tools",
+    "safety": "Check who made a plugin before you connect it.",
+    "question": "which tool would you plug in first?"
+  },
+  "dm": {
+    "keyword": "TOOLS",
+    "replies": [
+      "Sent! Check your DMs for the list.",
+      "Done, the list is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are all seven ChatGPT plugins, and the first question to ask each one.\nTap below.",
+    "button": "Get all seven",
+    "link": "https://plan.signalservice.ai/tools?utm_source=instagram&utm_medium=autodm&utm_campaign=tools"
+  },
+  "hub": {
+    "date": "2027-01-10 22:00",
+    "title": "Plug ChatGPT into the marketing tools you already use",
+    "line": "Seven ChatGPT plugins for marketing, who makes each one, and the first question to ask.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/452ab4c7dce0906eac81de4e68303efc7f4d84f1/reels/2027-01-10/tools-cover.jpg",
+    "tags": "chatgpt plugins canva buffer mailchimp shopify hubspot gmail google drive marketing tools"
+  },
+  "library": {
+    "label": "step 4 · the seven plugins",
+    "title": "The first question to ask each one",
+    "intro": "The link opens the listing in ChatGPT. We have not connected them to a real account.",
+    "items": [
+      {
+        "n": "01",
+        "name": "Canva",
+        "use": "made by Canva Pty Ltd.",
+        "prompt": "Make an Instagram post and story for our weekend sale",
+        "note": "chatgpt.com/plugins/plugin_connector_68df33b1a2d081918778431a9cfca8ba · Free account works. Uses your Canva AI allowance. Brand templates and bulk create need paid."
+      },
+      {
+        "n": "02",
+        "name": "Buffer",
+        "use": "made by Buffer",
+        "prompt": "Which of my channels got the most engagement over the last 30 days, and what should I post more of there?",
+        "note": "chatgpt.com/plugins/plugin_asdk_app_6ae21da086548191a7c824ea3dd59064 · Free: 3 channels, 10 scheduled posts each. Paid from $5 a month per channel, billed yearly."
+      },
+      {
+        "n": "03",
+        "name": "Intuit Mailchimp",
+        "use": "made by Intuit Inc",
+        "prompt": "Why did my last campaign underperform?",
+        "note": "chatgpt.com/plugins/plugin_asdk_app_693b20fccbac8191bdc178bb493de3e5 · Free plan: 250 contacts, 500 sends a month. US only today."
+      },
+      {
+        "n": "04",
+        "name": "Shopify",
+        "use": "made by Shopify",
+        "prompt": "Show me my store's sales over the last 30 days",
+        "note": "chatgpt.com/plugins/plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698 · No extra fee for the plugin, but you need a Shopify plan: $39 a month, or $29 a month billed yearly."
+      },
+      {
+        "n": "05",
+        "name": "HubSpot",
+        "use": "made by HubSpot",
+        "prompt": "Which lead sources brought in the most contacts this quarter?",
+        "note": "chatgpt.com/plugins/plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14 · Free on every HubSpot plan, including the free one. Some jobs need paid."
+      },
+      {
+        "n": "06",
+        "name": "Gmail",
+        "use": "made by OpenAI",
+        "prompt": "Which customer emails from this week still need a reply? Draft one for each.",
+        "note": "chatgpt.com/plugins/plugin_connector_1p_95d39881713c8191931482a62d6edff9 · Free Google account. Sending from the chat needs ChatGPT Plus or above."
+      },
+      {
+        "n": "07",
+        "name": "Google Drive",
+        "use": "made by OpenAI",
+        "prompt": "Find my sales sheet and tell me which product sold best last month.",
+        "note": "chatgpt.com/plugins/plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7 · Free Google account."
+      }
+    ]
+  }
+}
