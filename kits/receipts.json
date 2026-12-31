@@ -1,0 +1,118 @@
+{
+  "slug": "receipts",
+  "keyword": "RECEIPTS",
+  "quiz_first": [
+    "run",
+    "start"
+  ],
+  "name": "Receipt sorting guide",
+  "checked": "30 Dec 2026",
+  "description": "The prompt from the reel: put a year of receipt photos in one zip file and ChatGPT turns them into one clean expense sheet.",
+  "page": {
+    "title": "Turn a year of receipts into one clean sheet",
+    "mark": "The receipt prompt",
+    "sub": "One free prompt from the reel. Zip your receipt photos, attach the file and paste this. You get a row for every receipt, a table of what you spent by month, and a short list of questions about the ones it is not sure of.",
+    "prompt_how": "Start a temporary ChatGPT chat, attach your zip file, and paste this. Fill in the parts in [brackets].",
+    "prompt_note": "Put the photos in one zip file. A hundred loose photos would not all go in at once.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on 100 made-up receipts",
+    "results": [
+      {
+        "name": "100 of 100 receipts right, in all three runs",
+        "ok": true
+      },
+      {
+        "name": "The total was right to the penny, every time",
+        "ok": true
+      },
+      {
+        "name": "It caught every duplicate, refund and personal purchase we hid",
+        "ok": true
+      },
+      {
+        "name": "One total was under a coffee stain. It left it blank and asked",
+        "ok": true
+      },
+      {
+        "name": "Real crumpled receipts, iPhone HEIC photos and a free account",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made **100 receipts on a computer** for a made-up gift shop and hid eight traps: three duplicates, two refunds, two personal purchases and one total nobody can read. ChatGPT, on a paid plan, got **every one right in three runs**, in **under three minutes** each. We made the photos worse for the third run: faded, blurred, dark and creased. Still right. For the coffee stain it wrote no number and **asked for a clearer photo**. **Not checked:** real receipts, which will be harder, and a free account.",
+    "tip": "**The tip:** cover card numbers before you take the photo, not after.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "The attached zip holds photos of my receipts for [year]. My business: [name, what you do, where, and who works there] Turn them into one clean expense sheet. Open every photo and read it with your own eyes. Don't skip any, and never guess a number.\n\n1. THE SHEET. One row per photo, in file name order: file, date (YYYY-MM-DD), store, what I bought in a few words, category, sales tax, total paid, flag. Use only these categories: [Stock and materials, Packaging and shipping, Store and office supplies, Gas and car, Meals and coffee, Printing and ads, Repairs and cleaning, Parking and travel].\n\n2. THE FLAGS. Use one of these words in the flag column, or leave it blank:\nDUPLICATE if it's the same receipt photographed twice. Keep the first, leave the second out of the totals.\nREFUND if money came back to me. Show it as a minus and take it off the totals.\nPERSONAL? if it doesn't look like a business purchase. Leave it out of the totals and ask me.\nUNREADABLE if you can't read the total. Leave it out of the totals, write no number, and tell me which photo to check.\n\n3. THE SUMMARY. A table of categories down the side and months across the top, with totals. Then one line: how many photos you opened, how many you counted, and my total for the year.\n\n4. ASK ME. A short list of every flagged photo and what you need from me.\n\nGive me the full sheet as CSV text in one code block, every row, no shortcuts. Then the summary and the questions. This is for me and my accountant to check, so don't give tax advice.",
+  "followups": [
+    {
+      "label": "Fix the ones it asked about",
+      "prompt": "Here are my answers: [answers]. Update the sheet and the totals, and show me only the rows that changed.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Pick ten to check",
+      "prompt": "Pick ten receipts for me to check by hand, the ones you were least sure of first.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Every month",
+      "prompt": "Here is this month's zip. Same rules, same columns. Add a line comparing it with last month.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Take the photos",
+      "detail": "One receipt each, flat, in good light. Cover card numbers."
+    },
+    {
+      "title": "Save them as JPG",
+      "detail": "Put them all in one folder."
+    },
+    {
+      "title": "Zip the folder",
+      "detail": "Mac: right-click, Compress. Windows: right-click, Compress to ZIP."
+    },
+    {
+      "title": "Attach it and paste the prompt",
+      "detail": "Then copy the sheet into Google Sheets or Excel."
+    },
+    {
+      "title": "Check ten yourself",
+      "detail": "And answer its questions, before it goes to your accountant."
+    }
+  ],
+  "safety": [
+    "**This is not tax advice.** It makes the sheet. You or your accountant check it.",
+    "**It can still make mistakes.** Our receipts were cleaner than real ones.",
+    "**Cover card numbers** and use a temporary chat, which stays out of your history."
+  ],
+  "email": {
+    "tested": "We gave ChatGPT 100 made-up receipts, three times. It got every one right, and left one blank because a coffee stain hid the total. The prompt is on your guide page: plan.signalservice.ai/receipts",
+    "safety": "Cover card numbers first, and check ten receipts yourself.",
+    "question": "how many receipts are in your pile?"
+  },
+  "dm": {
+    "keyword": "RECEIPTS",
+    "replies": [
+      "Sent! Check your DMs for the prompt.",
+      "Done, the prompt is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere's the free prompt that turns a year of receipts into one clean sheet.\nTap below.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/receipts?utm_source=instagram&utm_medium=autodm&utm_campaign=receipts"
+  },
+  "hub": {
+    "date": "2027-01-08 22:00",
+    "title": "Turn a year of receipts into one clean sheet",
+    "line": "One free prompt turns a zip of receipt photos into one clean expense sheet.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6de440c060d4a0470a6cd4228a27a750e9566371/reels/2027-01-08/receipts-cover.jpg",
+    "tags": "receipts expenses taxes bookkeeping spreadsheet chatgpt small business accountant"
+  }
+}
