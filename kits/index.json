@@ -112,6 +112,14 @@
     "tags": "reviews ad headlines customers marketing etsy amazon google small business claude"
   },
   {
+    "slug": "receipts",
+    "date": "2027-01-08 22:00",
+    "title": "Turn a year of receipts into one clean sheet",
+    "line": "One free prompt turns a zip of receipt photos into one clean expense sheet.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/6de440c060d4a0470a6cd4228a27a750e9566371/reels/2027-01-08/receipts-cover.jpg",
+    "tags": "receipts expenses taxes bookkeeping spreadsheet chatgpt small business accountant"
+  },
+  {
     "slug": "casino",
     "date": "2027-01-08 19:30",
     "title": "Rewrite your video script so people keep wondering what comes next",
@@ -160,6 +168,14 @@
     "tags": "plugins marketing sales finance hiring legal contract small business claude"
   },
   {
+    "slug": "agents",
+    "date": "2027-01-05 22:00",
+    "title": "Set up the five kinds of AI agent, starting with one",
+    "line": "The setup message for five kinds of AI agent, starting with one that sorts your messages.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/d5dc5ac2af73b35a332eae37e59c509ee434139a/reels/2027-01-05/agents-cover.jpg",
+    "tags": "ai agents router human in the loop chain parallel orchestrator claude small business setup"
+  },
+  {
     "slug": "voice",
     "date": "2027-01-05 19:30",
     "title": "Posts that actually sound like you",
@@ -192,6 +208,14 @@
     "tags": "google search console seo questions website posts blog small business claude"
   },
   {
+    "slug": "swap",
+    "date": "2027-01-03 22:00",
+    "title": "Swap nine paid apps for free ones",
+    "line": "Nine free apps, what each one replaces, and the prompt that checks your own bills.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/859b26b14ae58cbb21df3377e94253bbcb7344c0/reels/2027-01-03/swap-cover.jpg",
+    "tags": "free apps save money subscriptions photoshop acrobat zoom grammarly calendly loom claude swap"
+  },
+  {
     "slug": "asking",
     "date": "2027-01-03 19:30",
     "title": "Find people already asking for what you sell",
@@ -206,6 +230,14 @@
     "line": "Ten questions, one page of rules, and replies that sound like you.",
     "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/cc1d4d32d03fbe2ca0bd47983adbb14bafef9c3c/reels/2027-01-03/start-cover.jpg",
     "tags": "customer service replies business file rules small business questions claude"
+  },
+  {
+    "slug": "year",
+    "date": "2027-01-02 22:00",
+    "title": "Turn one goal into your whole 2027 plan",
+    "line": "Two free prompts turn one goal into a year plan, twelve weekly jobs and a list of what to stop.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/354e8167aabb4de004f539c04190b8a8d79d5970/reels/2027-01-02/year-cover.jpg",
+    "tags": "2027 plan goals year planner new year business plan chatgpt workbook"
   },
   {
     "slug": "marketer",
