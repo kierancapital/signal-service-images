@@ -1,0 +1,118 @@
+{
+  "slug": "year",
+  "keyword": "YEAR",
+  "quiz_first": [
+    "run",
+    "start"
+  ],
+  "name": "2027 plan guide",
+  "checked": "30 Dec 2026",
+  "description": "The prompt from the reel: give ChatGPT one goal and your last three months of numbers, and it plans your whole 2027.",
+  "page": {
+    "title": "Turn one goal into your whole 2027 plan",
+    "mark": "The year plan prompt",
+    "sub": "Two free prompts from the reel. The first turns one goal and three months of numbers into a plan: four quarters, twelve months, your first twelve weeks and an ordinary Tuesday. It also tells you what to stop. The second checks the sums and makes a workbook you can print.",
+    "prompt_how": "Start a new ChatGPT chat and paste this. Fill in every part in [brackets].",
+    "prompt_note": "Have three months of numbers ready: sales, main costs, what was left for you, and where the sales came from. Rough is fine.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up flower shop",
+    "results": [
+      {
+        "name": "The first twelve weeks came back in every run, one job a week",
+        "ok": true
+      },
+      {
+        "name": "All three runs found the same six things to stop, worth 17 hours a week",
+        "ok": true
+      },
+      {
+        "name": "It turned the plan into a 19 page workbook you can print",
+        "ok": true
+      },
+      {
+        "name": "Asked to check its sums, it found its own $600 mistake",
+        "ok": true
+      },
+      {
+        "name": "Whether a real shop reaches its goal, and the free version of ChatGPT",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a flower shop where the owner takes home about **$3,600 a month** and wants **$6,000**. We ran the plan **three times** on a paid ChatGPT account. Each time it showed the gap first: **$2,400 a month**, on average. Then it went looking for what to stop. The clearest one was Instagram: **39 hours a month for about 5 orders, or 7.8 hours an order**. In one run we asked it to check its own sums, and it found a **$600 mistake** and fixed it. **Not checked:** whether anyone hits the goal. Nobody has lived this plan for a year.",
+    "tip": "**The tip:** read the part called What to stop first. It is the part people skip, and it gave our made-up shop the most time back.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my planning partner for 2027. Use plain words and American spelling, like you're talking to me across the counter.\n\nMY BUSINESS: [what you sell, your city, who works there, which days you open]\n\nMY ONE GOAL: [one number and one date, like \"take home $6,000 a month by December 2027\"]\n\nMY ROUGH NUMBERS, LAST THREE MONTHS: [for each month: sales, your main costs, and what was left for you. Then where the sales came from and how many orders each one brought]\n\nWHERE MY WEEK GOES: [your total hours, and roughly how they split]\n\nDo this in order:\n1. CHECK THE GOAL against my numbers. Show the math in a few short lines.\n2. THE YEAR. A table with four quarters: the focus, and the one number to hit by the end of it.\n3. THE MONTHS. A table with all 12 months: the one main job, and the take-home number to aim for.\n4. THE FIRST 12 WEEKS, starting [Monday, January 4]. A table: one job a week, how many hours it takes, and the number to check on Friday.\n5. AN ORDINARY TUESDAY. My day hour by hour once the plan is running.\n6. WHAT TO STOP. Everything in my week or my business that my own numbers say to stop or cut back. For each one: the number that proves it, and the hours or dollars I get back.\n7. START HERE. The one thing to do tomorrow morning, in one sentence.\n\nUse only my numbers. When you have to guess, write \"guess\" next to it.",
+  "followups": [
+    {
+      "label": "Check the sums and get the workbook",
+      "prompt": "First check every sum in this plan and tell me about any that were wrong. Then turn the plan into a printable workbook. Make it a PDF if you can make files here. If you can't, lay it out as text, page by page, with a clear title on every page. One page for the year. One page for each quarter, with its three months. One page for each of the first 12 weeks, with the one job, the hours, a box for Friday's number and one line for what I learned. One page for my ordinary Tuesday. One page for what to stop, with a box to tick when I've stopped it. Tell me how many pages it is.",
+      "note": "We ran this right after the plan. It found one wrong sum and made a 19 page file."
+    },
+    {
+      "label": "When a week goes wrong",
+      "prompt": "I missed this week: [what happened]. Move the work, keep the goal, and show me only the weeks that change.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Every Friday",
+      "prompt": "Here is this Friday's number: [number]. Am I ahead or behind? Tell me the one thing to do next week.",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Get your numbers",
+      "detail": "Three months of sales, main costs and what was left for you."
+    },
+    {
+      "title": "Write down your hours",
+      "detail": "Where a normal week goes. This is how it finds what to stop."
+    },
+    {
+      "title": "Paste the first prompt",
+      "detail": "One goal, with one number and one date."
+    },
+    {
+      "title": "Paste the second prompt",
+      "detail": "It checks its own sums, then makes the workbook."
+    },
+    {
+      "title": "Print it",
+      "detail": "Write in one number every Friday."
+    }
+  ],
+  "safety": [
+    "**Check the money yourself.** It got one sum wrong in our test and only found it when we asked.",
+    "**It guesses when you leave gaps.** The prompt tells it to write guess next to those numbers. Look for them.",
+    "**Leave private details out.** No customer names, bank details or passwords."
+  ],
+  "email": {
+    "tested": "We gave ChatGPT a made-up flower shop and one goal, three times. It found the same six things to stop every time. It's on your guide page: plan.signalservice.ai/year",
+    "safety": "Ask it to check every sum, then check the big ones yourself.",
+    "question": "what's your one goal for 2027?"
+  },
+  "dm": {
+    "keyword": "YEAR",
+    "replies": [
+      "Sent! Check your DMs for the prompts.",
+      "Done, the prompts are in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are the free prompts that turn one goal into your whole 2027 plan.\nTap below.",
+    "button": "Get the prompts",
+    "link": "https://plan.signalservice.ai/year?utm_source=instagram&utm_medium=autodm&utm_campaign=year"
+  },
+  "hub": {
+    "date": "2027-01-02 22:00",
+    "title": "Turn one goal into your whole 2027 plan",
+    "line": "Two free prompts turn one goal into a year plan, twelve weekly jobs and a list of what to stop.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/354e8167aabb4de004f539c04190b8a8d79d5970/reels/2027-01-02/year-cover.jpg",
+    "tags": "2027 plan goals year planner new year business plan chatgpt workbook"
+  }
+}
