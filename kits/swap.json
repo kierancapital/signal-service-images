@@ -1,0 +1,189 @@
+{
+  "slug": "swap",
+  "keyword": "SWAP",
+  "quiz_first": [
+    "run",
+    "start",
+    "creator"
+  ],
+  "name": "Nine free app swaps guide",
+  "checked": "30 Dec 2026",
+  "description": "The nine free apps from the reel, what each one replaces, the catch, and the prompt that checks your own app bills.",
+  "page": {
+    "title": "Swap nine paid apps for free ones",
+    "mark": "The bill cutter prompt",
+    "sub": "One free prompt from the reel, plus the nine swaps it found. Paste the list of apps you pay for. Claude looks for a free one that does the same job, tells you the catch, and says KEEP when a swap is a bad idea.",
+    "prompt_how": "Start a new Claude chat, check that web search is on, and paste this. Swap the parts in [brackets] for your own.",
+    "prompt_note": "Say how you use each app. That decides the answer.",
+    "tested_label": "what we checked",
+    "tested_title": "We ran it ourselves, on a made-up candle shop",
+    "results": [
+      {
+        "name": "Nine of eleven apps had a free swap",
+        "ok": true
+      },
+      {
+        "name": "The nine add up to $158.96 a month, or $1,907.52 a year",
+        "ok": true
+      },
+      {
+        "name": "It said KEEP for QuickBooks and Shopify in all three runs",
+        "ok": true
+      },
+      {
+        "name": "We checked the prices and the free plans on the official pages",
+        "ok": true
+      },
+      {
+        "name": "Using the nine free apps for a month ourselves",
+        "ok": false
+      }
+    ],
+    "result_labels": [
+      "Checked",
+      "Not yet"
+    ],
+    "tested_text": "We made up a two-person candle shop that pays for **eleven apps, $235.96 a month**. We ran the prompt three times on Claude on a paid plan. It swapped **nine** and kept **two**: QuickBooks and Shopify, because a mistake there could cost more than you save. Eight are new apps. The ninth is **Granola, on its own free plan**. If you pay yearly you save less, about **$1,597.56**. **Not checked:** we did not install the nine apps, so try each one next to your paid one first.",
+    "tip": "**The tip:** swap one app a week. Run both side by side, then cancel the paid one.",
+    "checklist_label": "step 3 · use it"
+  },
+  "prompt": "Act as my bill cutter. Below is every app I pay for, what I use it for, and what it costs me a month.\n\nMY BUSINESS: [what you do, how many people, which city]\nMY COMPUTERS: [Windows or Mac, how old, how much memory. Say if nobody is technical.]\nMY APPS:\n[\nApp name, $ a month: what you use it for and how often\nApp name, $ a month: what you use it for and how often\n]\n\nSearch the web before you answer, so nothing is out of date. For each app, find the one best free app that does the job I use it for. It has to be a different app, not a cheaper plan of the same one. It counts only if it is really free (no trial), I would not hit a limit using it the way I describe, its license lets a business use it, it was updated in the last six months (check its own site or its GitHub page), it runs on my computers or in a browser, and I don't need my own server or a graphics card. If nothing free is good enough, or a mistake there could cost me more than I save, say KEEP and tell me why.\n\nGive me:\n1. One table: app, what I pay a month, SWAP or KEEP, the exact name of the free one with its official link, the catch in one short plain sentence, setup (easy = under 15 minutes, medium = about an hour, hard = needs a technical person), and what I save a year.\n2. Three totals: what I pay now, what I save a month, what I save a year.\n3. Which one to swap first, and why.\n4. Any app on my list where the free plan of that same app would already cover how I use it, and the limit I would hit.\n5. Popular free swaps you turned down for me, and the reason for each, in one line each.",
+  "followups": [
+    {
+      "label": "Plan the move",
+      "prompt": "I want to swap [paid app] for [free app]. List what to download or save first, then the steps in order.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Find the fee",
+      "prompt": "Which of these am I likely to be paying for on a yearly contract? Tell me where to look for the leaving fee.",
+      "note": "Not tried by us yet."
+    },
+    {
+      "label": "Check it is still free",
+      "prompt": "Search the web. Is [free app] still free for a business my size, and what is the limit?",
+      "note": "Not tried by us yet."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "List your apps",
+      "detail": "Open your card statement and write down every app and its price."
+    },
+    {
+      "title": "Paste the prompt",
+      "detail": "Web search on."
+    },
+    {
+      "title": "Start with the one it says to swap first",
+      "detail": "Run both for a week."
+    },
+    {
+      "title": "Download your files",
+      "detail": "Do this before you cancel anything."
+    },
+    {
+      "title": "Check your contract",
+      "detail": "Adobe can charge up to half of what is left if you leave a yearly plan early."
+    }
+  ],
+  "safety": [
+    "**Watch for yearly contracts.** Both Adobe prices need a one-year plan, and leaving early can cost money.",
+    "**Only download from the official link.** Copies of free apps can be unsafe.",
+    "**Free plans change.** Check the limit again before you cancel."
+  ],
+  "email": {
+    "tested": "We gave Claude eleven app bills from a made-up candle shop. It swapped nine and kept two, which saves $1,907.52 a year. The list is on your guide page: plan.signalservice.ai/swap",
+    "safety": "Download your files before you cancel, and check whether you are on a yearly contract.",
+    "question": "which app would you cancel first?"
+  },
+  "dm": {
+    "keyword": "SWAP",
+    "replies": [
+      "Sent! Check your DMs for the list.",
+      "Done, the list is in your DMs.",
+      "Just sent it over. Check your DMs."
+    ],
+    "text": "Hey! Thanks for commenting.\nHere are the nine free swaps, and the prompt that checks your own app bills.\nTap below.",
+    "button": "Get the nine swaps",
+    "link": "https://plan.signalservice.ai/swap?utm_source=instagram&utm_medium=autodm&utm_campaign=swap"
+  },
+  "hub": {
+    "date": "2027-01-03 22:00",
+    "title": "Swap nine paid apps for free ones",
+    "line": "Nine free apps, what each one replaces, and the prompt that checks your own bills.",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/859b26b14ae58cbb21df3377e94253bbcb7344c0/reels/2027-01-03/swap-cover.jpg",
+    "tags": "free apps save money subscriptions photoshop acrobat zoom grammarly calendly loom claude swap"
+  },
+  "library": {
+    "label": "step 4 · the nine swaps",
+    "title": "All nine, with the link and the catch",
+    "intro": "Prices are for one person paying monthly. Check them again before you cancel.",
+    "items": [
+      {
+        "n": "01",
+        "name": "Photopea",
+        "use": "instead of Photoshop, $22.99 a month",
+        "prompt": "photopea.com",
+        "note": "For photos. The catch: shows ads. You watch one before an automatic background cutout."
+      },
+      {
+        "n": "02",
+        "name": "PDFgear",
+        "use": "instead of Adobe Acrobat Pro, $19.99 a month",
+        "prompt": "pdfgear.com",
+        "note": "For PDFs. The catch: Its own site says some advanced options may cost money later."
+      },
+      {
+        "n": "03",
+        "name": "LibreOffice",
+        "use": "instead of Microsoft 365 Personal, $9.99 a month",
+        "prompt": "libreoffice.org",
+        "note": "For documents and sheets. The catch: Some Word and Excel layouts shift."
+      },
+      {
+        "n": "04",
+        "name": "Google Meet",
+        "use": "instead of Zoom Pro, $16.99 a month",
+        "prompt": "meet.google.com",
+        "note": "For video calls. The catch: Three or more people: cut off at 60 minutes. Two people: up to 24 hours (Google's help page)."
+      },
+      {
+        "n": "05",
+        "name": "Screenity",
+        "use": "instead of Loom Business, $18.00 a month",
+        "prompt": "screenity.io",
+        "note": "For screen recordings. The catch: You get a video file and share it yourself. Runs in Chrome."
+      },
+      {
+        "n": "06",
+        "name": "Harper",
+        "use": "instead of Grammarly Pro, $30.00 a month",
+        "prompt": "writewithharper.com",
+        "note": "For grammar. The catch: English only. Fixes mistakes, won't rewrite for you."
+      },
+      {
+        "n": "07",
+        "name": "Cal.com, free plan",
+        "use": "instead of Calendly Standard, $12.00 a month",
+        "prompt": "cal.com",
+        "note": "For bookings. The catch: One person only, and it shows Cal.com's branding."
+      },
+      {
+        "n": "08",
+        "name": "Handy",
+        "use": "instead of Wispr Flow Pro, $15.00 a month",
+        "prompt": "handy.computer",
+        "note": "For talking instead of typing. The catch: less tidying up of what you say. Works offline."
+      },
+      {
+        "n": "09",
+        "name": "Granola Basic",
+        "use": "instead of Granola Business, $14.00 a month",
+        "prompt": "granola.ai",
+        "note": "For meeting notes. The catch: You can only look back 30 days."
+      }
+    ]
+  }
+}
