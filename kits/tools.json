@@ -14,7 +14,7 @@
     "mark": "The numbers prompt",
     "sub": "The seven plugins from the reel are listed below, with the link, who makes it and the first thing to ask. You can also use the prompt here today with nothing connected: paste your numbers under it and ask what to do more of.",
     "prompt_how": "No plugin needed. Paste this into ChatGPT with your own numbers under each source.",
-    "prompt_note": "Leave out customer names and emails. You only need the totals.",
+    "prompt_note": "Leave out customer names and email addresses. Use one row per post, email or ad, because one total for the month can't show what sold.",
     "tested_label": "what we checked",
     "tested_title": "What we checked, and what we ran",
     "results": [
