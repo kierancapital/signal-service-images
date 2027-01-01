@@ -304,6 +304,14 @@
     "tags": "ads ad test marketing customers facebook instagram small business claude"
   },
   {
+    "slug": "deposit",
+    "date": "2027-01-01 23:45",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/main/reels/2027-01-01/deposit-cover.jpg",
+    "title": "Find what's unclear about your deposit",
+    "line": "Would a buyer understand your deposit?",
+    "tags": "deposit chatgpt find what's unclear about your deposit"
+  },
+  {
     "slug": "backtest",
     "date": "2027-01-01 19:30",
     "title": "Test a trading rule on ten years of real prices",

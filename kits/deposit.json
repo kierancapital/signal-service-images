@@ -1,0 +1,104 @@
+{
+  "slug": "deposit",
+  "keyword": "DEPOSIT",
+  "name": "Find what's unclear about your deposit",
+  "checked": "31 Dec 2026",
+  "description": "Would a buyer understand your deposit? Find what's unclear about your deposit.",
+  "quiz_first": [
+    "run",
+    "start"
+  ],
+  "prompt": "Play a pretend customer and help me find what may be unclear about my deposit. Your questions are guesses, not real customer feedback. Do not invent my terms.\n\nMY OFFER\nWhat I sell: [PRODUCT OR SERVICE]\nWho it is for: [TYPE OF CUSTOMER]\nCurrency: [CURRENCY]\nTotal price: [AMOUNT]\nDeposit: [AMOUNT]\nWhen the deposit is due: [DATE, EVENT OR NOT DECIDED]\nDoes it count towards the total: [YES, NO OR NOT DECIDED]\nWhen the balance is due: [DATE, EVENT OR NOT DECIDED]\nRefund and cancellation terms: [EXACT TERMS OR NOT DECIDED]\nWords customers currently see: [PASTE OFFER TEXT]\n\nPRIVACY\nI will not include customer names, contact details, order numbers or payment details. If any remain, do not repeat them. Tell me to remove them.\n\nCHECK FIRST\n1. If the offer, total price or deposit is missing, ask for it and stop.\n2. If the total is zero or less, or the deposit is negative or higher than the total, ask me to check it before calculating.\n3. Mark any missing term \"Not confirmed\". Never fill it in for me.\n4. Point out any place where my terms and the words customers see do not match.\n\nTHEN DO THIS\n1. Ask exactly three short questions a pretend customer might have. Base them on what is missing or unclear in the words customers see. If fewer than three things are unclear, say so and give fewer questions.\n2. Label them \"Pretend customer questions\".\n3. Deposit percentage = deposit divided by total price, times 100.\n4. If the deposit counts towards the total, balance = total price minus deposit. If this is not confirmed, begin with \"If the deposit counts towards the total\". If it does not count, show the total price and deposit as separate amounts and ask me to confirm the full amount owed.\n5. Show every calculation and check it again.\n\nQUESTION MY ASSUMPTIONS\nDo not say that real customers are confused, worried or put off. Tell me what I am assuming they already know. Do not present a refund policy as fact unless I supplied it. Do not give legal advice. Suggest that I check local rules or ask a qualified person about refund terms.\n\nGIVE ME\n1. The pretend customer questions.\n2. A list of confirmed and unconfirmed terms.\n3. The calculations.\n4. A clearer version of my deposit wording, using only confirmed terms. Put [CONFIRM THIS] where a decision is missing.\n5. One neutral question for real buyers, using this pattern: \"What questions, if any, come to mind when you see a [DEPOSIT] deposit on a [TOTAL PRICE] [OFFER]?\"\n6. A reminder to let them answer before I show them your questions. Keep their answers separate from your guesses. Do not contact anyone.",
+  "page": {
+    "title": "Would a buyer understand your deposit?",
+    "mark": "deposit",
+    "sub": "Find what's unclear about your deposit with this free ChatGPT prompt.",
+    "prompt_how": "Copy the prompt into ChatGPT and replace the bracketed details.",
+    "prompt_note": "Use anonymous examples and flag unknown amounts.",
+    "tested_label": "Worked example",
+    "tested_title": "Try the numbers from the video",
+    "results": [
+      {
+        "name": "A florist asks for $50 on a $200 order. A buyer may wonder if it counts towards the total.",
+        "ok": true
+      },
+      {
+        "name": "If the deposit counts towards the price, $150 remains. The seller still needs to confirm the terms.",
+        "ok": true
+      }
+    ],
+    "result_labels": [
+      "Example",
+      "Check"
+    ],
+    "tested_text": "If the deposit counts towards the price, $150 remains. The seller still needs to confirm the terms.",
+    "tip": "Let a real buyer answer before you show them ChatGPT's questions, so you don't steer what they say.",
+    "checklist_label": "Quick check"
+  },
+  "followups": [
+    {
+      "label": "Check the gaps",
+      "prompt": "Which questions can the buyer answer from my wording?",
+      "note": "Optional follow-up. Check the result yourself."
+    },
+    {
+      "label": "Try another angle",
+      "prompt": "Suggest one sentence that clarifies the price without inventing terms.",
+      "note": "Optional follow-up. Check the result yourself."
+    },
+    {
+      "label": "Double-check",
+      "prompt": "Show the source of each number or claim and list any assumptions separately.",
+      "note": "Optional follow-up. Check the result yourself."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Collect the details",
+      "detail": "Ask a real buyer without showing them the AI suggestions."
+    },
+    {
+      "title": "Remove private information",
+      "detail": "Leave out names, contact details, account numbers and private documents. Check the answer against your own records."
+    },
+    {
+      "title": "Fill the gaps",
+      "detail": "Replace each bracketed section with your own details or mark it unknown."
+    },
+    {
+      "title": "Try the prompt",
+      "detail": "Use a new ChatGPT conversation. Ask it to explain anything unclear."
+    },
+    {
+      "title": "Check the result",
+      "detail": "Let a real buyer answer before you show them ChatGPT's questions, so you don't steer what they say."
+    }
+  ],
+  "safety": [
+    "Leave out names, contact details, account numbers and private documents. Check the answer against your own records."
+  ],
+  "email": {
+    "tested": "A florist asks for $50 on a $200 order. A buyer may wonder if it counts towards the total. If the deposit counts towards the price, $150 remains. The seller still needs to confirm the terms.",
+    "safety": "Leave out names, contact details, account numbers and private documents. Check the answer against your own records.",
+    "question": "what is the first question a buyer asked?"
+  },
+  "dm": {
+    "keyword": "DEPOSIT",
+    "replies": [
+      "Check your message requests for the guide.",
+      "Look in your inbox or message requests.",
+      "The guide is also in the bio under DEPOSIT."
+    ],
+    "text": "Here's your free DEPOSIT prompt: https://plan.signalservice.ai/deposit?utm_source=instagram&utm_medium=autodm&utm_campaign=deposit\n\nAdd your price, deposit and the exact words customers see. Leave out customer details and mark any undecided terms. ChatGPT's questions are guesses, so ask a real buyer what comes to mind too.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/deposit?utm_source=instagram&utm_medium=autodm&utm_campaign=deposit"
+  },
+  "hub": {
+    "date": "2027-01-01 23:45",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/main/reels/2027-01-01/deposit-cover.jpg",
+    "title": "Find what's unclear about your deposit",
+    "line": "Would a buyer understand your deposit?",
+    "tags": "deposit chatgpt find what's unclear about your deposit"
+  }
+}
