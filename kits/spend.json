@@ -1,0 +1,104 @@
+{
+  "slug": "spend",
+  "keyword": "SPEND",
+  "name": "Find what you paid for each sale",
+  "checked": "31 Dec 2026",
+  "description": "Which ad brought in sales for less? Find what you paid for each sale.",
+  "quiz_first": [
+    "run",
+    "marketer"
+  ],
+  "prompt": "Help me compare what I paid for each lead and each sale across my ads. Use only the details I give you. Do not guess missing numbers.\n\nMY DETAILS\nCurrency: [CURRENCY]\nDates covered: [START DATE] to [END DATE]\nWhat I count as a lead: [FOR EXAMPLE, SOMEONE WHO FILLED IN MY FORM]\nWhat I count as a sale: [FOR EXAMPLE, A PAID ORDER]\nUsual time from lead to sale: [NUMBER OF DAYS OR UNKNOWN]\n\nAd A: [NAME]\nSpend: [AMOUNT]\nLeads: [NUMBER]\nSales: [NUMBER]\nSales revenue, if known: [AMOUNT OR UNKNOWN]\nOther costs, if known: [AMOUNT OR UNKNOWN]\n\nAd B: [NAME]\nSpend: [AMOUNT]\nLeads: [NUMBER]\nSales: [NUMBER]\nSales revenue, if known: [AMOUNT OR UNKNOWN]\nOther costs, if known: [AMOUNT OR UNKNOWN]\n\nPRIVACY\nI will share totals only. If I paste names, emails, phone numbers or payment details, do not repeat them. Tell me to remove them.\n\nCHECK FIRST\n1. List anything missing, unclear or impossible, such as negative numbers or blank placeholders.\n2. Ask me about sales that exceed leads. One person may have bought twice, or the counts may be wrong.\n3. Check that both ads use the same currency, dates and meanings for lead and sale.\n4. Ask how I know which ad led to each sale.\n5. If spend, leads or sales are missing, ask for them and stop. If only revenue or other costs are missing, continue without calculating profit.\n\nTHEN CALCULATE\n1. Cost per lead = spend divided by leads.\n2. Cost per sale = spend divided by sales.\n3. If leads or sales are zero, write \"Cannot calculate\" and explain why. Never divide by zero.\n4. Calculate profit only if I give both revenue and all other costs. Use revenue minus ad spend minus other costs. Ask whether ad spend is already in my other costs so it is not counted twice.\n5. Show every calculation and check it again.\n\nQUESTION MY ASSUMPTIONS\nDo not treat cheaper leads as proof of higher profit. Tell me if the numbers are too small to rely on, if recent leads may still buy, or if sales could have come from somewhere else.\n\nGIVE ME\n1. A table with spend, leads, sales, cost per lead and cost per sale.\n2. The ad with cheaper leads and the ad with cheaper sales, including any ties.\n3. What these numbers cannot tell me.\n4. One small next step to consider. Do not change my ads or budget.",
+  "page": {
+    "title": "Which ad brought in sales for less?",
+    "mark": "less",
+    "sub": "Find what you paid for each sale with this free ChatGPT prompt.",
+    "prompt_how": "Copy the prompt into ChatGPT and replace the bracketed details.",
+    "prompt_note": "Use anonymous examples and flag unknown amounts.",
+    "tested_label": "Worked example",
+    "tested_title": "Try the numbers from the video",
+    "results": [
+      {
+        "name": "Ad 1 spent $600 to win one sale. Ad 2 spent $600 to win three.",
+        "ok": true
+      },
+      {
+        "name": "That works out to $600 versus $200 per sale. Profit still depends on revenue and other costs.",
+        "ok": true
+      }
+    ],
+    "result_labels": [
+      "Example",
+      "Check"
+    ],
+    "tested_text": "That works out to $600 versus $200 per sale. Profit still depends on revenue and other costs.",
+    "tip": "Use the same dates for both ads, and check whether recent leads still have time to buy.",
+    "checklist_label": "Quick check"
+  },
+  "followups": [
+    {
+      "label": "Check the gaps",
+      "prompt": "Which sales are too recent for a fair comparison?",
+      "note": "Optional follow-up. Check the result yourself."
+    },
+    {
+      "label": "Try another angle",
+      "prompt": "Show costs per lead and per sale in separate columns.",
+      "note": "Optional follow-up. Check the result yourself."
+    },
+    {
+      "label": "Double-check",
+      "prompt": "Show the source of each number or claim and list any assumptions separately.",
+      "note": "Optional follow-up. Check the result yourself."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Collect the details",
+      "detail": "Check the date range and how you attributed each sale."
+    },
+    {
+      "title": "Remove private information",
+      "detail": "Leave out names, contact details, account numbers and private documents. Check the answer against your own records."
+    },
+    {
+      "title": "Fill the gaps",
+      "detail": "Replace each bracketed section with your own details or mark it unknown."
+    },
+    {
+      "title": "Try the prompt",
+      "detail": "Use a new ChatGPT conversation. Ask it to explain anything unclear."
+    },
+    {
+      "title": "Check the result",
+      "detail": "Use the same dates for both ads, and check whether recent leads still have time to buy."
+    }
+  ],
+  "safety": [
+    "Leave out names, contact details, account numbers and private documents. Check the answer against your own records."
+  ],
+  "email": {
+    "tested": "Ad 1 spent $600 to win one sale. Ad 2 spent $600 to win three. That works out to $600 versus $200 per sale. Profit still depends on revenue and other costs.",
+    "safety": "Leave out names, contact details, account numbers and private documents. Check the answer against your own records.",
+    "question": "which ad would you check first?"
+  },
+  "dm": {
+    "keyword": "SPEND",
+    "replies": [
+      "Check your message requests for the guide.",
+      "Look in your inbox or message requests.",
+      "The guide is also in the bio under SPEND."
+    ],
+    "text": "Here's your free SPEND prompt: https://plan.signalservice.ai/spend?utm_source=instagram&utm_medium=autodm&utm_campaign=spend\n\nAdd the spend, leads and sales for two ads over the same dates. Use totals only and leave out customer names and contact details. You'll also need sales revenue and other costs to work out profit.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/spend?utm_source=instagram&utm_medium=autodm&utm_campaign=spend"
+  },
+  "hub": {
+    "date": "2027-01-01 12:45",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/main/reels/2027-01-01/spend-cover.jpg",
+    "title": "Find what you paid for each sale",
+    "line": "Which ad brought in sales for less?",
+    "tags": "spend chatgpt find what you paid for each sale"
+  }
+}

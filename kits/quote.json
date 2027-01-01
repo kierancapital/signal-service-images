@@ -1,0 +1,104 @@
+{
+  "slug": "quote",
+  "keyword": "QUOTE",
+  "name": "Compare the full cost of two quotes",
+  "checked": "31 Dec 2026",
+  "description": "Which photographer fits your budget? Compare the full cost of two quotes.",
+  "quiz_first": [
+    "run",
+    "creator"
+  ],
+  "prompt": "Help me compare two quotes against the same needs and budget. Use only the details I give you. Do not guess prices or assume something is included.\n\nMY NEEDS\nService: [FOR EXAMPLE, WEDDING PHOTOGRAPHY]\nCurrency: [CURRENCY]\nMost I can spend: [AMOUNT]\nHours needed: [NUMBER]\nMust be included: [LIST, FOR EXAMPLE GALLERY, EDITS, TRAVEL]\nNice to have: [LIST OR NONE]\n\nQUOTE A\nPrice: [AMOUNT]\nHours included: [NUMBER]\nCost per extra hour: [AMOUNT OR UNKNOWN]\nItems included: [LIST]\nCost of missing items: [ITEMS AND AMOUNTS OR UNKNOWN]\nTaxes and fees: [INCLUDED, AMOUNT OR UNKNOWN]\n\nQUOTE B\nPrice: [AMOUNT]\nHours included: [NUMBER]\nCost per extra hour: [AMOUNT OR UNKNOWN]\nItems included: [LIST]\nCost of missing items: [ITEMS AND AMOUNTS OR UNKNOWN]\nTaxes and fees: [INCLUDED, AMOUNT OR UNKNOWN]\n\nPRIVACY\nI will remove names, addresses, phone numbers, signatures and payment details. If any remain, do not repeat them. Tell me to remove them.\n\nCHECK FIRST\n1. List missing, unclear or conflicting details, including blank placeholders.\n2. If my needs, budget or either quote price is missing, ask for it and stop.\n3. If the currencies differ, ask me for the exchange rate I want to use.\n4. If an extra cost is unknown, show the known cost so far. Do not call it the full cost or choose a winner that depends on it.\n5. If a quote does not mention an item, mark it \"Ask\". Do not assume it is included or missing.\n\nTHEN COMPARE\n1. Mark each must-have as Included, Extra cost, Not available or Ask.\n2. Extra hours = hours needed minus hours included. If the answer is below zero, use zero.\n3. Full cost = quote price plus extra hours, missing items, taxes and fees. Do not count anything twice.\n4. Compare each full cost with my budget.\n5. Show every calculation and check it again.\n\nQUESTION MY ASSUMPTIONS\nDo not treat the lower starting price as the lower full cost. Ask whether the extra hours are actually available. Ask whether any must-have could be optional. Remind me that price does not tell me about quality, availability or cancellation terms.\n\nGIVE ME\n1. A side-by-side table of needs and costs.\n2. Which quote meets every need as written, and which needs extras.\n3. The amount each quote is over or under budget.\n4. The better match on these details, or \"Not enough information\" with the reason. If neither fits, say so.\n5. A short list of questions to ask each supplier before I decide. Do not contact or book anyone.",
+  "page": {
+    "title": "Which photographer fits your budget?",
+    "mark": "budget",
+    "sub": "Compare the full cost of two quotes with this free ChatGPT prompt.",
+    "prompt_how": "Copy the prompt into ChatGPT and replace the bracketed details.",
+    "prompt_note": "Use anonymous examples and flag unknown amounts.",
+    "tested_label": "Worked example",
+    "tested_title": "Try the numbers from the video",
+    "results": [
+      {
+        "name": "The $1,100 quote needed two extra hours at $150 each. The $1,300 quote included all eight hours.",
+        "ok": true
+      },
+      {
+        "name": "At $1,400 the first quote is $50 over a $1,350 budget. The second is $50 under.",
+        "ok": true
+      }
+    ],
+    "result_labels": [
+      "Example",
+      "Check"
+    ],
+    "tested_text": "At $1,400 the first quote is $50 over a $1,350 budget. The second is $50 under.",
+    "tip": "If a quote doesn't mention something you need, ask for its price in writing before comparing totals.",
+    "checklist_label": "Quick check"
+  },
+  "followups": [
+    {
+      "label": "Check the gaps",
+      "prompt": "Which extras are unpriced?",
+      "note": "Optional follow-up. Check the result yourself."
+    },
+    {
+      "label": "Try another angle",
+      "prompt": "Draft a short request for the missing prices.",
+      "note": "Optional follow-up. Check the result yourself."
+    },
+    {
+      "label": "Double-check",
+      "prompt": "Show the source of each number or claim and list any assumptions separately.",
+      "note": "Optional follow-up. Check the result yourself."
+    }
+  ],
+  "checklist_title": "Use it in five steps",
+  "checklist": [
+    {
+      "title": "Collect the details",
+      "detail": "Confirm travel, gallery access and editing in writing."
+    },
+    {
+      "title": "Remove private information",
+      "detail": "Leave out names, contact details, account numbers and private documents. Check the answer against your own records."
+    },
+    {
+      "title": "Fill the gaps",
+      "detail": "Replace each bracketed section with your own details or mark it unknown."
+    },
+    {
+      "title": "Try the prompt",
+      "detail": "Use a new ChatGPT conversation. Ask it to explain anything unclear."
+    },
+    {
+      "title": "Check the result",
+      "detail": "If a quote doesn't mention something you need, ask for its price in writing before comparing totals."
+    }
+  ],
+  "safety": [
+    "Leave out names, contact details, account numbers and private documents. Check the answer against your own records."
+  ],
+  "email": {
+    "tested": "The $1,100 quote needed two extra hours at $150 each. The $1,300 quote included all eight hours. At $1,400 the first quote is $50 over a $1,350 budget. The second is $50 under.",
+    "safety": "Leave out names, contact details, account numbers and private documents. Check the answer against your own records.",
+    "question": "what did one of the quotes leave out?"
+  },
+  "dm": {
+    "keyword": "QUOTE",
+    "replies": [
+      "Check your message requests for the guide.",
+      "Look in your inbox or message requests.",
+      "The guide is also in the bio under QUOTE."
+    ],
+    "text": "Here's your free QUOTE prompt: https://plan.signalservice.ai/quote?utm_source=instagram&utm_medium=autodm&utm_campaign=quote\n\nAdd your budget, your must-haves and the details from both quotes. Remove names, addresses and payment details first. If a cost is missing, ask the supplier before you decide.",
+    "button": "Get the prompt",
+    "link": "https://plan.signalservice.ai/quote?utm_source=instagram&utm_medium=autodm&utm_campaign=quote"
+  },
+  "hub": {
+    "date": "2027-01-01 15:00",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/main/reels/2027-01-01/quote-cover.jpg",
+    "title": "Compare the full cost of two quotes",
+    "line": "Which photographer fits your budget?",
+    "tags": "quote chatgpt compare the full cost of two quotes"
+  }
+}

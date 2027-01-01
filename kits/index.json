@@ -312,6 +312,22 @@
     "tags": "backtest trading strategy stocks investing s&p 500 moving average rule test claude code paper"
   },
   {
+    "slug": "quote",
+    "date": "2027-01-01 15:00",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/main/reels/2027-01-01/quote-cover.jpg",
+    "title": "Compare the full cost of two quotes",
+    "line": "Which photographer fits your budget?",
+    "tags": "quote chatgpt compare the full cost of two quotes"
+  },
+  {
+    "slug": "spend",
+    "date": "2027-01-01 12:45",
+    "cover": "https://raw.githubusercontent.com/kierancapital/signal-service-images/main/reels/2027-01-01/spend-cover.jpg",
+    "title": "Find what you paid for each sale",
+    "line": "Which ad brought in sales for less?",
+    "tags": "spend chatgpt find what you paid for each sale"
+  },
+  {
     "slug": "views",
     "date": "2026-12-31 19:30",
     "title": "Cut clips for campaigns that pay per view",
